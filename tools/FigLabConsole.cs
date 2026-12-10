@@ -413,6 +413,7 @@ namespace FigLabConsole
         {
             repoRoot = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
             Text = "FIG-H52 Lab Console";
+            try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             AutoScaleMode = AutoScaleMode.Dpi;
             DoubleBuffered = true;
             Size = new Size(1080, 650);
