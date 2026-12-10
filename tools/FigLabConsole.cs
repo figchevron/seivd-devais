@@ -182,7 +182,7 @@ namespace FigLabConsole
                 fReturnUnknown = true,
                 fReturnConnected = true,
                 fIssueInquiry = activeInquiry,
-                cTimeoutMultiplier = 6,
+                cTimeoutMultiplier = 3,
                 hRadio = IntPtr.Zero
             };
 
@@ -427,7 +427,7 @@ namespace FigLabConsole
 
             BuildLayout();
             LoadDefaults();
-            Shown += (s, e) => Task.Run(() => ScanOnce(false, false));
+            Shown += (s, e) => Task.Run(() => ScanOnce(true, false));
             FormClosing += (s, e) => StopAllBackground();
         }
 
@@ -753,9 +753,19 @@ namespace FigLabConsole
 
         private void ScanOnce(bool activeInquiry, bool autoSend)
         {
+            if (activeInquiry)
+            {
+                AppendLog("[BT] סורק מכשירים גלויים...");
+                BeginInvoke(new Action(() => btnBtScan.Text = "סורק..."));
+            }
             var devices = NativeBluetooth.DiscoverDevices(activeInquiry);
+            if (activeInquiry)
+            {
+                BeginInvoke(new Action(() => btnBtScan.Text = "סרוק"));
+            }
             bool onlyPhones = true;
             bool skipRemembered = true;
+            int shownCount = 0;
             Invoke(new Action(() =>
             {
                 onlyPhones = chkOnlyPhones.Checked;
@@ -769,6 +779,7 @@ namespace FigLabConsole
                 foreach (var d in devices)
                 {
                     if (onlyPhones && d.MajorClass != 0x02) continue;
+                    shownCount++;
                     string st;
                     if (!btSentState.TryGetValue(d.Address, out st)) st = d.Status;
 
@@ -784,6 +795,7 @@ namespace FigLabConsole
                 lvBt.EndUpdate();
                 RefreshStats();
             }));
+            if (activeInquiry) AppendLog("[BT] סריקה הסתיימה: " + shownCount + " טלפונים.");
 
             if (!autoSend) return;
 
