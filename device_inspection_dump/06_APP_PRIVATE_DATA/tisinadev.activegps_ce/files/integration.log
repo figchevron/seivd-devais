@@ -1,0 +1,11 @@
+INFO 17:00:54.971 Welcome to JedAI
+INFO 17:00:55.563 isOperationalEnabled: config enable percentile 0, User PCT: 9
+INFO 17:00:55.588 isOperationalEnabled: config enable percentile 0, User PCT: 9
+INFO 17:00:55.697 About to send request BaseRequest{mUrlString='https://jema-api.public.prod.ihq-eu.k8s.intenthq.com/reports/usage/periodical/v5', mUseGzip=false, mRetries=3, mQueryParams={}, mHeaders={Content-Type=application/json}, mId=1}
+INFO 17:00:55.706 isOperationalEnabled: config enable percentile 0, User PCT: 9
+INFO 17:00:55.842 Upload historical report to https://jema-api.public.prod.ihq-eu.k8s.intenthq.com/reports/usage/periodical/v5
+INFO 17:00:55.864 isOperationalEnabled: config enable percentile 0, User PCT: 9
+INFO 17:00:55.893 Failed to upload report error code: null, message: Unable to resolve host "jema-api.public.prod.ihq-eu.k8s.intenthq.com": No address associated with hostname. request id: 1
+INFO 17:00:55.900 Send prioritised requests completed, request left = 1
+INFO 17:00:55.907 isOperationalEnabled: config enable percentile 0, User PCT: 9
+INFO 17:00:55.920 isOperationalEnabled: config enable percentile 0, User PCT: 9

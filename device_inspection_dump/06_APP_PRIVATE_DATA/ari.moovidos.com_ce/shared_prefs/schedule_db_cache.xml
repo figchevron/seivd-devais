@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="max_date" value="20260731" />
+    <boolean name="is_expired" value="true" />
+    <int name="min_date" value="20260630" />
+</map>

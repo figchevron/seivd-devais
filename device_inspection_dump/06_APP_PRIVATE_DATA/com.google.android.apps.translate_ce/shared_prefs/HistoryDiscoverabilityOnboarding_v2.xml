@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="RESULT_SCREEN_LAST_CLOSED_MS_EPOCH" value="1796043520644" />
+    <boolean name="OPENED_HISTORY_USING_SWIPE" value="true" />
+    <int name="TIMES_ONBOARDING_SHOWN" value="2" />
+</map>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="show_emergency_call_notification" value="true" />
+    <long name="block_suppression_expiry_time_pref" value="1787659562827" />
+</map>

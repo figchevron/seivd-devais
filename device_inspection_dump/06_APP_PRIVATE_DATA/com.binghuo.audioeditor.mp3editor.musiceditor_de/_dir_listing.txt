@@ -1,0 +1,18 @@
+/data/user_de/0/com.binghuo.audioeditor.mp3editor.musiceditor:
+total 44
+drwx------   4 u0_a148 u0_a148        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a148 u0_a148_cache  4096 2026-11-17 16:24 cache
+drwxrws--x   2 u0_a148 u0_a148_cache  4096 2026-11-16 19:11 code_cache
+
+/data/user_de/0/com.binghuo.audioeditor.mp3editor.musiceditor/cache:
+total 16
+drwxrws--x 2 u0_a148 u0_a148_cache 4096 2026-11-17 16:24 .
+drwx------ 4 u0_a148 u0_a148       4096 2026-11-17 16:24 ..
+
+/data/user_de/0/com.binghuo.audioeditor.mp3editor.musiceditor/code_cache:
+total 252
+drwxrws--x 2 u0_a148 u0_a148_cache   4096 2026-11-16 19:11 .
+drwx------ 4 u0_a148 u0_a148         4096 2026-11-17 16:24 ..
+-r-------- 1 u0_a148 u0_a148_cache  42740 2026-11-16 19:11 com.android.opengl.shaders_cache
+-r-------- 1 u0_a148 u0_a148_cache 186356 2026-11-16 19:03 com.android.skia.shaders_cache

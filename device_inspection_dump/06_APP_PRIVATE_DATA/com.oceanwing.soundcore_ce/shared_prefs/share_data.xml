@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="last_region">foreign</string>
+    <boolean name="keyHasCloseAppAdFloating" value="false" />
+    <string name="current_region">foreign</string>
+    <string name="create_uuid_key">ffffffff-8de7-2d2e-0000-00002610d244</string>
+    <boolean name="keyHasCloseDeviceAdFloating" value="false" />
+    <boolean name="keyHasShowPsdErrorDialog" value="false" />
+    <boolean name="keyShowPolicy" value="true" />
+    <string name="keyPolicyUpdateTime">1795335999</string>
+    <string name="keyChangeAreaChooseName">Israel</string>
+    <string name="keyChangeAreaChoose">IL</string>
+</map>

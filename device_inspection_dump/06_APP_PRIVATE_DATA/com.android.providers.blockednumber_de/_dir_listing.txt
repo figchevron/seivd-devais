@@ -1,0 +1,31 @@
+/data/user_de/0/com.android.providers.blockednumber:
+total 60
+drwx------   6 u0_a49 u0_a49        4096 2026-07-23 00:09 .
+drwxrwx--x 196 system system       16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a49 u0_a49_cache  4096 2026-07-22 23:43 cache
+drwxrws--x   2 u0_a49 u0_a49_cache  4096 2026-07-22 23:43 code_cache
+drwxrwx--x   2 u0_a49 u0_a49        4096 2026-07-23 00:09 databases
+drwxrwx--x   2 u0_a49 u0_a49        4096 2026-08-25 13:06 shared_prefs
+
+/data/user_de/0/com.android.providers.blockednumber/cache:
+total 16
+drwxrws--x 2 u0_a49 u0_a49_cache 4096 2026-07-22 23:43 .
+drwx------ 6 u0_a49 u0_a49       4096 2026-07-23 00:09 ..
+
+/data/user_de/0/com.android.providers.blockednumber/code_cache:
+total 16
+drwxrws--x 2 u0_a49 u0_a49_cache 4096 2026-07-22 23:43 .
+drwx------ 6 u0_a49 u0_a49       4096 2026-07-23 00:09 ..
+
+/data/user_de/0/com.android.providers.blockednumber/databases:
+total 56
+drwxrwx--x 2 u0_a49 u0_a49  4096 2026-07-23 00:09 .
+drwx------ 6 u0_a49 u0_a49  4096 2026-07-23 00:09 ..
+-rw-rw---- 1 u0_a49 u0_a49 32768 2026-10-05 20:01 blockednumbers.db
+-rw-rw---- 1 u0_a49 u0_a49     0 2026-10-05 20:01 blockednumbers.db-journal
+
+/data/user_de/0/com.android.providers.blockednumber/shared_prefs:
+total 24
+drwxrwx--x 2 u0_a49 u0_a49 4096 2026-08-25 13:06 .
+drwx------ 6 u0_a49 u0_a49 4096 2026-07-23 00:09 ..
+-rw-rw---- 1 u0_a49 u0_a49  216 2026-08-25 13:06 block_number_provider_prefs.xml

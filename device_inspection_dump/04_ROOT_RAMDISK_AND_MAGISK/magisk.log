@@ -1,0 +1,40 @@
+07-06 16:58:40.679   428   428 I : Magisk 30.7(30700) daemon started
+07-06 16:58:40.682   428   428 D : resetprop: prop [ro.kernel.qemu] does not exist
+07-06 16:58:40.682   428   428 D : resetprop: prop [ro.boot.qemu] does not exist
+07-06 16:58:40.682   428   428 D : resetprop: get prop [ro.product.device]=[FIG-H52]
+07-06 16:58:40.682   428   428 I : * Device API level: 30
+07-06 16:58:40.682   428   428 D : resetprop: get prop [ro.config.per_app_memcg]=[false]
+07-06 16:58:40.783   428   430 D : resetprop: get prop [ro.crypto.state]=[encrypted]
+07-06 16:58:40.783   428   430 D : resetprop: get prop [init.svc.vold]=[running]
+07-06 16:58:40.787   428   430 I : ** post-fs-data mode running
+07-06 16:58:40.910   428   430 I : * Initializing Magisk environment
+07-06 16:58:40.912   428   430 E : * Magisk environment incomplete, abort
+07-06 16:59:06.233   428   430 I : ** boot-complete triggered
+07-06 16:59:06.321   428   430 W : mount: preinit dir not found
+07-06 16:59:10.396   428   430 D : su: request from uid=[10052], pid=[2694], client=[8]
+07-06 16:59:10.426   428   430 D : su: waiting child pid=[2716]
+07-06 16:59:10.426  2716  2716 D : su: fork handler
+07-06 16:59:10.430  2716  2716 D : su: use namespace of pid=[2694]
+07-06 16:59:12.334   428   430 D : su: return code=[0]
+07-06 16:59:25.363   428   430 D : su: request from uid=[10052], pid=[3259], client=[7]
+07-06 16:59:25.370   428   430 D : su: waiting child pid=[3265]
+07-06 16:59:25.371  3265  3265 D : su: fork handler
+07-06 16:59:25.372  3265  3265 D : su: use namespace of pid=[3259]
+07-06 16:59:25.403   428   430 D : su: return code=[0]
+07-06 17:04:55.707   428   430 D : su: request from uid=[10132], pid=[4941], client=[8]
+07-06 17:05:15.275   428  5025 D : su: request from uid=[10132], pid=[5022], client=[7]
+07-06 17:05:33.287   428  5030 D : su: request from uid=[10132], pid=[5028], client=[13]
+07-06 17:05:51.329   428  5047 D : su: request from uid=[10052], pid=[5045], client=[14]
+07-06 17:05:51.335  5051  5051 D : su: fork handler
+07-06 17:05:51.335   428  5047 D : su: waiting child pid=[5051]
+07-06 17:05:51.336  5051  5051 D : su: use namespace of pid=[5045]
+07-06 17:05:51.480   428  5047 D : su: return code=[0]
+07-06 17:05:51.492   428  5054 D : su: request from uid=[10132], pid=[5064], client=[16]
+07-06 17:05:51.494   428  5054 D : su: waiting child pid=[5066]
+07-06 17:05:51.494  5066  5066 D : su: fork handler
+07-06 17:05:51.495  5066  5066 D : su: use global namespace
+07-06 17:05:51.522   428  5054 D : su: return code=[0]
+07-06 17:05:51.760   428  5047 D : su: request from uid=[10132], pid=[5067], client=[14]
+07-06 17:05:51.760   428  5047 D : su: waiting child pid=[5070]
+07-06 17:05:51.760  5070  5070 D : su: fork handler
+07-06 17:05:51.760  5070  5070 D : su: use global namespace

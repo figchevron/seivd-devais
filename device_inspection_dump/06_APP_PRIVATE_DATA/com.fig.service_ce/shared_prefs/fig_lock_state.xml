@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="is_locked" value="false" />
+    <boolean name="apk_penalty_active" value="false" />
+</map>

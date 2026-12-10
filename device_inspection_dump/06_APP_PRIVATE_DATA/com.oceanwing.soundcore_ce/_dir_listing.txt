@@ -1,0 +1,387 @@
+/data/data/com.oceanwing.soundcore:
+total 104
+drwx------  11 u0_a150 u0_a150        4096 2026-11-22 10:28 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:28 app_flutter
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:26 app_textures
+drwx------   3 u0_a150 u0_a150        4096 2026-11-22 10:27 app_webview
+drwxrws--x   7 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 cache
+drwxrws--x   3 u0_a150 u0_a150_cache  4096 2026-11-22 10:28 code_cache
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:26 databases
+drwx------   7 u0_a150 u0_a150        4096 2026-11-22 10:29 files
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:26 no_backup
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:30 shared_prefs
+
+/data/data/com.oceanwing.soundcore/app_flutter:
+total 16
+drwxrwx--x  2 u0_a150 u0_a150 4096 2026-11-22 10:28 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+
+/data/data/com.oceanwing.soundcore/app_textures:
+total 16
+drwxrwx--x  2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+
+/data/data/com.oceanwing.soundcore/app_webview:
+total 48
+drwx------  3 u0_a150 u0_a150 4096 2026-11-22 10:27 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+drwx------  5 u0_a150 u0_a150 4096 2026-11-22 10:27 Default
+-rw-------  1 u0_a150 u0_a150  152 2026-11-22 10:27 pref_store
+-rw-------  1 u0_a150 u0_a150    0 2026-11-22 10:26 variations_seed_new
+-rw-------  1 u0_a150 u0_a150    0 2026-11-22 10:26 variations_stamp
+-rw-------  1 u0_a150 u0_a150   29 2026-11-22 10:26 webview_data.lock
+
+/data/data/com.oceanwing.soundcore/app_webview/Default:
+total 108
+drwx------ 5 u0_a150 u0_a150  4096 2026-11-22 10:27 .
+drwx------ 3 u0_a150 u0_a150  4096 2026-11-22 10:27 ..
+drwx------ 3 u0_a150 u0_a150  4096 2026-11-22 10:26 GPUCache
+drwx------ 2 u0_a150 u0_a150  4096 2026-11-22 10:27 Session Storage
+-rw------- 1 u0_a150 u0_a150 61440 2026-11-22 10:26 Web Data
+-rw------- 1 u0_a150 u0_a150     0 2026-11-22 10:26 Web Data-journal
+drwx------ 3 u0_a150 u0_a150  4096 2026-11-22 10:26 blob_storage
+
+/data/data/com.oceanwing.soundcore/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 5 u0_a150 u0_a150 4096 2026-11-22 10:27 ..
+-rw------- 1 u0_a150 u0_a150   24 2026-11-22 10:26 index
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 index-dir
+
+/data/data/com.oceanwing.soundcore/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150   48 2026-11-22 10:26 the-real-index
+
+/data/data/com.oceanwing.soundcore/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:27 .
+drwx------ 5 u0_a150 u0_a150 4096 2026-11-22 10:27 ..
+-rw------- 1 u0_a150 u0_a150  118 2026-11-22 10:30 000003.log
+-rw------- 1 u0_a150 u0_a150   16 2026-11-22 10:27 CURRENT
+-rw------- 1 u0_a150 u0_a150    0 2026-11-22 10:27 LOCK
+-rw------- 1 u0_a150 u0_a150  135 2026-11-22 10:27 LOG
+-rw------- 1 u0_a150 u0_a150   41 2026-11-22 10:27 MANIFEST-000001
+
+/data/data/com.oceanwing.soundcore/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 5 u0_a150 u0_a150 4096 2026-11-22 10:27 ..
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 c45cd312-0989-47e4-8647-9b22031fefb1
+
+/data/data/com.oceanwing.soundcore/app_webview/Default/blob_storage/c45cd312-0989-47e4-8647-9b22031fefb1:
+total 16
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache:
+total 19900
+drwxrws--x  7 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 .
+drwx------ 11 u0_a150 u0_a150           4096 2026-11-22 10:28 ..
+drwx--S---  6 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 WebView
+drwx--S---  2 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 cache
+drwx--S---  2 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 data-cache
+drwx--S---  2 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 image_manager_disk_cache
+drwx--S---  3 u0_a150 u0_a150_cache     4096 2026-11-22 10:26 log
+-rw-------  1 u0_a150 u0_a150_cache 20315503 2026-11-22 10:29 resource.zip
+
+/data/data/com.oceanwing.soundcore/cache/WebView:
+total 84
+drwx--S--- 6 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 .
+drwxrws--x 7 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 ..
+drwx--S--- 2 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 Crash Reports
+drwx--S--- 6 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 Crashpad
+drwx--S--- 3 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 Default
+drwx--S--- 2 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 SafeBrowsing
+-rw------- 1 u0_a150 u0_a150_cache 29628 2026-11-22 10:26 font_unique_name_table.pb
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 attachments
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 completed
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 new
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 pending
+-rw------- 1 u0_a150 u0_a150_cache   40 2026-11-22 10:26 settings.dat
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 HTTP Cache
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+drwx--S--- 4 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 Code Cache
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 js
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 wasm
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 4 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   24 2026-11-22 10:26 index
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 index-dir
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   48 2026-11-22 10:26 the-real-index
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 4 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   24 2026-11-22 10:26 index
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 index-dir
+
+/data/data/com.oceanwing.soundcore/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   48 2026-11-22 10:26 the-real-index
+
+/data/data/com.oceanwing.soundcore/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwx--S--- 6 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/cache/cache:
+total 24
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwxrws--x 7 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   36 2026-11-22 10:26 journal
+
+/data/data/com.oceanwing.soundcore/cache/data-cache:
+total 24
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwxrws--x 7 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache   33 2026-11-22 10:26 journal
+
+/data/data/com.oceanwing.soundcore/cache/image_manager_disk_cache:
+total 36
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwxrws--x 7 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache 5037 2026-11-22 10:26 2fb97257211b9dfee4e7c22da496dc8ad21cd51c25e4630c00364a612636afc1.0
+-rw------- 1 u0_a150 u0_a150_cache  178 2026-11-22 10:26 journal
+
+/data/data/com.oceanwing.soundcore/cache/log:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 .
+drwxrws--x 7 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 ..
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:26 app
+
+/data/data/com.oceanwing.soundcore/cache/log/app:
+total 96
+drwx--S--- 2 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 .
+drwx--S--- 3 u0_a150 u0_a150_cache  4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150_cache 72616 2026-11-22 10:30 app-2026-11-22-10:26:24.log
+
+/data/data/com.oceanwing.soundcore/code_cache:
+total 24
+drwxrws--x  3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 .
+drwx------ 11 u0_a150 u0_a150       4096 2026-11-22 10:28 ..
+drwx--S---  3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 flutter_engine
+
+/data/data/com.oceanwing.soundcore/code_cache/flutter_engine:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 .
+drwxrws--x 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 ..
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 3f3e560236539b7e2702f5ac790b2a4691b32d49
+
+/data/data/com.oceanwing.soundcore/code_cache/flutter_engine/3f3e560236539b7e2702f5ac790b2a4691b32d49:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 ..
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 skia
+
+/data/data/com.oceanwing.soundcore/code_cache/flutter_engine/3f3e560236539b7e2702f5ac790b2a4691b32d49/skia:
+total 24
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 ..
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:29 795ed944ff5bde5916d193824589d3bacfa61a7d
+
+/data/data/com.oceanwing.soundcore/code_cache/flutter_engine/3f3e560236539b7e2702f5ac790b2a4691b32d49/skia/795ed944ff5bde5916d193824589d3bacfa61a7d:
+total 440
+drwx--S--- 3 u0_a150 u0_a150_cache  4096 2026-11-22 10:29 .
+drwx--S--- 3 u0_a150 u0_a150_cache  4096 2026-11-22 10:28 ..
+-rw------- 1 u0_a150 u0_a150_cache 11908 2026-11-22 10:28 0320c924a5e88dbdda1e6a063621e3674156395f
+-rw------- 1 u0_a150 u0_a150_cache 18572 2026-11-22 10:28 082e10411a8aadd15bd1c0dadaca3375c4d4b7b4
+-rw------- 1 u0_a150 u0_a150_cache  9392 2026-11-22 10:28 128b43e1bf15899d8cfeeb2dc5395afcd374f9f8
+-rw------- 1 u0_a150 u0_a150_cache  8816 2026-11-22 10:28 16db3dbc6e0931d5b29149581808cb6401ad41a9
+-rw------- 1 u0_a150 u0_a150_cache 15764 2026-11-22 10:29 239a21c836e8603349b35d1e9fe456861484018e
+-rw------- 1 u0_a150 u0_a150_cache 13536 2026-11-22 10:28 2a0c59149dee3176131bfab61d8f8ec7f3f65cf8
+-rw------- 1 u0_a150 u0_a150_cache  9464 2026-11-22 10:28 2dce2102c3bfd479dd90d0a95dcc2107ffe0c2e1
+-rw------- 1 u0_a150 u0_a150_cache 15336 2026-11-22 10:29 2de23fca0fd31b93bd050ef96f1411aedc571fcc
+-rw------- 1 u0_a150 u0_a150_cache 10112 2026-11-22 10:28 2e5c888dff8a85e067cd64d71d8230886765d2a9
+-rw------- 1 u0_a150 u0_a150_cache 10184 2026-11-22 10:29 44c639cab6d5509174ee3df41fb3b39ba701d28f
+-rw------- 1 u0_a150 u0_a150_cache 11088 2026-11-22 10:28 4c45e870a5771cef71e8669933326571e36e43fe
+-rw------- 1 u0_a150 u0_a150_cache  9164 2026-11-22 10:28 575afa79ee6524af4e7a2271370805349bf07439
+-rw------- 1 u0_a150 u0_a150_cache  9980 2026-11-22 10:28 57f0a3e13798571a7a850aba095d511130e9099c
+-rw------- 1 u0_a150 u0_a150_cache 10592 2026-11-22 10:28 60f2ddde64d94c64216a6c65c5bdbed4a735d524
+-rw------- 1 u0_a150 u0_a150_cache  8476 2026-11-22 10:28 705add3ecd0197f2b88943a82db10f640105cfb2
+-rw------- 1 u0_a150 u0_a150_cache  8112 2026-11-22 10:28 7b39a766bda0d5dc51d4f5bec77beb90a6675b8b
+-rw------- 1 u0_a150 u0_a150_cache 17504 2026-11-22 10:28 8b78d7e0b5236f8983451d8fed6e687cc5741580
+-rw------- 1 u0_a150 u0_a150_cache  9688 2026-11-22 10:28 8cdf1c1f883110c64bccf7736d890bf43204866c
+-rw------- 1 u0_a150 u0_a150_cache  9108 2026-11-22 10:29 94d177d24e2d556d9aab33aa81366bbedab0554f
+-rw------- 1 u0_a150 u0_a150_cache 10796 2026-11-22 10:28 9ca37c34fa52c8da0216cab9700ec934a8289a58
+-rw------- 1 u0_a150 u0_a150_cache  8884 2026-11-22 10:28 b0d68b6bd3210ebeb488bdbc045e9d6381eef345
+-rw------- 1 u0_a150 u0_a150_cache 18384 2026-11-22 10:29 b926998e7d78539aabba07ea35f40c03cefdc007
+-rw------- 1 u0_a150 u0_a150_cache  9480 2026-11-22 10:28 da4df15b6899f13dd7d0ee066999252a8c5d2431
+-rw------- 1 u0_a150 u0_a150_cache  9316 2026-11-22 10:28 f3b6eee0e13615308ecf4546915440a6e74788e7
+drwx--S--- 2 u0_a150 u0_a150_cache  4096 2026-11-22 10:28 sksl
+
+/data/data/com.oceanwing.soundcore/code_cache/flutter_engine/3f3e560236539b7e2702f5ac790b2a4691b32d49/skia/795ed944ff5bde5916d193824589d3bacfa61a7d/sksl:
+total 16
+drwx--S--- 2 u0_a150 u0_a150_cache 4096 2026-11-22 10:28 .
+drwx--S--- 3 u0_a150 u0_a150_cache 4096 2026-11-22 10:29 ..
+
+/data/data/com.oceanwing.soundcore/databases:
+total 248
+drwxrwx--x  2 u0_a150 u0_a150   4096 2026-11-22 10:26 .
+drwx------ 11 u0_a150 u0_a150   4096 2026-11-22 10:28 ..
+-rw-rw----  1 u0_a150 u0_a150  24576 2026-11-22 10:30 anker_tracer.db
+-rw-rw----  1 u0_a150 u0_a150      0 2026-11-22 10:30 anker_tracer.db-journal
+-rw-rw----  1 u0_a150 u0_a150  57344 2026-11-22 10:26 com.google.android.datatransport.events
+-rw-rw----  1 u0_a150 u0_a150      0 2026-11-22 10:26 com.google.android.datatransport.events-journal
+-rw-------  1 u0_a150 u0_a150 126976 2026-11-22 10:26 google_app_measurement.db
+-rw-------  1 u0_a150 u0_a150      0 2026-11-22 10:26 google_app_measurement.db-journal
+
+/data/data/com.oceanwing.soundcore/files:
+total 76
+drwx------  7 u0_a150 u0_a150 4096 2026-11-22 10:29 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+drwx------  6 u0_a150 u0_a150 4096 2026-11-22 10:26 .com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore
+drwx------  2 u0_a150 u0_a150 4096 2026-11-22 10:29 A6611
+-rw-------  1 u0_a150 u0_a150   90 2026-11-22 10:26 PersistedInstallation.W0RFRkFVTFRd+MTozMDkzNjc1ODEwOTM6YW5kcm9pZDplOWM2NjYyOGUwN2EyYzFi.json
+-rw-------  1 u0_a150 u0_a150    0 2026-11-22 10:26 generatefid.lock
+drwx------  2 u0_a150 u0_a150 4096 2026-11-22 10:26 imkv
+drwx------  2 u0_a150 u0_a150 4096 2026-11-22 10:26 imkv_multi_process
+drwx------  2 u0_a150 u0_a150 4096 2026-11-22 10:26 mmkv
+-rw-------  1 u0_a150 u0_a150    8 2026-11-22 10:26 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore:
+total 48
+drwx------ 6 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 7 u0_a150 u0_a150 4096 2026-11-22 10:29 ..
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 native-reports
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 open-sessions
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 priority-reports
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 reports
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore/native-reports:
+total 16
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 6 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore/open-sessions:
+total 24
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 6 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 6B02A730027E0001773E3127C2972843
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore/open-sessions/6B02A730027E0001773E3127C2972843:
+total 28
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 3 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+-rw------- 1 u0_a150 u0_a150  773 2026-11-22 10:26 report
+-rw------- 1 u0_a150 u0_a150    0 2026-11-22 10:26 start-time
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore/priority-reports:
+total 16
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 6 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/files/.com.google.firebase.crashlytics.files.v2:com.oceanwing.soundcore/reports:
+total 16
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 6 u0_a150 u0_a150 4096 2026-11-22 10:26 ..
+
+/data/data/com.oceanwing.soundcore/files/A6611:
+total 16
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:29 .
+drwx------ 7 u0_a150 u0_a150 4096 2026-11-22 10:29 ..
+
+/data/data/com.oceanwing.soundcore/files/imkv:
+total 32
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 7 u0_a150 u0_a150 4096 2026-11-22 10:29 ..
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:26 ApplicationTempMMKV
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:26 ApplicationTempMMKV.crc
+
+/data/data/com.oceanwing.soundcore/files/imkv_multi_process:
+total 32
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 7 u0_a150 u0_a150 4096 2026-11-22 10:29 ..
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:28 mmkv.default
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:28 mmkv.default.crc
+
+/data/data/com.oceanwing.soundcore/files/mmkv:
+total 32
+drwx------ 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 7 u0_a150 u0_a150 4096 2026-11-22 10:29 ..
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:26 soundcore_app
+-rwx------ 1 u0_a150 u0_a150 4096 2026-11-22 10:26 soundcore_app.crc
+
+/data/data/com.oceanwing.soundcore/no_backup:
+total 20
+drwxrwx--x  2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+-rw-------  1 u0_a150 u0_a150    0 2026-11-22 10:26 com.google.android.gms.appid-no-backup
+
+/data/data/com.oceanwing.soundcore/shared_prefs:
+total 148
+drwxrwx--x  2 u0_a150 u0_a150 4096 2026-11-22 10:30 .
+drwx------ 11 u0_a150 u0_a150 4096 2026-11-22 10:28 ..
+-rw-rw----  1 u0_a150 u0_a150   65 2026-11-22 10:26 CookiePersistence.xml
+-rw-rw----  1 u0_a150 u0_a150  178 2026-11-22 10:30 FirebaseHeartBeatW0RFRkFVTFRd+MTozMDkzNjc1ODEwOTM6YW5kcm9pZDplOWM2NjYyOGUwN2EyYzFi.xml
+-rw-rw----  1 u0_a150 u0_a150  549 2026-11-22 10:29 FlutterSharedPreferences.xml
+-rw-rw----  1 u0_a150 u0_a150 7224 2026-11-22 10:26 SP_AROUTER_CACHE.xml
+-rw-rw----  1 u0_a150 u0_a150  127 2026-11-22 10:26 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a150 u0_a150  116 2026-11-22 10:26 acc_ui_kit_dark_mode.xml
+-rw-rw----  1 u0_a150 u0_a150  195 2026-11-22 10:29 account_skip_file_name.xml
+-rw-rw----  1 u0_a150 u0_a150  809 2026-11-22 10:30 com.google.android.gms.measurement.prefs.xml
+-rw-rw----  1 u0_a150 u0_a150  311 2026-11-22 10:26 com.google.firebase.crashlytics.xml
+-rw-rw----  1 u0_a150 u0_a150  183 2026-11-22 10:26 com.google.firebase.messaging.xml
+-rw-rw----  1 u0_a150 u0_a150  382 2026-11-22 10:26 com.oceanwing.soundcore_ifs.xml
+-rw-rw----  1 u0_a150 u0_a150   65 2026-11-22 10:26 firmware_file.xml
+-rw-rw----  1 u0_a150 u0_a150  206 2026-11-22 10:26 lumFileName.xml
+-rw-rw----  1 u0_a150 u0_a150  624 2026-11-22 10:27 mega-network.xml
+-rw-rw----  1 u0_a150 u0_a150  140 2026-11-22 10:26 network_config.xml
+-rw-rw----  1 u0_a150 u0_a150  658 2026-11-22 10:26 share_data.xml

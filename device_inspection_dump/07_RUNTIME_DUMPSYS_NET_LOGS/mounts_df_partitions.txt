@@ -1,0 +1,176 @@
+=== mount ===
+tmpfs on /dev type tmpfs (rw,seclabel,nosuid,relatime,mode=755)
+devpts on /dev/pts type devpts (rw,seclabel,relatime,mode=600,ptmxmode=000)
+proc on /proc type proc (rw,relatime,gid=3009,hidepid=2)
+sysfs on /sys type sysfs (rw,seclabel,relatime)
+selinuxfs on /sys/fs/selinux type selinuxfs (rw,relatime)
+tmpfs on /mnt type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755,gid=1000)
+/dev/block/mmcblk0p7 on /metadata type ext4 (rw,seclabel,nosuid,nodev,noatime,discard)
+/dev/block/dm-2 on / type ext4 (ro,seclabel,nodev,relatime)
+/dev/block/dm-1 on /vendor type ext4 (ro,seclabel,relatime)
+/dev/block/dm-0 on /product type ext4 (ro,seclabel,relatime)
+magisk on /debug_ramdisk type tmpfs (rw,seclabel,relatime,mode=755)
+magisk on /debug_ramdisk/.magisk/worker type tmpfs (rw,seclabel,relatime,mode=755)
+devpts on /debug_ramdisk/.magisk/pts type devpts (rw,seclabel,nosuid,noexec,relatime,mode=600,ptmxmode=000)
+tmpfs on /apex type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755)
+tmpfs on /linkerconfig type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755)
+tmpfs on /mnt/installer type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755,gid=1000)
+tmpfs on /mnt/androidwritable type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755,gid=1000)
+/dev/block/dm-2 on /apex/com.android.i18n type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.media.swcodec type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.tethering type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.mediaprovider type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.adbd type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.extservices type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.conscrypt type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.wifi type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.vndk.v30 type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.sdkext type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.tzdata type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.cellbroadcast type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.media type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.runtime type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.art type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.ipsec type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.permission type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.neuralnetworks type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.resolv type ext4 (ro,seclabel,relatime)
+/dev/block/dm-2 on /apex/com.android.os.statsd type ext4 (ro,seclabel,relatime)
+none on /dev/blkio type cgroup (rw,nosuid,nodev,noexec,relatime,blkio)
+none on /dev/cg2_bpf type cgroup2 (rw,nosuid,nodev,noexec,relatime)
+none on /dev/cpuctl type cgroup (rw,nosuid,nodev,noexec,relatime,cpu)
+none on /acct type cgroup (rw,nosuid,nodev,noexec,relatime,cpuacct)
+none on /dev/cpuset type cgroup (rw,nosuid,nodev,noexec,relatime,cpuset,noprefix,release_agent=/sbin/cpuset_release_agent)
+none on /dev/freezer type cgroup (rw,nosuid,nodev,noexec,relatime,freezer)
+none on /dev/memcg type cgroup (rw,nosuid,nodev,noexec,relatime,memory)
+none on /dev/stune type cgroup (rw,nosuid,nodev,noexec,relatime,schedtune)
+tmpfs on /linkerconfig type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755)
+tracefs on /sys/kernel/tracing type tracefs (rw,seclabel,relatime)
+none on /config type configfs (rw,nosuid,nodev,noexec,relatime)
+binder on /dev/binderfs type binder (rw,relatime,max=1048576,stats=global)
+none on /sys/fs/fuse/connections type fusectl (rw,relatime)
+bpf on /sys/fs/bpf type bpf (rw,nosuid,nodev,noexec,relatime)
+pstore on /sys/fs/pstore type pstore (rw,seclabel,nosuid,nodev,noexec,relatime)
+/dev/block/mmcblk0p9 on /mnt/vendor/protect_f type ext4 (rw,seclabel,nosuid,nodev,noatime,nodelalloc,noauto_da_alloc,commit=1)
+/dev/block/mmcblk0p10 on /mnt/vendor/protect_s type ext4 (rw,seclabel,nosuid,nodev,noatime,nodelalloc,noauto_da_alloc,commit=1)
+/dev/block/mmcblk0p6 on /mnt/vendor/nvdata type ext4 (rw,seclabel,nosuid,nodev,noatime,nodelalloc,noauto_da_alloc,commit=1)
+/dev/block/mmcblk0p5 on /mnt/vendor/nvcfg type ext4 (rw,seclabel,nosuid,nodev,noatime,nodelalloc,noauto_da_alloc,commit=1)
+adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
+/dev/block/dm-5 on /data type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+/dev/block/dm-5 on /data/user/0 type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+tmpfs on /data_mirror type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=700,gid=1000)
+/dev/block/dm-5 on /data_mirror/data_ce/null type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+/dev/block/dm-5 on /data_mirror/data_ce/null/0 type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+/dev/block/dm-5 on /data_mirror/data_de/null type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+/dev/block/dm-5 on /data_mirror/cur_profiles type ext4 (rw,seclabel,nosuid,nodev,noatime,noauto_da_alloc,inlinecrypt,resuid=10010,resgid=1065,errors=panic)
+tmpfs on /storage type tmpfs (rw,seclabel,nosuid,nodev,noexec,relatime,mode=755,gid=1000)
+/data/media on /mnt/runtime/default/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/runtime/read/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=23,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/runtime/write/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=7,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/runtime/full/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=7,derive_gid,default_normal,unshared_obb)
+/dev/fuse on /mnt/user/0/emulated type fuse (rw,lazytime,nosuid,nodev,noexec,noatime,user_id=0,group_id=0,allow_other)
+/dev/fuse on /mnt/installer/0/emulated type fuse (rw,lazytime,nosuid,nodev,noexec,noatime,user_id=0,group_id=0,allow_other)
+/dev/fuse on /mnt/androidwritable/0/emulated type fuse (rw,lazytime,nosuid,nodev,noexec,noatime,user_id=0,group_id=0,allow_other)
+/dev/fuse on /storage/emulated type fuse (rw,lazytime,nosuid,nodev,noexec,noatime,user_id=0,group_id=0,allow_other)
+/data/media on /mnt/pass_through/0/emulated type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=7,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/user/0/emulated/0/Android/data type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /storage/emulated/0/Android/data type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/androidwritable/0/emulated/0/Android/data type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/installer/0/emulated/0/Android/data type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/user/0/emulated/0/Android/obb type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /storage/emulated/0/Android/obb type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/androidwritable/0/emulated/0/Android/obb type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=1015,multiuser,mask=6,derive_gid,default_normal,unshared_obb)
+/data/media on /mnt/installer/0/emulated/0/Android/obb type sdcardfs (rw,nosuid,nodev,noexec,noatime,fsuid=1023,fsgid=1023,gid=9997,multiuser,mask=7,derive_gid,default_normal,unshared_obb)
+=== df -k ===
+Filesystem            1K-blocks     Used Available Use% Mounted on
+tmpfs                   1983456     1984   1981472   1% /dev
+tmpfs                   1983456        0   1983456   0% /mnt
+/dev/block/mmcblk0p7      18308      160     18148   1% /metadata
+/dev/block/dm-2         2791928  2782064      9864 100% /
+/dev/block/dm-1          276724   275064      1660 100% /vendor
+/dev/block/dm-0          148836   148408       428 100% /product
+magisk                  1983456     1712   1981744   1% /debug_ramdisk
+magisk                  1983456        0   1983456   0% /debug_ramdisk/.magisk/worker
+tmpfs                   1983456        0   1983456   0% /apex
+tmpfs                   1983456      256   1983200   1% /linkerconfig
+/dev/block/mmcblk0p9       3824       92      3732   3% /mnt/vendor/protect_f
+/dev/block/mmcblk0p10      6668       80      6588   2% /mnt/vendor/protect_s
+/dev/block/mmcblk0p6      59376     2444     56932   5% /mnt/vendor/nvdata
+/dev/block/mmcblk0p5      27632       44     27588   1% /mnt/vendor/nvcfg
+/dev/block/dm-5        54863228 10167784  44695444  19% /data
+tmpfs                   1983456        0   1983456   0% /data_mirror
+/data/media            54863228 10167784  44695444  19% /mnt/runtime/default/emulated
+/dev/fuse              54863228 10167784  44695444  19% /mnt/user/0/emulated
+=== /proc/partitions ===
+major minor  #blocks  name
+
+   1        0       8192 ram0
+   1        1       8192 ram1
+   1        2       8192 ram2
+   1        3       8192 ram3
+   1        4       8192 ram4
+   1        5       8192 ram5
+   1        6       8192 ram6
+   1        7       8192 ram7
+   1        8       8192 ram8
+   1        9       8192 ram9
+   1       10       8192 ram10
+   1       11       8192 ram11
+   1       12       8192 ram12
+   1       13       8192 ram13
+   1       14       8192 ram14
+   1       15       8192 ram15
+ 253        0    2181800 zram0
+ 179        0   61071360 mmcblk0
+ 179        1       1024 mmcblk0p1
+ 179        2        512 mmcblk0p2
+ 179        3      20480 mmcblk0p3
+ 179        4       1024 mmcblk0p4
+ 179        5      32768 mmcblk0p5
+ 179        6      65536 mmcblk0p6
+ 179        7      23144 mmcblk0p7
+ 179        8      32768 mmcblk0p8
+ 179        9       8192 mmcblk0p9
+ 179       10      11128 mmcblk0p10
+ 179       11       8192 mmcblk0p11
+ 179       12       2048 mmcblk0p12
+ 179       13       3072 mmcblk0p13
+ 179       14      65536 mmcblk0p14
+ 179       15      11264 mmcblk0p15
+ 179       16     102400 mmcblk0p16
+ 179       17       1024 mmcblk0p17
+ 179       18       1024 mmcblk0p18
+ 179       19      16384 mmcblk0p19
+ 179       20       1024 mmcblk0p20
+ 179       21      32768 mmcblk0p21
+ 179       22      65536 mmcblk0p22
+ 179       23       8192 mmcblk0p23
+ 179       24       5120 mmcblk0p24
+ 179       25       8192 mmcblk0p25
+ 179       26       8192 mmcblk0p26
+ 179       27      12288 mmcblk0p27
+ 179       28     102400 mmcblk0p28
+ 179       29       1024 mmcblk0p29
+ 179       30       1024 mmcblk0p30
+ 179       31      16384 mmcblk0p31
+ 259        0       1024 mmcblk0p32
+ 259        1      32768 mmcblk0p33
+ 259        2      65536 mmcblk0p34
+ 259        3       8192 mmcblk0p35
+ 259        4       9216 mmcblk0p36
+ 259        5    4194304 mmcblk0p37
+ 259        6       8192 mmcblk0p38
+ 259        7       8192 mmcblk0p39
+ 259        8       8192 mmcblk0p40
+ 259        9   56005600 mmcblk0p41
+ 259       10      44032 mmcblk0p42
+ 259       11      16384 mmcblk0p43
+ 252        0     151428 dm-0
+ 252        1     281704 dm-1
+ 252        2    2793472 dm-2
+ 252        3     151116 dm-3
+ 252        4       4094 dm-4
+ 252        5   56005600 dm-5
+ 252        6       4094 dm-6
+=== /proc/cmdline ===
+console=tty0 console=ttyS0,921600n1 vmalloc=400M slub_debug=OFZPU page_owner=on swiotlb=noforce androidboot.hardware=mt6765 maxcpus=8 loop.max_part=7 firmware_class.path=/vendor/firmware has_battery_removed=0 androidboot.boot_devices=bootdevice,soc/11230000.mmc,11230000.mmc ramoops.mem_address=0x47c90000 ramoops.mem_size=0xe0000 ramoops.pmsg_size=0x10000 ramoops.console_size=0x40000 bootopt=64S3,32N2,64N2 buildvariant=user root=/dev/ram  androidboot.slot_suffix=_a androidboot.slot=a androidboot.verifiedbootstate=orange sublcd=st7789v androidboot.atm=disabled androidboot.force_normal_boot=1 androidboot.meta_log_disable=0 mtk_printk_ctrl.disable_uart=0 androidboot.serialno=359491430378826 androidboot.bootreason=reboot gpt=1 usb2jtag_mode=0 androidboot.dtb_idx=0 androidboot.dtbo_idx=0

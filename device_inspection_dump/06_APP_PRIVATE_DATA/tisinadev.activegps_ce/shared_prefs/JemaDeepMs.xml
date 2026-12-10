@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="ProcessRestarts" value="0" />
+    <long name="CpuMillisStartTime" value="1796635518933" />
+    <long name="CpuMillisSoFar" value="438" />
+    <long name="CpuStatProcessTime" value="0" />
+    <long name="CpuStatTotalTime" value="0" />
+</map>

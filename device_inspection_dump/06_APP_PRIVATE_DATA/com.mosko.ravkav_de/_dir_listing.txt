@@ -1,0 +1,18 @@
+/data/user_de/0/com.mosko.ravkav:
+total 44
+drwx------   4 u0_a147 u0_a147        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a147 u0_a147_cache  4096 2026-11-17 16:24 cache
+drwxrws--x   2 u0_a147 u0_a147_cache  4096 2026-12-06 13:48 code_cache
+
+/data/user_de/0/com.mosko.ravkav/cache:
+total 16
+drwxrws--x 2 u0_a147 u0_a147_cache 4096 2026-11-17 16:24 .
+drwx------ 4 u0_a147 u0_a147       4096 2026-11-17 16:24 ..
+
+/data/user_de/0/com.mosko.ravkav/code_cache:
+total 200
+drwxrws--x 2 u0_a147 u0_a147_cache   4096 2026-12-06 13:48 .
+drwx------ 4 u0_a147 u0_a147         4096 2026-11-17 16:24 ..
+-r-------- 1 u0_a147 u0_a147_cache  40212 2026-12-06 13:48 com.android.opengl.shaders_cache
+-r-------- 1 u0_a147 u0_a147_cache 136292 2026-11-23 11:30 com.android.skia.shaders_cache

@@ -1,0 +1,25 @@
+/data/user_de/0/com.flash.alarm:
+total 52
+drwx------   5 u0_a111 u0_a111        4096 2026-07-06 17:03 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a111 u0_a111_cache  4096 2026-07-06 17:03 cache
+drwxrws--x   2 u0_a111 u0_a111_cache  4096 2026-07-06 17:03 code_cache
+drwxrwx--x   2 u0_a111 u0_a111        4096 2026-07-06 17:03 shared_prefs
+
+/data/user_de/0/com.flash.alarm/cache:
+total 16
+drwxrws--x 2 u0_a111 u0_a111_cache 4096 2026-07-06 17:03 .
+drwx------ 5 u0_a111 u0_a111       4096 2026-07-06 17:03 ..
+
+/data/user_de/0/com.flash.alarm/code_cache:
+total 136
+drwxrws--x 2 u0_a111 u0_a111_cache  4096 2026-07-06 17:03 .
+drwx------ 5 u0_a111 u0_a111        4096 2026-07-06 17:03 ..
+-r-------- 1 u0_a111 u0_a111_cache 21788 2026-07-06 17:03 com.android.opengl.shaders_cache
+-r-------- 1 u0_a111 u0_a111_cache 86704 2026-07-06 17:03 com.android.skia.shaders_cache
+
+/data/user_de/0/com.flash.alarm/shared_prefs:
+total 24
+drwxrwx--x 2 u0_a111 u0_a111 4096 2026-07-06 17:03 .
+drwx------ 5 u0_a111 u0_a111 4096 2026-07-06 17:03 ..
+-rw-rw---- 1 u0_a111 u0_a111 1281 2026-07-06 17:03 flash_alarm_store_v1.xml

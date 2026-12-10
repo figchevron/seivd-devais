@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="measurement_enabled_from_api" value="true" />
+    <long name="last_upload" value="1796647463384" />
+    <long name="first_open_time" value="1784759734313" />
+    <string name="gmp_app_id">1:461057732419:android:285072dc60c1d7fbf889f6</string>
+    <string name="app_instance_id">559a7e7dd6fcc18eacaaaf2dba7aa8a6</string>
+    <boolean name="app_backgrounded" value="true" />
+    <long name="health_monitor:start" value="1783344803683" />
+    <boolean name="deferred_analytics_collection" value="true" />
+    <long name="last_delete_stale" value="79157" />
+    <boolean name="measurement_enabled" value="true" />
+    <string name="previous_os_version">11</string>
+    <boolean name="has_been_opened" value="true" />
+    <string name="health_monitor:value">2WC43042:Event created with reverse previous/current timestamps. appId, name: com.socialnmobile.dictapps.notepad.color.note, _ab</string>
+    <boolean name="allow_remote_dynamite" value="true" />
+    <long name="last_pause_time" value="1783395324325" />
+    <long name="midnight_offset" value="38163487" />
+    <boolean name="start_new_session" value="true" />
+    <long name="health_monitor:count" value="22" />
+    <long name="last_upload_attempt" value="1796647503035" />
+</map>

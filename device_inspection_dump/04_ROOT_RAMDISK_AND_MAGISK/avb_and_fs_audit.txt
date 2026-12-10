@@ -1,0 +1,5 @@
+=== blockdev & filesystem audit ===
+/dev/block/dm-0 ro=1 sz=155062272
+/dev/block/dm-1 ro=1 sz=288464896
+/dev/block/dm-2 ro=1 sz=2860515328
+tune2fs 1.45.4 (23-Sep-2019)

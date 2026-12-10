@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="key_china_account_has_skipped" value="true" />
+    <boolean name="key_account_has_skiped" value="true" />
+</map>

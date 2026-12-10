@@ -1,0 +1,144 @@
+/data/data/com.flash.updater:
+total 80
+drwx------   8 u0_a66 u0_a66        4096 2026-09-17 18:16 .
+drwxrwx--x 196 system system       20480 2026-07-06 17:04 ..
+drwxrws--x   3 u0_a66 u0_a66_cache  4096 2026-09-17 18:20 cache
+drwxrws--x   2 u0_a66 u0_a66_cache  4096 2026-07-22 23:43 code_cache
+drwxrwx--x   2 u0_a66 u0_a66        4096 2026-09-17 18:16 databases
+drwxrwx--x   4 u0_a66 u0_a66        4096 2026-10-17 08:25 files
+drwxrwx--x   2 u0_a66 u0_a66        4096 2026-09-17 18:16 no_backup
+drwxrwx--x   2 u0_a66 u0_a66        4096 2026-07-06 17:05 shared_prefs
+
+/data/data/com.flash.updater/cache:
+total 4020
+drwxrws--x 3 u0_a66 u0_a66_cache    4096 2026-09-17 18:20 .
+drwx------ 8 u0_a66 u0_a66          4096 2026-09-17 18:16 ..
+-rw------- 1 u0_a66 u0_a66_cache 4086155 2026-09-17 18:16 com.flash.updater.apk
+drwx--S--- 2 u0_a66 u0_a66_cache    4096 2026-07-23 00:40 preload_install
+
+/data/data/com.flash.updater/cache/preload_install:
+total 599488
+drwx--S--- 2 u0_a66 u0_a66_cache      4096 2026-07-23 00:40 .
+drwxrws--x 3 u0_a66 u0_a66_cache      4096 2026-09-17 18:20 ..
+-rw------- 1 u0_a66 u0_a66_cache  30919473 2026-07-23 00:21 ActiveGPS.apk
+-rw------- 1 u0_a66 u0_a66_cache   5950496 2026-07-23 00:31 ColorNote.apk
+-rw------- 1 u0_a66 u0_a66_cache   5188999 2026-07-23 00:19 HebDate Hebrew Calendar.apk
+-rw------- 1 u0_a66 u0_a66_cache  23859948 2026-09-03 15:08 Music Editor.apk
+-rw------- 1 u0_a66 u0_a66_cache  19884724 2026-07-22 23:44 Musicolet.apk
+-rw------- 1 u0_a66 u0_a66_cache   5860731 2026-07-23 00:40 Ravkav.apk
+-rw------- 1 u0_a66 u0_a66_cache   1636347 2026-07-23 00:31 Tfilon.apk
+-rw------- 1 u0_a66 u0_a66_cache  45030761 2026-07-22 23:54 Translate.apk
+-rw-r--r-- 1 u0_a66 u0_a66_cache 256689906 2026-09-17 18:20 soundcore.apk
+-rw-r--r-- 1 u0_a66 u0_a66_cache  60720927 2026-09-17 18:20 אנקי לתורה.apk
+-rw------- 1 u0_a66 u0_a66_cache 115186494 2026-07-22 23:45 היהודי החכם.apk
+-rw------- 1 u0_a66 u0_a66_cache  37376767 2026-07-22 23:47 מובידוס.apk
+-rw------- 1 u0_a66 u0_a66_cache   5469927 2026-09-09 15:30 מחשבון.apk
+
+/data/data/com.flash.updater/code_cache:
+total 16
+drwxrws--x 2 u0_a66 u0_a66_cache 4096 2026-07-22 23:43 .
+drwx------ 8 u0_a66 u0_a66       4096 2026-09-17 18:16 ..
+
+/data/data/com.flash.updater/databases:
+total 340
+drwxrwx--x 2 u0_a66 u0_a66   4096 2026-09-17 18:16 .
+drwx------ 8 u0_a66 u0_a66   4096 2026-09-17 18:16 ..
+-rw-rw---- 1 u0_a66 u0_a66  86016 2026-07-06 16:59 com.google.android.datatransport.events
+-rw-rw---- 1 u0_a66 u0_a66      0 2026-07-06 16:59 com.google.android.datatransport.events-journal
+-rw-rw---- 1 u0_a66 u0_a66 200704 2026-07-06 17:00 google_app_measurement.db
+-rw-rw---- 1 u0_a66 u0_a66      0 2026-07-06 17:00 google_app_measurement.db-journal
+-rw-rw---- 1 u0_a66 u0_a66  16384 2026-07-06 17:00 google_app_measurement_local.db
+-rw-rw---- 1 u0_a66 u0_a66      0 2026-07-06 17:00 google_app_measurement_local.db-journal
+
+/data/data/com.flash.updater/files:
+total 144
+drwxrwx--x 4 u0_a66 u0_a66  4096 2026-10-17 08:25 .
+drwx------ 8 u0_a66 u0_a66  4096 2026-09-17 18:16 ..
+drwx------ 6 u0_a66 u0_a66  4096 2026-07-06 16:59 .com.google.firebase.crashlytics.files.v2:com.flash.updater
+-rw-r--r-- 1 u0_a66 root       4 2026-09-17 18:19 .wd
+-rw------- 1 u0_a66 u0_a66   566 2026-09-17 18:16 PersistedInstallation.W0RFRkFVTFRd+MToxMDcyODA0NzQxODphbmRyb2lkOmFhZTkxZDNkMjNhMjZiNDU4MTg2MDM.json
+drwx------ 2 u0_a66 u0_a66  4096 2026-07-06 16:59 datastore
+-rw-r--r-- 1 u0_a66 u0_a66    22 2026-09-17 18:19 flash_preload.policy
+-rw-r--r-- 1 root   root     136 2026-09-17 18:18 flash_visibility.json
+-rw------- 1 u0_a66 u0_a66     0 2026-09-17 18:16 generatefid.lock
+-rw------- 1 u0_a66 u0_a66     4 2026-09-17 18:16 google_app_measurement.db
+-rw------- 1 u0_a66 u0_a66   327 2026-07-06 17:05 hebron.list
+-rw------- 1 u0_a66 u0_a66   539 2026-07-06 17:05 hebron_allow.bin
+-rw-rw---- 1 u0_a66 u0_a66 46942 2026-07-07 08:51 pending_crash.json
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater:
+total 56
+drwx------ 6 u0_a66 u0_a66 4096 2026-07-06 16:59 .
+drwxrwx--x 4 u0_a66 u0_a66 4096 2026-10-17 08:25 ..
+-rw------- 1 u0_a66 u0_a66  766 2026-09-17 18:16 com.crashlytics.settings.json
+drwx------ 2 u0_a66 u0_a66 4096 2026-09-17 18:16 native-reports
+drwx------ 4 u0_a66 u0_a66 4096 2026-07-06 16:59 open-sessions
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-06 16:59 priority-reports
+drwx------ 2 u0_a66 u0_a66 4096 2026-09-17 18:16 reports
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/native-reports:
+total 16
+drwx------ 2 u0_a66 u0_a66 4096 2026-09-17 18:16 .
+drwx------ 6 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/open-sessions:
+total 32
+drwx------ 4 u0_a66 u0_a66 4096 2026-07-06 16:59 .
+drwx------ 6 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-06 16:59 6A4BB4AB03DF00010821C9D84E780FEB
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-07 08:51 6A4C93EB01F9000115F0C9D84E780FEB
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/open-sessions/6A4BB4AB03DF00010821C9D84E780FEB:
+total 52
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-06 16:59 .
+drwx------ 4 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+-rw------- 1 u0_a66 u0_a66    0 2026-07-06 16:59 aqs.c955401f57da45e7885f04e4e0d6483f
+-rw------- 1 u0_a66 u0_a66  107 2026-07-06 16:59 internal-keys
+-rw------- 1 u0_a66 u0_a66  110 2026-07-06 16:59 keys
+-rw------- 1 u0_a66 u0_a66   29 2026-07-06 16:59 user-data
+-rw------- 1 u0_a66 u0_a66 4096 2026-07-06 17:00 userlog
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/open-sessions/6A4C93EB01F9000115F0C9D84E780FEB:
+total 52
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-07 08:51 .
+drwx------ 4 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+-rw------- 1 u0_a66 u0_a66  107 2026-07-07 08:51 internal-keys
+-rw------- 1 u0_a66 u0_a66  110 2026-07-07 08:51 keys
+-rw------- 1 u0_a66 u0_a66  788 2026-07-07 08:51 report
+-rw------- 1 u0_a66 u0_a66    0 2026-07-07 08:51 start-time
+-rw------- 1 u0_a66 u0_a66   29 2026-07-07 08:51 user-data
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/priority-reports:
+total 16
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-06 16:59 .
+drwx------ 6 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+
+/data/data/com.flash.updater/files/.com.google.firebase.crashlytics.files.v2:com.flash.updater/reports:
+total 16
+drwx------ 2 u0_a66 u0_a66 4096 2026-09-17 18:16 .
+drwx------ 6 u0_a66 u0_a66 4096 2026-07-06 16:59 ..
+
+/data/data/com.flash.updater/files/datastore:
+total 32
+drwx------ 2 u0_a66 u0_a66 4096 2026-07-06 16:59 .
+drwxrwx--x 4 u0_a66 u0_a66 4096 2026-10-17 08:25 ..
+-rw------- 1 u0_a66 u0_a66   50 2026-07-06 16:59 firebase_session_Y29tLmZsYXNoLnVwZGF0ZXI=_data.preferences_pb
+-rw------- 1 u0_a66 u0_a66  212 2026-09-17 18:16 firebase_session_Y29tLmZsYXNoLnVwZGF0ZXI=_settings.preferences_pb
+
+/data/data/com.flash.updater/no_backup:
+total 20
+drwxrwx--x 2 u0_a66 u0_a66 4096 2026-09-17 18:16 .
+drwx------ 8 u0_a66 u0_a66 4096 2026-09-17 18:16 ..
+-rw------- 1 u0_a66 u0_a66    0 2026-09-17 18:16 com.google.android.gms.appid-no-backup
+
+/data/data/com.flash.updater/shared_prefs:
+total 88
+drwxrwx--x 2 u0_a66 u0_a66  4096 2026-07-06 17:05 .
+drwx------ 8 u0_a66 u0_a66  4096 2026-09-17 18:16 ..
+-rw-rw---- 1 u0_a66 u0_a66   626 2026-07-06 16:33 FirebaseHeartBeatW0RFRkFVTFRd+MToxMDcyODA0NzQxODphbmRyb2lkOmFhZTkxZDNkMjNhMjZiNDU4MTg2MDM.xml
+-rw-rw---- 1 u0_a66 u0_a66  6774 2026-12-09 20:41 apk_block_queue.xml
+-rw-rw---- 1 u0_a66 u0_a66  1143 2026-07-06 16:59 com.google.android.gms.measurement.prefs.xml
+-rw-rw---- 1 u0_a66 u0_a66   409 2026-09-17 18:19 com.google.firebase.crashlytics.xml
+-rw-rw---- 1 u0_a66 u0_a66   137 2026-09-17 18:16 com.google.firebase.messaging.xml
+-rw-rw---- 1 u0_a66 u0_a66 14638 2026-07-06 17:05 flash_updater_prefs.xml
+-rw-rw---- 1 u0_a66 u0_a66   172 2026-12-09 20:41 lock_sync_prefs.xml

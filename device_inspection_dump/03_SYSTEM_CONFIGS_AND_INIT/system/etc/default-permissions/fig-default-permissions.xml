@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<exceptions>
+    <!-- FIG Launcher -->
+    <exception package="com.fig.launcher">
+        <permission name="android.permission.READ_CALL_LOG" fixed="true"/>
+        <permission name="android.permission.READ_SMS" fixed="true"/>
+        <permission name="android.permission.CALL_PHONE" fixed="true"/>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="true"/>
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+        <permission name="android.permission.WRITE_CONTACTS" fixed="true"/>
+        <permission name="android.permission.ANSWER_PHONE_CALLS" fixed="true"/>
+    </exception>
+
+    <!-- FIG Service (Accessibility + Key Handler) -->
+    <exception package="com.fig.service">
+        <permission name="android.permission.CALL_PHONE" fixed="true"/>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="true"/>
+        <permission name="android.permission.ANSWER_PHONE_CALLS" fixed="true"/>
+        <permission name="android.permission.READ_CALL_LOG" fixed="true"/>
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+        <permission name="android.permission.WRITE_CONTACTS" fixed="true"/>
+        <permission name="android.permission.READ_SMS" fixed="true"/>
+    </exception>
+
+    <!-- FIG Share -->
+    <exception package="com.fig.share">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="true"/>
+        <permission name="android.permission.ACCESS_COARSE_LOCATION" fixed="true"/>
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.BLUETOOTH_CONNECT" fixed="true"/>
+        <permission name="android.permission.BLUETOOTH_SCAN" fixed="true"/>
+        <permission name="android.permission.BLUETOOTH_ADVERTISE" fixed="true"/>
+    </exception>
+
+    <!-- FIG SIM Lock -->
+    <exception package="com.fig.simlock">
+        <permission name="android.permission.READ_PHONE_STATE" fixed="true"/>
+        <permission name="android.permission.CALL_PHONE" fixed="true"/>
+    </exception>
+
+    <!-- Flash Updater -->
+    <exception package="com.flash.updater">
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.READ_PHONE_STATE" fixed="true"/>
+    </exception>
+
+    <!-- FIG Ringtone -->
+    <exception package="com.fig.ringtone">
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+        <permission name="android.permission.WRITE_CONTACTS" fixed="true"/>
+    </exception>
+
+    <!-- Hebrew Calendar -->
+    <exception package="com.fig.calendar">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="true"/>
+        <permission name="android.permission.ACCESS_COARSE_LOCATION" fixed="true"/>
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="true"/>
+    </exception>
+
+    <!-- Fossify Gallery -->
+    <exception package="org.fossify.gallery">
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.ACCESS_MEDIA_LOCATION" fixed="true"/>
+    </exception>
+
+    <!-- Fossify Notes -->
+    <exception package="org.fossify.notes">
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+    </exception>
+
+    <!-- File Manager -->
+    <exception package="com.fig.filemanager">
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+    </exception>
+
+    <!-- TT9 Keyboard -->
+    <exception package="io.github.sspanak.tt9">
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+        <permission name="android.permission.READ_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.WRITE_EXTERNAL_STORAGE" fixed="true"/>
+        <permission name="android.permission.RECORD_AUDIO" fixed="true"/>
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="true"/>
+    </exception>
+
+    <!-- HeliBoard Keyboard -->
+    <exception package="helium314.keyboard">
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+    </exception>
+
+    <!-- ContactGuard -->
+    <exception package="com.fig.contactguard">
+        <permission name="android.permission.READ_CONTACTS" fixed="true"/>
+        <permission name="android.permission.WRITE_CONTACTS" fixed="true"/>
+    </exception>
+
+    <!-- ActiveGPS -->
+    <exception package="tisinadev.activegps">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="true"/>
+        <permission name="android.permission.ACCESS_COARSE_LOCATION" fixed="true"/>
+        <permission name="android.permission.ACCESS_BACKGROUND_LOCATION" fixed="true"/>
+        <permission name="android.permission.ACTIVITY_RECOGNITION" fixed="true"/>
+    </exception>
+</exceptions>

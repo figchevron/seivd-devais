@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="nav" value="true" />
+    <boolean name="game" value="false" />
+    <boolean name="startClicked" value="false" />
+    <boolean name="shop" value="false" />
+    <boolean name="social" value="true" />
+    <string name="gpsPriority">High</string>
+    <boolean name="photo" value="false" />
+    <string name="gps_priority">High</string>
+    <boolean name="hike" value="false" />
+    <boolean name="marine" value="false" />
+    <float name="min_time_ms" value="10.0" />
+    <string name="userActions">FirstScreenDisplay:1794100991765;Deselect hike:1794101010552;Deselect game:1794101011043;Select photo:1794101011132;Select marine:1794101011142;Select sport:1794101011153;Select nav:1794101011162;Select timeline:1794101011171;Select shop:1794101011181;Select social:1794101011192;Select game:1794101011202;Select hike:1794101011215;Select travel:1794101011223;Select tag:1794101011230;Deselect shop:1794101015028;Deselect photo:1794101018720;Deselect marine:1794101018997;NextClickedEnough:1794101021413;SecondScreenDisplay:1794101021450;StartClicked:1794101023237;SettingsClicked:1794101025197;SetGPSMode Medium:1794101025295;SetGPSMode Medium:1794101025303;SetGPSMode High:1794101031809;ClickSettingsSubmit:1794101036229;SettingsClicked:1794101039012;SetGPSMode High:1794101039091;SetGPSMode High:1794101039098;ClickSettingsSubmit:1794101041044;ClickOn:1794101049914;ClickOff:1794101050755;ClickOn:1794101051104;ClickOff:1794101052947;ClickOn:1794101054307;ClickOff:1794101303043;</string>
+    <boolean name="isEnteredSettings" value="true" />
+    <long name="min_distance" value="1000" />
+    <boolean name="timeline" value="true" />
+    <boolean name="tag" value="true" />
+    <boolean name="travel" value="true" />
+    <boolean name="sport" value="true" />
+</map>

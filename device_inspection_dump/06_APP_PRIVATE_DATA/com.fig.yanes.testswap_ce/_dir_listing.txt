@@ -1,0 +1,31 @@
+/data/data/com.fig.yanes.testswap:
+total 64
+drwx------   6 u0_a81 u0_a81        4096 2026-12-07 13:57 .
+drwxrwx--x 196 system system       20480 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a81 u0_a81_cache  4096 2026-12-07 13:57 cache
+drwxrws--x   2 u0_a81 u0_a81_cache  4096 2026-12-07 13:57 code_cache
+drwxrwx--x   2 u0_a81 u0_a81        4096 2026-12-07 13:57 files
+drwxrwx--x   2 u0_a81 u0_a81        4096 2026-12-07 13:57 shared_prefs
+
+/data/data/com.fig.yanes.testswap/cache:
+total 16
+drwxrws--x 2 u0_a81 u0_a81_cache 4096 2026-12-07 13:57 .
+drwx------ 6 u0_a81 u0_a81       4096 2026-12-07 13:57 ..
+
+/data/data/com.fig.yanes.testswap/code_cache:
+total 16
+drwxrws--x 2 u0_a81 u0_a81_cache 4096 2026-12-07 13:57 .
+drwx------ 6 u0_a81 u0_a81       4096 2026-12-07 13:57 ..
+
+/data/data/com.fig.yanes.testswap/files:
+total 1612
+drwxrwx--x 2 u0_a81 u0_a81    4096 2026-12-07 13:57 .
+drwx------ 6 u0_a81 u0_a81    4096 2026-12-07 13:57 ..
+-rw-r--r-- 1 u0_a81 u0_a81 1602436 2026-12-07 13:57 flash-new.apk
+-rw------- 1 u0_a81 u0_a81       8 2026-12-07 13:57 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+-rw-r--r-- 1 u0_a81 u0_a81    9975 2026-12-07 13:57 swap_steps.sh
+
+/data/data/com.fig.yanes.testswap/shared_prefs:
+total 16
+drwxrwx--x 2 u0_a81 u0_a81 4096 2026-12-07 13:57 .
+drwx------ 6 u0_a81 u0_a81 4096 2026-12-07 13:57 ..

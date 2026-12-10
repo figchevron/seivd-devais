@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="ONBOARDING_AUDIO_NOTICE_ACKNOWLEDGED" value="true" />
+    <boolean name="ONBOARDING_LANGUAGE_AUTO_DETECTION_ACKNOWLEDGED" value="true" />
+    <boolean name="ONBOARDING_NEW_SPEECH_EXPERIENCE_ACKNOWLEDGED" value="true" />
+</map>

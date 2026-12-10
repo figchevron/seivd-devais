@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="next_alarm_id" value="20" />
+    <long name="wall_minus_elapsed_anchor" value="1783346307147" />
+    <boolean name="initialized_defaults" value="true" />
+    <string name="alarms_json">[{&quot;id&quot;:1,&quot;hour&quot;:8,&quot;minute&quot;:30,&quot;enabled&quot;:false,&quot;label&quot;:&quot;&quot;,&quot;daysMask&quot;:63,&quot;isQuickNap&quot;:false,&quot;explicitTriggerAtMs&quot;:0,&quot;weeklyDaySlot&quot;:0,&quot;relativeZmanMode&quot;:0,&quot;relativeOffsetMinutes&quot;:20,&quot;skipUntilAfterMs&quot;:0,&quot;useDefaultMissions&quot;:true,&quot;customMissions&quot;:[],&quot;difficulty&quot;:1,&quot;mathCount&quot;:3,&quot;shakeCount&quot;:35,&quot;levelSeconds&quot;:8,&quot;stepCount&quot;:20,&quot;volumePercent&quot;:100,&quot;crescendoSeconds&quot;:0,&quot;soundMode&quot;:0,&quot;customSoundUri&quot;:&quot;&quot;,&quot;customSoundTitle&quot;:&quot;&quot;,&quot;speakerTurboBoost&quot;:true,&quot;vibrate&quot;:true,&quot;flashTorch&quot;:false,&quot;snoozeMaxCount&quot;:-1,&quot;snoozeMinutes&quot;:5,&quot;wakeUpCheckMinutes&quot;:-1}]</string>
+    <int name="next_scheduled_alarm_id" value="-1" />
+    <long name="next_scheduled_trigger_ms" value="9223372036854775807" />
+</map>

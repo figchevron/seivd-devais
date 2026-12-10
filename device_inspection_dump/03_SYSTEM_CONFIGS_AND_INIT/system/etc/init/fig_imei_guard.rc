@@ -1,0 +1,10 @@
+service fig_imei_guard /system/bin/sh /system/etc/init/fig_imei_guard.sh
+    class late_start
+    user root
+    group root system radio
+    oneshot
+    disabled
+    seclabel u:r:shell:s0
+
+on property:sys.boot_completed=1
+    start fig_imei_guard

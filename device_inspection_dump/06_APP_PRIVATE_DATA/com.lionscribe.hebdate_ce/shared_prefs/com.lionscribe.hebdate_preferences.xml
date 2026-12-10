@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="preferences_navigator_land_item_3" value="true" />
+    <string name="preferences_default_reminder">10</string>
+    <boolean name="preferences_navigator_land_item_4" value="false" />
+    <boolean name="preferences_navigator_land_item_5" value="true" />
+    <boolean name="preferences_navigator_land_item_6" value="true" />
+    <boolean name="preferences_navigator_land_item_0" value="true" />
+    <boolean name="preferences_navigator_land_item_1" value="true" />
+    <boolean name="preferences_learning_show_mishna" value="true" />
+    <boolean name="preferences_navigator_land_item_2" value="false" />
+    <string name="preferences_week_starts">0</string>
+    <boolean name="preferences_holiday_israel" value="true" />
+    <boolean name="preferences_learning_show_dirshu_halacha" value="true" />
+    <int name="preferences_default_location" value="21" />
+    <boolean name="preferences_month_view_show_details_other_month" value="true" />
+    <boolean name="preferences_month_view_show_event_details" value="true" />
+    <boolean name="preferences_hebdatebar_dusk" value="true" />
+    <boolean name="preferences_learning_show_rambam_one" value="true" />
+    <boolean name="preferences_show_sefira_in_monthview" value="true" />
+    <boolean name="preferences_learning_show_chafetzchaim" value="true" />
+    <boolean name="preferences_learning_show_tanya" value="true" />
+    <float name="preferences_month_view_font_scale" value="1.3529934" />
+    <boolean name="preferences_month_view_show_title_all_months" value="true" />
+    <boolean name="preferences_learning_show_mishna_perek" value="true" />
+    <string name="preferences_language"></string>
+    <float name="preferences_info_view_font_scale" value="1.3184897" />
+    <boolean name="preferences_floating_toolbars" value="false" />
+    <boolean name="preferences_use_endletters_in_hebrew_years" value="true" />
+    <boolean name="preferences_hide_banners" value="true" />
+    <string name="preferences_month_view_double_tap_action">3</string>
+    <boolean name="preferences_user_accepted_disclosure" value="true" />
+    <boolean name="preferences_month_view_left_up_flipped" value="false" />
+    <boolean name="preferences_navigator_port_item_4" value="false" />
+    <boolean name="preferences_learning_show_rambam_three" value="true" />
+    <boolean name="preferences_navigator_port_item_3" value="true" />
+    <boolean name="preferences_navigator_port_item_2" value="false" />
+    <boolean name="preferences_learning_show_dafyomi" value="true" />
+    <boolean name="preferences_navigator_port_item_1" value="true" />
+    <int name="preferences_hebrew_text_direction" value="0" />
+    <boolean name="preferences_navigator_port_item_0" value="true" />
+    <boolean name="preferences_month_view_allow_pinch_zoom" value="true" />
+    <string name="preferences_month_right_to_left">0</string>
+    <boolean name="preferences_learning_show_dirshu_mussar" value="true" />
+    <string name="preferences_default_type_newest">630omCadEf-MdDnKrfLgOg-VcI2Iqig88nz1CHvEhsU=&#10;    </string>
+    <boolean name="preferences_learning_show_yerushalmi" value="true" />
+    <boolean name="preferences_navigator_port_item_6" value="true" />
+    <int name="preferences_default_cell_height" value="96" />
+    <boolean name="preferences_navigator_port_item_5" value="true" />
+    <boolean name="preferences_learning_show_maharan" value="true" />
+    <boolean name="preferences_hide_declined" value="false" />
+    <string name="preferences_month_view_show_alternate_day_on_top_options">1</string>
+    <boolean name="preferences_learning_show_halacha" value="true" />
+    <string name="preferences_home_tz">Asia/Jerusalem</string>
+    <boolean name="preferences_learning_show_amudyomi" value="true" />
+    <boolean name="preferences_month_view_show_event_time" value="false" />
+    <boolean name="preferences_hebdatebar_show_as_service" value="true" />
+    <string name="preference_defaultCalendar">PC Sync</string>
+    <int name="settings_version" value="2" />
+    <int name="preferences_last_location" value="21" />
+    <int name="ckChangeLog_last_version_code" value="706" />
+    <boolean name="preferences_zmanim_use_elevation" value="true" />
+    <boolean name="preferences_show_secular_holidays" value="true" />
+    <string name="preferences_twentyfour_hour_zmanim">0</string>
+    <float name="preferences_zmanim_view_font_scale" value="1.6975902" />
+    <boolean name="preferences_learning_show_likutei_halochos" value="true" />
+    <boolean name="preferences_strict_minchah_gedolah" value="false" />
+    <string name="preferences_recent_timezones">Asia/Jerusalem,Asia/Jerusalem,Asia/Jerusalem</string>
+    <boolean name="preferences_month_view_show_event_details_across_days" value="true" />
+    <boolean name="preferences_learning_show_nachyomi" value="true" />
+    <boolean name="preferences_show_names_in_hebrew" value="true" />
+    <string name="preferences_default_action_launch">7</string>
+    <string name="preferences_theme">light</string>
+    <boolean name="preferences_show_hebdatebar" value="true" />
+    <boolean name="preferences_show_seconds" value="true" />
+    <boolean name="preferences_details_view_allow_pinch_zoom" value="true" />
+    <boolean name="preferences_home_tz_enabled" value="false" />
+</map>

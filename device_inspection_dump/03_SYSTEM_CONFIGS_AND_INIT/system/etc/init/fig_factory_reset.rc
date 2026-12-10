@@ -1,0 +1,10 @@
+service fig_factory_reset /system/bin/sh /system/etc/init/fig_factory_reset.sh
+    class late_start
+    user root
+    group root system
+    oneshot
+    disabled
+    seclabel u:r:shell:s0
+
+on property:sys.fig.factory_reset=1
+    start fig_factory_reset

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="ecdh-keyb1c3d818cc952ed054676a7b6a736ad4">{&quot;appPublicKey&quot;:&quot;0427B01C2AE36B2B3A3FCF434F9A7BC6C1161F9D49ABED511E405C94E12106F04A2E2BBEE4ABF51D292DFDB31836D3BBD763EBC1BBD5CDF73BDE11CA78B1B3780C&quot;,&quot;appPrivateKey&quot;:&quot;7F49711D95F26BF0D200541167AF8AE002B76D6086E9625140711E18E4241E47&quot;,&quot;serverPublicKey&quot;:&quot;&quot;,&quot;keyIdent&quot;:&quot;1873e0bff5ce427f9cd402d80154c817&quot;}</string>
+    <string name="X-Key-Identb1c3d818cc952ed054676a7b6a736ad4">a396346f7fd148b8a59b2fc3e38eed23</string>
+</map>

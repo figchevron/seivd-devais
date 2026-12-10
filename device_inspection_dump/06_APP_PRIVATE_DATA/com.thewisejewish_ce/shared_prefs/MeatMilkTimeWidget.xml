@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="appWidgetNumber_17_notification" value="true" />
+    <boolean name="appWidgetNumber_20_notification" value="true" />
+    <boolean name="appWidgetNumber_26_notification" value="true" />
+    <boolean name="appWidgetNumber_21_notification" value="true" />
+    <boolean name="appWidgetNumber_4_notification" value="false" />
+    <boolean name="appWidgetNumber_27_notification" value="false" />
+    <boolean name="appWidgetNumber_19_notification" value="true" />
+</map>

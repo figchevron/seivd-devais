@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="preferred_touch_ime">com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME</string>
+</map>

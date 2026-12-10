@@ -1,0 +1,24 @@
+/data/user_de/0/com.google.android.apps.translate:
+total 52
+drwx------   5 u0_a137 u0_a137        4096 2026-07-22 23:55 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a137 u0_a137_cache  4096 2026-07-22 23:54 cache
+drwxrws--x   2 u0_a137 u0_a137_cache  4096 2026-11-09 23:33 code_cache
+drwxrwx--x   2 u0_a137 u0_a137        4096 2026-07-22 23:55 files
+
+/data/user_de/0/com.google.android.apps.translate/cache:
+total 16
+drwxrws--x 2 u0_a137 u0_a137_cache 4096 2026-07-22 23:54 .
+drwx------ 5 u0_a137 u0_a137       4096 2026-07-22 23:55 ..
+
+/data/user_de/0/com.google.android.apps.translate/code_cache:
+total 628
+drwxrws--x 2 u0_a137 u0_a137_cache   4096 2026-11-09 23:33 .
+drwx------ 5 u0_a137 u0_a137         4096 2026-07-22 23:55 ..
+-r-------- 1 u0_a137 u0_a137_cache 117216 2026-11-09 23:33 com.android.opengl.shaders_cache
+-r-------- 1 u0_a137 u0_a137_cache 498024 2026-11-09 23:33 com.android.skia.shaders_cache
+
+/data/user_de/0/com.google.android.apps.translate/files:
+total 16
+drwxrwx--x 2 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 5 u0_a137 u0_a137 4096 2026-07-22 23:55 ..

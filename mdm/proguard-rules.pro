@@ -1,0 +1,4 @@
+-keep public class com.fig.mdm.MdmAdminReceiver { *; }
+-keep public class com.fig.mdm.BootReceiver { *; }
+-keep public class com.fig.mdm.RelockReceiver { *; }
+-keep public class com.fig.mdm.MainActivity { *; }

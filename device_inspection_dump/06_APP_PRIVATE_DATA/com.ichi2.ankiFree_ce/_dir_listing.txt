@@ -1,0 +1,280 @@
+/data/data/com.ichi2.ankiFree:
+total 112
+drwx------  12 u0_a151 u0_a151        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:49 app_ACRA-approved
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:49 app_ACRA-unapproved
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:49 app_textures
+drwx------   3 u0_a151 u0_a151        4096 2026-07-06 17:00 app_webview
+drwxrws--x   5 u0_a151 u0_a151_cache  4096 2026-07-06 17:00 cache
+drwxrws--x   2 u0_a151 u0_a151_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:49 databases
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:50 files
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-10 02:49 no_backup
+drwxrwx--x   2 u0_a151 u0_a151        4096 2026-11-26 12:49 shared_prefs
+
+/data/data/com.ichi2.ankiFree/app_ACRA-approved:
+total 16
+drwxrwx--x  2 u0_a151 u0_a151 4096 2026-11-10 02:49 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+
+/data/data/com.ichi2.ankiFree/app_ACRA-unapproved:
+total 16
+drwxrwx--x  2 u0_a151 u0_a151 4096 2026-11-10 02:49 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+
+/data/data/com.ichi2.ankiFree/app_textures:
+total 16
+drwxrwx--x  2 u0_a151 u0_a151 4096 2026-11-10 02:49 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+
+/data/data/com.ichi2.ankiFree/app_webview:
+total 48
+drwx------  3 u0_a151 u0_a151 4096 2026-07-06 17:00 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+drwx------  6 u0_a151 u0_a151 4096 2026-11-24 13:07 Default
+-rw-------  1 u0_a151 u0_a151  153 2026-07-06 17:00 pref_store
+-rw-------  1 u0_a151 u0_a151    0 2026-11-10 02:49 variations_seed_new
+-rw-------  1 u0_a151 u0_a151    0 2026-12-07 14:04 variations_stamp
+-rw-------  1 u0_a151 u0_a151   24 2026-07-06 17:00 webview_data.lock
+
+/data/data/com.ichi2.ankiFree/app_webview/Default:
+total 116
+drwx------ 6 u0_a151 u0_a151  4096 2026-11-24 13:07 .
+drwx------ 3 u0_a151 u0_a151  4096 2026-07-06 17:00 ..
+drwx------ 3 u0_a151 u0_a151  4096 2026-11-24 13:06 GPUCache
+drwx------ 3 u0_a151 u0_a151  4096 2026-11-24 13:07 Local Storage
+drwx------ 2 u0_a151 u0_a151  4096 2026-11-24 13:07 Session Storage
+-rw------- 1 u0_a151 u0_a151 61440 2026-11-10 02:49 Web Data
+-rw------- 1 u0_a151 u0_a151     0 2026-11-10 02:49 Web Data-journal
+drwx------ 3 u0_a151 u0_a151  4096 2026-07-06 17:00 blob_storage
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a151 u0_a151 4096 2026-11-24 13:06 .
+drwx------ 6 u0_a151 u0_a151 4096 2026-11-24 13:07 ..
+-rw------- 1 u0_a151 u0_a151   24 2026-11-24 13:06 index
+drwx------ 2 u0_a151 u0_a151 4096 2026-11-24 13:06 index-dir
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a151 u0_a151 4096 2026-11-24 13:06 .
+drwx------ 3 u0_a151 u0_a151 4096 2026-11-24 13:06 ..
+-rw------- 1 u0_a151 u0_a151   48 2026-11-24 13:06 the-real-index
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/Local Storage:
+total 24
+drwx------ 3 u0_a151 u0_a151 4096 2026-11-24 13:07 .
+drwx------ 6 u0_a151 u0_a151 4096 2026-11-24 13:07 ..
+drwx------ 2 u0_a151 u0_a151 4096 2026-11-24 13:07 leveldb
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/Local Storage/leveldb:
+total 48
+drwx------ 2 u0_a151 u0_a151 4096 2026-11-24 13:07 .
+drwx------ 3 u0_a151 u0_a151 4096 2026-11-24 13:07 ..
+-rw------- 1 u0_a151 u0_a151    0 2026-11-24 13:07 000003.log
+-rw------- 1 u0_a151 u0_a151   16 2026-11-24 13:07 CURRENT
+-rw------- 1 u0_a151 u0_a151    0 2026-11-24 13:07 LOCK
+-rw------- 1 u0_a151 u0_a151  136 2026-11-24 13:07 LOG
+-rw------- 1 u0_a151 u0_a151   41 2026-11-24 13:07 MANIFEST-000001
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a151 u0_a151 4096 2026-11-24 13:07 .
+drwx------ 6 u0_a151 u0_a151 4096 2026-11-24 13:07 ..
+-rw------- 1 u0_a151 u0_a151   99 2026-11-24 13:07 000003.log
+-rw------- 1 u0_a151 u0_a151   16 2026-11-24 13:07 CURRENT
+-rw------- 1 u0_a151 u0_a151    0 2026-11-24 13:07 LOCK
+-rw------- 1 u0_a151 u0_a151  130 2026-11-24 13:07 LOG
+-rw------- 1 u0_a151 u0_a151   41 2026-11-24 13:07 MANIFEST-000001
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a151 u0_a151 4096 2026-07-06 17:00 .
+drwx------ 6 u0_a151 u0_a151 4096 2026-11-24 13:07 ..
+drwx------ 2 u0_a151 u0_a151 4096 2026-07-06 17:00 f7a87b05-1b1d-4f1c-9e7f-8e8bcffd5402
+
+/data/data/com.ichi2.ankiFree/app_webview/Default/blob_storage/f7a87b05-1b1d-4f1c-9e7f-8e8bcffd5402:
+total 16
+drwx------ 2 u0_a151 u0_a151 4096 2026-07-06 17:00 .
+drwx------ 3 u0_a151 u0_a151 4096 2026-07-06 17:00 ..
+
+/data/data/com.ichi2.ankiFree/cache:
+total 76
+drwxrws--x  5 u0_a151 u0_a151_cache  4096 2026-07-06 17:00 .
+drwx------ 12 u0_a151 u0_a151        4096 2026-11-17 16:24 ..
+-rw-------  1 u0_a151 u0_a151_cache 14572 2026-11-24 13:06 5242.jpg
+drwx--S---  6 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 WebView
+drwx--S---  3 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 data
+-rw-------  1 u0_a151 u0_a151_cache  2736 2026-11-24 13:07 notetype3334887946424753101.tmp
+-rw-------  1 u0_a151 u0_a151_cache  2736 2026-11-24 13:07 notetype8636176611045641137.tmp
+drwx--S---  2 u0_a151 u0_a151_cache  4096 2026-11-24 13:07 temp-photos
+
+/data/data/com.ichi2.ankiFree/cache/WebView:
+total 84
+drwx--S--- 6 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 .
+drwxrws--x 5 u0_a151 u0_a151_cache  4096 2026-07-06 17:00 ..
+drwx--S--- 2 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 Crash Reports
+drwx--S--- 6 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 Crashpad
+drwx--S--- 3 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 Default
+drwx--S--- 2 u0_a151 u0_a151_cache  4096 2026-11-10 02:49 SafeBrowsing
+-rw------- 1 u0_a151 u0_a151_cache 29628 2026-11-10 02:49 font_unique_name_table.pb
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 attachments
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 completed
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 new
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 pending
+-rw------- 1 u0_a151 u0_a151_cache   40 2026-07-06 17:00 settings.dat
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 HTTP Cache
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 4 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 Code Cache
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 js
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 wasm
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 4 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+-rw------- 1 u0_a151 u0_a151_cache   24 2026-11-10 02:49 index
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 index-dir
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+-rw------- 1 u0_a151 u0_a151_cache   48 2026-11-10 02:49 the-real-index
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 4 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+-rw------- 1 u0_a151 u0_a151_cache   24 2026-11-10 02:49 index
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 index-dir
+
+/data/data/com.ichi2.ankiFree/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+-rw------- 1 u0_a151 u0_a151_cache   48 2026-11-10 02:49 the-real-index
+
+/data/data/com.ichi2.ankiFree/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 6 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+
+/data/data/com.ichi2.ankiFree/cache/data:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwxrws--x 5 u0_a151 u0_a151_cache 4096 2026-07-06 17:00 ..
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 user
+
+/data/data/com.ichi2.ankiFree/cache/data/user:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 0
+
+/data/data/com.ichi2.ankiFree/cache/data/user/0:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 com.ichi2.ankiFree
+
+/data/data/com.ichi2.ankiFree/cache/data/user/0/com.ichi2.ankiFree:
+total 24
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 no_backup
+
+/data/data/com.ichi2.ankiFree/cache/data/user/0/com.ichi2.ankiFree/no_backup:
+total 20
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 .
+drwx--S--- 3 u0_a151 u0_a151_cache 4096 2026-11-10 02:49 ..
+-rw------- 1 u0_a151 u0_a151_cache    0 2026-07-06 17:00 androidx.work.workdb.lck
+
+/data/data/com.ichi2.ankiFree/cache/temp-photos:
+total 16
+drwx--S--- 2 u0_a151 u0_a151_cache 4096 2026-11-24 13:07 .
+drwxrws--x 5 u0_a151 u0_a151_cache 4096 2026-07-06 17:00 ..
+
+/data/data/com.ichi2.ankiFree/code_cache:
+total 16
+drwxrws--x  2 u0_a151 u0_a151_cache 4096 2026-11-17 16:24 .
+drwx------ 12 u0_a151 u0_a151       4096 2026-11-17 16:24 ..
+
+/data/data/com.ichi2.ankiFree/databases:
+total 64
+drwxrwx--x  2 u0_a151 u0_a151  4096 2026-11-10 02:49 .
+drwx------ 12 u0_a151 u0_a151  4096 2026-11-17 16:24 ..
+-rw-rw----  1 u0_a151 u0_a151 36864 2026-11-10 02:50 ankidroid.db
+-rw-rw----  1 u0_a151 u0_a151     0 2026-11-10 02:50 ankidroid.db-journal
+
+/data/data/com.ichi2.ankiFree/files:
+total 48
+drwxrwx--x  2 u0_a151 u0_a151 4096 2026-11-10 02:50 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+-rw-------  1 u0_a151 u0_a151   36 2026-11-10 02:49 ACRA-INSTALLATION
+-rw-------  1 u0_a151 u0_a151    2 2026-11-10 02:49 ACRA-limiter.json
+-rw-rw----  1 u0_a151 u0_a151   93 2026-12-07 12:15 androidx.appcompat.app.AppCompatDelegate.application_locales_record_file
+-rw-------  1 u0_a151 u0_a151    8 2026-11-10 02:50 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+
+/data/data/com.ichi2.ankiFree/no_backup:
+total 184
+drwxrwx--x  2 u0_a151 u0_a151   4096 2026-11-10 02:49 .
+drwx------ 12 u0_a151 u0_a151   4096 2026-11-17 16:24 ..
+-rw-rw----  1 u0_a151 u0_a151   4096 2026-11-10 02:49 androidx.work.workdb
+-rw-------  1 u0_a151 u0_a151  32768 2026-07-06 17:00 androidx.work.workdb-shm
+-rw-------  1 u0_a151 u0_a151 119512 2026-11-10 02:49 androidx.work.workdb-wal
+
+/data/data/com.ichi2.ankiFree/shared_prefs:
+total 56
+drwxrwx--x  2 u0_a151 u0_a151 4096 2026-11-26 12:49 .
+drwx------ 12 u0_a151 u0_a151 4096 2026-11-17 16:24 ..
+-rw-rw----  1 u0_a151 u0_a151  223 2026-11-10 02:49 AnkiDroid.xml
+-rw-rw----  1 u0_a151 u0_a151   65 2026-11-10 02:49 DeckPickerState.xml
+-rw-rw----  1 u0_a151 u0_a151  127 2026-11-10 02:49 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a151 u0_a151  127 2026-11-10 02:49 acra.xml
+-rw-rw----  1 u0_a151 u0_a151  512 2026-11-26 12:49 com.ichi2.ankiFree_preferences.xml

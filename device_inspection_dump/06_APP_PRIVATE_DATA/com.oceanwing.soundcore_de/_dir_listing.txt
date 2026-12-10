@@ -1,0 +1,24 @@
+/data/user_de/0/com.oceanwing.soundcore:
+total 52
+drwx------   5 u0_a150 u0_a150        4096 2026-11-22 10:26 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a150 u0_a150_cache  4096 2026-11-17 16:24 cache
+drwxrws--x   2 u0_a150 u0_a150_cache  4096 2026-11-22 10:29 code_cache
+drwxrwx--x   2 u0_a150 u0_a150        4096 2026-11-22 10:26 shared_prefs
+
+/data/user_de/0/com.oceanwing.soundcore/cache:
+total 16
+drwxrws--x 2 u0_a150 u0_a150_cache 4096 2026-11-17 16:24 .
+drwx------ 5 u0_a150 u0_a150       4096 2026-11-22 10:26 ..
+
+/data/user_de/0/com.oceanwing.soundcore/code_cache:
+total 308
+drwxrws--x 2 u0_a150 u0_a150_cache   4096 2026-11-22 10:29 .
+drwx------ 5 u0_a150 u0_a150         4096 2026-11-22 10:26 ..
+-r-------- 1 u0_a150 u0_a150_cache 127572 2026-11-22 10:29 com.android.opengl.shaders_cache
+-r-------- 1 u0_a150 u0_a150_cache 158616 2026-11-22 10:28 com.android.skia.shaders_cache
+
+/data/user_de/0/com.oceanwing.soundcore/shared_prefs:
+total 16
+drwxrwx--x 2 u0_a150 u0_a150 4096 2026-11-22 10:26 .
+drwx------ 5 u0_a150 u0_a150 4096 2026-11-22 10:26 ..

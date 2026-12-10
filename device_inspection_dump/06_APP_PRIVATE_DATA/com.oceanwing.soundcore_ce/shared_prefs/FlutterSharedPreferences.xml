@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="flutter.flutter__healing_param">{&quot;mode&quot;:0,&quot;scene&quot;:0,&quot;density&quot;:1,&quot;woodenFish&quot;:1,&quot;standingBell&quot;:0,&quot;guQin&quot;:0,&quot;bubble&quot;:1,&quot;rain&quot;:0,&quot;weather&quot;:&quot;sunny&quot;,&quot;spatialAudio&quot;:1,&quot;spaceSense&quot;:1,&quot;brightness&quot;:1,&quot;time&quot;:10.0,&quot;sleepInfo&quot;:&quot;&quot;}</string>
+    <boolean name="flutter.flutter__healing_guide_enter" value="true" />
+</map>

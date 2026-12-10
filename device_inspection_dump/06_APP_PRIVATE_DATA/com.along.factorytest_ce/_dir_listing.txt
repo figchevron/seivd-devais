@@ -1,0 +1,16 @@
+/data/data/com.along.factorytest:
+total 48
+drwx------   4 system system  4096 2026-07-22 23:43 .
+drwxrwx--x 196 system system 20480 2026-07-06 17:04 ..
+drwxrws--x   2 system system  4096 2026-07-22 23:43 cache
+drwxrws--x   2 system system  4096 2026-07-22 23:43 code_cache
+
+/data/data/com.along.factorytest/cache:
+total 16
+drwxrws--x 2 system system 4096 2026-07-22 23:43 .
+drwx------ 4 system system 4096 2026-07-22 23:43 ..
+
+/data/data/com.along.factorytest/code_cache:
+total 16
+drwxrws--x 2 system system 4096 2026-07-22 23:43 .
+drwx------ 4 system system 4096 2026-07-22 23:43 ..

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="dusk_69" value="true" />
+    <boolean name="limudim_preferences_learning_show_dirshu_halacha_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_dafyomi_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_mishna_perek_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_likutei_halochos_76" value="false" />
+    <float name="fontsize_76" value="1.2" />
+    <boolean name="limudim_preferences_learning_show_maharan_76" value="false" />
+    <boolean name="limudim_preferences_learning_show_dirshu_mussar_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_mishna_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_nachyomi_76" value="true" />
+    <int name="transparency_76" value="50" />
+    <boolean name="darkbackground45" value="false" />
+    <string name="color_69">gray</string>
+    <boolean name="limudim_preferences_learning_show_halacha_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_tanya_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_yerushalmi_76" value="true" />
+    <boolean name="dusk_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_amudyomi_76" value="true" />
+    <boolean name="darkbackground18" value="false" />
+    <boolean name="limudim_preferences_learning_show_rambam_one_76" value="true" />
+    <boolean name="limudim_preferences_learning_show_rambam_three_76" value="false" />
+    <boolean name="darkbackground33" value="false" />
+    <boolean name="limudim_preferences_learning_show_chafetzchaim_76" value="true" />
+    <boolean name="darkbackground32" value="false" />
+    <boolean name="darkbackground76" value="true" />
+    <string name="color_76">black</string>
+</map>

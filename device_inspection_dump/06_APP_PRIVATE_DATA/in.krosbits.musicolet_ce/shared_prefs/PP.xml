@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="k_b_qsgn1" value="true" />
+    <int name="EQCHBL_40010" value="100" />
+    <int name="k_i_slptrh_h" value="0" />
+    <boolean name="k_b_aosptl" value="true" />
+    <boolean name="k_b_aaquet" value="true" />
+    <boolean name="k_i_slptrh_l" value="false" />
+    <int name="k_i_slptrh_m" value="1" />
+    <long name="k_l_psvnwidm" value="0" />
+    <boolean name="k_b_mn_upcsngs" value="true" />
+    <boolean name="B_R_AF" value="true" />
+    <int name="k_i_prmd_1" value="0" />
+    <int name="k_i_slptrh_n" value="1" />
+    <boolean name="k_b_qsfl1" value="true" />
+    <int name="k_i_prmd_40010" value="-1" />
+    <boolean name="k_b_mn_aa" value="true" />
+    <boolean name="k_b_glp" value="true" />
+    <boolean name="k_b_spasatail" value="false" />
+    <string name="CEQPR_40010_10">[0,0,0,42,0,0,0,0,0,0]</string>
+    <int name="k_b_fdod" value="0" />
+    <boolean name="k_b_mn_crcbex" value="true" />
+    <string name="S_PTH_SCN_J">[&quot;Storage\/primary\/Ringtones\/Musicolet&quot;]</string>
+    <int name="I_WIDTRS" value="90" />
+    <boolean name="k_b_qsar1" value="true" />
+    <boolean name="k_b_hdycmi" value="false" />
+    <int name="k_i_ffrwnp3" value="2" />
+    <string name="k_edpb">1</string>
+    <boolean name="k_b_accf" value="true" />
+    <string name="k_i_lmopscspsc">CPCc_A</string>
+    <long name="k_l_fldtciio" value="1784759637000" />
+    <string name="k_fldstruc">1</string>
+    <string name="PP_PBTNBH">0</string>
+    <string name="k_i_sflm_ob">0</string>
+    <boolean name="k_b_eqrefe" value="false" />
+    <boolean name="k_b_gnsubcme" value="true" />
+    <int name="EQSRVPTP_1" value="27" />
+    <boolean name="k_b_hwsie" value="false" />
+    <string name="k_etpb">2</string>
+    <string name="SEQMNMX">[-1500,1500]</string>
+    <boolean name="k_b_hwsic" value="false" />
+    <int name="B_R_AFL" value="3" />
+    <string name="k_s_wdthmaw"></string>
+    <boolean name="k_b_mtdc" value="true" />
+    <boolean name="k_b_ulcsyslc" value="false" />
+    <boolean name="B_PF_FILNMIOTTL" value="false" />
+    <int name="k_i_wdth" value="2" />
+    <boolean name="B_MLCKSN" value="true" />
+    <boolean name="B_GEN_SPT" value="true" />
+    <string name="SEQCF">[60000,230000,910000,3600000,14000000]</string>
+    <boolean name="k_b_atbkpe" value="true" />
+    <int name="k_b_fdid" value="0" />
+    <string name="EQSPJA">[&quot;{\&quot;presetName\&quot;:\&quot;Normal\&quot;,\&quot;levels\&quot;:[300,0,0,0,300]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Classical\&quot;,\&quot;levels\&quot;:[500,300,-200,400,400]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Dance\&quot;,\&quot;levels\&quot;:[600,0,200,400,100]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Flat\&quot;,\&quot;levels\&quot;:[0,0,0,0,0]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Folk\&quot;,\&quot;levels\&quot;:[300,0,0,200,-100]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Heavy Metal\&quot;,\&quot;levels\&quot;:[400,100,900,300,0]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Hip Hop\&quot;,\&quot;levels\&quot;:[500,300,0,100,300]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Jazz\&quot;,\&quot;levels\&quot;:[400,200,-200,200,500]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Pop\&quot;,\&quot;levels\&quot;:[-100,200,500,100,-200]}&quot;,&quot;{\&quot;presetName\&quot;:\&quot;Rock\&quot;,\&quot;levels\&quot;:[500,300,-100,300,500]}&quot;]</string>
+    <int name="k_f_plyptch4" value="10000" />
+    <boolean name="k_b_moau_1" value="true" />
+    <string name="k_i_tbabt">0</string>
+    <int name="EQNB_40010_0" value="10" />
+    <boolean name="k_b_sraarm" value="true" />
+    <int name="k_i_vbg_1" value="2" />
+    <int name="etu2" value="0" />
+    <boolean name="ppkdp" value="true" />
+    <boolean name="k_b_sskhpbt" value="true" />
+    <boolean name="k_b_clntfc" value="true" />
+    <boolean name="k_i_slptrh_gfls" value="false" />
+    <int name="EQSELP_40001_10" value="0" />
+    <int name="k_i_boclalatnp" value="1" />
+    <boolean name="k_b_dtplim" value="false" />
+    <boolean name="k_b_sbpvtact2" value="false" />
+    <boolean name="k_b_ar" value="true" />
+    <boolean name="k_b_gcls2" value="false" />
+    <boolean name="B_SYSLCSBG" value="true" />
+    <boolean name="k_b_al" value="true" />
+    <boolean name="k_b_alsubcme" value="true" />
+    <int name="EQVS_1" value="0" />
+    <boolean name="IREON_1" value="true" />
+    <boolean name="k_b_malare" value="false" />
+    <boolean name="k_b_mcme" value="false" />
+    <boolean name="k_b_w43sffrw" value="false" />
+    <boolean name="k_b_mstrcc" value="false" />
+    <string name="k_i_rnd_cqb">0</string>
+    <string name="CRBPR_1">{&quot;presetName&quot;:&quot;&quot;,&quot;level&quot;:1,&quot;settings&quot;:&quot;EnvironmentalReverb;roomLevel=0;roomHFLevel=0;decayTime=20000;decayHFRatio=2000;reflectionsLevel=-9000;reflectionsDelay=287;reverbLevel=2000;reverbDelay=100;diffusion=0;density=236&quot;}</string>
+    <boolean name="k_b_sclnot" value="true" />
+    <boolean name="k_b_rwum" value="true" />
+    <int name="k_i_lnvpscsp" value="7" />
+    <int name="k_i_vflta" value="0" />
+    <boolean name="k_b_gcnp" value="true" />
+    <boolean name="k_b_dsblaald" value="true" />
+    <string name="MINPBR">10</string>
+    <boolean name="k_b_cfmex" value="true" />
+    <boolean name="k_b_w31sadpl" value="false" />
+    <boolean name="k_b_sclqod" value="true" />
+    <string name="k_s_lrcff">d_sans</string>
+    <boolean name="k_b_npsctx" value="true" />
+    <boolean name="k_b_arsubcme" value="true" />
+    <int name="EQSELP_40010_3" value="0" />
+    <boolean name="k_b_w31sfv" value="true" />
+    <int name="EQSELP_40010_10" value="22" />
+    <int name="I_LSNBG" value="0" />
+    <int name="k_f_plyspd4" value="10000" />
+    <boolean name="k_b_rcmpaemy" value="true" />
+    <boolean name="k_b_mmpsb" value="true" />
+    <int name="EQBBS_40010" value="562" />
+    <boolean name="k_b_qspl1" value="true" />
+    <boolean name="k_b_qsque" value="true" />
+    <boolean name="k_b_mn_ex" value="true" />
+    <int name="EQSELP_40003_10" value="0" />
+    <boolean name="RCPOS" value="false" />
+    <int name="k_i_wdthnm" value="257640000" />
+    <boolean name="k_b_qsal1" value="true" />
+    <int name="k_s_rwd" value="10" />
+    <boolean name="B_PF_EXOSWP" value="false" />
+    <boolean name="k_b_cnfbrque" value="true" />
+    <int name="dfsrchen" value="0" />
+    <int name="k_i_armd" value="0" />
+    <boolean name="k_b_mn_crcbcm" value="true" />
+    <boolean name="k_b_mgne" value="false" />
+    <boolean name="k_imbgnp" value="true" />
+    <boolean name="k_b_usmpspm" value="false" />
+    <string name="k_i_prflrsc">0</string>
+    <int name="k_s_ffd" value="10" />
+    <int name="EQSRVPTP_40010" value="0" />
+    <string name="k_s_bbhv">0</string>
+    <boolean name="k_b_w31saa" value="true" />
+    <int name="EQBBS_1" value="5" />
+    <int name="k_i_lrcascsp" value="5" />
+    <int name="EQSELP_40010_31" value="0" />
+    <int name="k_b_mn_cp_blayt" value="85" />
+    <boolean name="k_b_atsc" value="true" />
+    <boolean name="k_b_w41sffrw" value="false" />
+    <boolean name="k_b_alaric" value="false" />
+    <string name="CEQPR_1_10">[-393,-160,-61,401,100,100,278,604,0,508]</string>
+    <int name="k_i_hdrmg_40010" value="18" />
+    <boolean name="k_b_ctrali" value="true" />
+    <boolean name="k_b_mare" value="false" />
+    <string name="THMR_BT">3</string>
+    <boolean name="IEQON_40010" value="false" />
+    <string name="CF_ADM">2</string>
+    <boolean name="k_b_mn_alex" value="false" />
+    <int name="I_FS_LYCS_DP" value="30" />
+    <boolean name="IEQON_1" value="false" />
+    <int name="EQCHBL_1" value="100" />
+    <boolean name="k_b_igbdmbev" value="false" />
+    <int name="EQSELP_1_10" value="22" />
+    <boolean name="k_b_pwm" value="true" />
+</map>

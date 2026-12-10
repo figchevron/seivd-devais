@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="APP_INSTALL_TIME_MILLIS" value="1784759734453" />
+    <long name="DAILY_UPDATE_SCHEDULE" value="1794434455837" />
+    <int name="check_payment" value="0" />
+    <int name="last_shown_screen" value="1" />
+    <int name="ADD_NEW_CLICKED" value="1" />
+    <long name="TIME_ALARM_ID" value="63" />
+    <int name="note_count_record" value="23" />
+    <set name="STATUSBAR_PINNED_NOTES_SET">
+        <string>152</string>
+    </set>
+    <long name="TIME_ALARM_SCHEDULE" value="1796943180000" />
+    <int name="PREF_TITLE_NOTI_NUMBER" value="1" />
+    <int name="DTAP_EDIT_COUNT" value="5" />
+</map>

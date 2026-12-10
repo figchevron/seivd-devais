@@ -1,0 +1,31 @@
+/data/data/com.mosko.ravkav:
+total 64
+drwx------   6 u0_a147 u0_a147        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a147 u0_a147_cache  4096 2026-11-11 20:16 cache
+drwxrws--x   2 u0_a147 u0_a147_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a147 u0_a147        4096 2026-11-11 20:16 databases
+drwxrwx--x   2 u0_a147 u0_a147        4096 2026-11-11 20:16 shared_prefs
+
+/data/data/com.mosko.ravkav/cache:
+total 16
+drwxrws--x 2 u0_a147 u0_a147_cache 4096 2026-11-11 20:16 .
+drwx------ 6 u0_a147 u0_a147       4096 2026-11-17 16:24 ..
+
+/data/data/com.mosko.ravkav/code_cache:
+total 16
+drwxrws--x 2 u0_a147 u0_a147_cache 4096 2026-11-17 16:24 .
+drwx------ 6 u0_a147 u0_a147       4096 2026-11-17 16:24 ..
+
+/data/data/com.mosko.ravkav/databases:
+total 8540
+drwxrwx--x 2 u0_a147 u0_a147    4096 2026-11-11 20:16 .
+drwx------ 6 u0_a147 u0_a147    4096 2026-11-17 16:24 ..
+-rw------- 1 u0_a147 u0_a147 8724480 2026-11-11 20:16 ravkav.sqlite3
+
+/data/data/com.mosko.ravkav/shared_prefs:
+total 32
+drwxrwx--x 2 u0_a147 u0_a147 4096 2026-11-11 20:16 .
+drwx------ 6 u0_a147 u0_a147 4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a147 u0_a147  119 2026-11-11 20:16 perf_img_scale.xml
+-rw-rw---- 1 u0_a147 u0_a147  173 2026-11-11 20:16 ravkav.xml

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="imei_auto_restore_target">359491430378826</string>
+    <long name="imei_auth_time" value="1784753066423" />
+    <int name="imei_ui_attempts" value="0" />
+    <int name="imei_retrigger_count" value="0" />
+    <boolean name="imei_auto_restore_pending" value="false" />
+    <boolean name="imei_change_authorized" value="false" />
+    <boolean name="imei_restore_aborted" value="false" />
+</map>

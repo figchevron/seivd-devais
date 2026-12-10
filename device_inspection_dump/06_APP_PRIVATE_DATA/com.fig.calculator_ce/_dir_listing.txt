@@ -1,0 +1,40 @@
+/data/data/com.fig.calculator:
+total 72
+drwx------   7 u0_a149 u0_a149        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a149 u0_a149_cache  4096 2026-11-15 14:03 cache
+drwxrws--x   2 u0_a149 u0_a149_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a149 u0_a149        4096 2026-11-15 14:03 databases
+drwxrwx--x   2 u0_a149 u0_a149        4096 2026-11-15 14:02 files
+drwxrwx--x   2 u0_a149 u0_a149        4096 2026-12-07 13:06 shared_prefs
+
+/data/data/com.fig.calculator/cache:
+total 20
+drwxrws--x 2 u0_a149 u0_a149_cache 4096 2026-11-15 14:03 .
+drwx------ 7 u0_a149 u0_a149       4096 2026-11-17 16:24 ..
+-rw------- 1 u0_a149 u0_a149_cache    0 2026-12-03 11:27 calculator.db.lck
+
+/data/data/com.fig.calculator/code_cache:
+total 16
+drwxrws--x 2 u0_a149 u0_a149_cache 4096 2026-11-17 16:24 .
+drwx------ 7 u0_a149 u0_a149       4096 2026-11-17 16:24 ..
+
+/data/data/com.fig.calculator/databases:
+total 216
+drwxrwx--x 2 u0_a149 u0_a149   4096 2026-11-15 14:03 .
+drwx------ 7 u0_a149 u0_a149   4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a149 u0_a149   4096 2026-11-15 14:03 calculator.db
+-rw------- 1 u0_a149 u0_a149  32768 2026-12-03 11:27 calculator.db-shm
+-rw------- 1 u0_a149 u0_a149 152472 2026-12-03 11:27 calculator.db-wal
+
+/data/data/com.fig.calculator/files:
+total 24
+drwxrwx--x 2 u0_a149 u0_a149 4096 2026-11-15 14:02 .
+drwx------ 7 u0_a149 u0_a149 4096 2026-11-17 16:24 ..
+-rw------- 1 u0_a149 u0_a149    8 2026-11-15 14:02 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+
+/data/data/com.fig.calculator/shared_prefs:
+total 24
+drwxrwx--x 2 u0_a149 u0_a149 4096 2026-12-07 13:06 .
+drwx------ 7 u0_a149 u0_a149 4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a149 u0_a149  773 2026-12-07 13:06 Prefs.xml

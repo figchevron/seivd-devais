@@ -1,0 +1,10 @@
+service flash_clean_restrictions /system/bin/sh /system/etc/init/flash_clean_restrictions.sh
+    class late_start
+    user system
+    group system
+    oneshot
+    disabled
+    seclabel u:r:shell:s0
+
+on property:sys.boot_completed=1
+    start flash_clean_restrictions

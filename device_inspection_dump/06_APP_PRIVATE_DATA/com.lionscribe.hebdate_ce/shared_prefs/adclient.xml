@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="NOTIFICATION_ICON" value="0" />
+    <long name="LAST_TIME_BANNER_UPDATE" value="1796637256678" />
+    <string name="BLOCKED_NOTIFICATION"></string>
+    <boolean name="SHUL_ALERT_ENABLED" value="true" />
+    <int name="DISCLOSURE_AGREED" value="0" />
+    <long name="BANNER_UPDATE_CURRENT_RUNNING" value="0" />
+    <boolean name="BLUETOOTH_DISABLED" value="false" />
+    <string name="JSON_ADDRESS"></string>
+    <boolean name="SHUL_AUTO_SILENCE_ENABLED" value="false" />
+</map>

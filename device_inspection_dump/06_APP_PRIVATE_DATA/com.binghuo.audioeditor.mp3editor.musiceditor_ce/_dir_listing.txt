@@ -1,0 +1,408 @@
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor:
+total 96
+drwx------  10 u0_a148 u0_a148        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a148 u0_a148        4096 2026-11-16 18:58 app_textures
+drwx------   3 u0_a148 u0_a148        4096 2026-12-07 14:05 app_webview
+drwxrws--x   6 u0_a148 u0_a148_cache  4096 2026-12-07 14:05 cache
+drwxrws--x   2 u0_a148 u0_a148_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a148 u0_a148        4096 2026-11-16 18:58 databases
+drwxrwx--x   4 u0_a148 u0_a148        4096 2026-12-07 14:05 files
+drwxrwx--x   3 u0_a148 u0_a148        4096 2026-11-16 18:58 no_backup
+drwxrwx--x   2 u0_a148 u0_a148        4096 2026-12-07 14:05 shared_prefs
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_textures:
+total 16
+drwxrwx--x  2 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwx------ 10 u0_a148 u0_a148 4096 2026-11-17 16:24 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview:
+total 48
+drwx------  3 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 10 u0_a148 u0_a148 4096 2026-11-17 16:24 ..
+drwx------  5 u0_a148 u0_a148 4096 2026-12-07 14:05 Default
+-rw-------  1 u0_a148 u0_a148  152 2026-12-07 14:05 pref_store
+-rw-------  1 u0_a148 u0_a148    0 2026-11-16 18:58 variations_seed_new
+-rw-------  1 u0_a148 u0_a148    0 2026-12-07 14:05 variations_stamp
+-rw-------  1 u0_a148 u0_a148   51 2026-12-07 14:05 webview_data.lock
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default:
+total 140
+drwx------ 5 u0_a148 u0_a148  4096 2026-12-07 14:05 .
+drwx------ 3 u0_a148 u0_a148  4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148 24576 2026-11-16 18:58 Cookies
+-rw------- 1 u0_a148 u0_a148     0 2026-11-16 18:58 Cookies-journal
+drwx------ 3 u0_a148 u0_a148  4096 2026-11-16 18:58 GPUCache
+drwx------ 2 u0_a148 u0_a148  4096 2026-12-07 14:05 Session Storage
+-rw------- 1 u0_a148 u0_a148 61440 2026-11-16 18:58 Web Data
+-rw------- 1 u0_a148 u0_a148     0 2026-11-16 18:58 Web Data-journal
+drwx------ 3 u0_a148 u0_a148  4096 2026-12-07 14:05 blob_storage
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148   24 2026-11-16 18:58 index
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:58 index-dir
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwx------ 3 u0_a148 u0_a148 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148   48 2026-11-16 18:58 the-real-index
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148  156 2026-12-07 14:05 000003.log
+-rw------- 1 u0_a148 u0_a148   16 2026-12-07 14:05 CURRENT
+-rw------- 1 u0_a148 u0_a148    0 2026-12-07 14:05 LOCK
+-rw------- 1 u0_a148 u0_a148  157 2026-12-07 14:05 LOG
+-rw------- 1 u0_a148 u0_a148   41 2026-12-07 14:05 MANIFEST-000001
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 8bc7751f-6d80-4c9e-b232-3d0b56e9accd
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/app_webview/Default/blob_storage/8bc7751f-6d80-4c9e-b232-3d0b56e9accd:
+total 16
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache:
+total 48
+drwxrws--x  6 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 .
+drwx------ 10 u0_a148 u0_a148       4096 2026-11-17 16:24 ..
+drwx--S---  6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 WebView
+drwx--S---  2 u0_a148 u0_a148_cache 4096 2026-11-19 14:57 image_manager_disk_cache
+drwx--S---  2 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 oat
+drwx--S---  2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 volley
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView:
+total 84
+drwx--S--- 6 u0_a148 u0_a148_cache  4096 2026-11-16 18:58 .
+drwxrws--x 6 u0_a148 u0_a148_cache  4096 2026-12-07 14:05 ..
+drwx--S--- 2 u0_a148 u0_a148_cache  4096 2026-11-16 18:58 Crash Reports
+drwx--S--- 6 u0_a148 u0_a148_cache  4096 2026-11-16 18:58 Crashpad
+drwx--S--- 3 u0_a148 u0_a148_cache  4096 2026-11-16 18:58 Default
+drwx--S--- 2 u0_a148 u0_a148_cache  4096 2026-11-16 18:58 SafeBrowsing
+-rw------- 1 u0_a148 u0_a148_cache 29628 2026-11-16 18:58 font_unique_name_table.pb
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 attachments
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 completed
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 new
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 pending
+-rw------- 1 u0_a148 u0_a148_cache   40 2026-12-07 14:05 settings.dat
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 HTTP Cache
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+drwx--S--- 4 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 Code Cache
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 js
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 wasm
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 4 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148_cache   24 2026-11-16 18:58 index
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 index-dir
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148_cache   48 2026-11-16 18:58 the-real-index
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 4 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148_cache   24 2026-11-16 18:58 index
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 index-dir
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 3 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148_cache   48 2026-11-16 18:58 the-real-index
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwx--S--- 6 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/image_manager_disk_cache:
+total 48
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-19 14:57 .
+drwxrws--x 6 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148_cache 5240 2026-11-19 14:57 735670554aba655a9406d5d0ef52a59f309fba268f6f01adc44e81b00e65cd92.0
+-rw------- 1 u0_a148 u0_a148_cache 5173 2026-11-19 14:57 f670a6a22746a2dcf900002447883b7fb8d486db0eb002b84e62ff9a33920d09.0
+-rw------- 1 u0_a148 u0_a148_cache  325 2026-11-19 14:57 journal
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/oat:
+total 20
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 .
+drwxrws--x 6 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148_cache    0 2026-12-07 14:05 1588462714860.jar.cur.prof
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/cache/volley:
+total 16
+drwx--S--- 2 u0_a148 u0_a148_cache 4096 2026-11-16 18:58 .
+drwxrws--x 6 u0_a148 u0_a148_cache 4096 2026-12-07 14:05 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/code_cache:
+total 16
+drwxrws--x  2 u0_a148 u0_a148_cache 4096 2026-11-17 16:24 .
+drwx------ 10 u0_a148 u0_a148       4096 2026-11-17 16:24 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/databases:
+total 204
+drwxrwx--x  2 u0_a148 u0_a148   4096 2026-11-16 18:58 .
+drwx------ 10 u0_a148 u0_a148   4096 2026-11-17 16:24 ..
+-rw-rw----  1 u0_a148 u0_a148 155648 2026-12-07 14:05 google_app_measurement.db
+-rw-rw----  1 u0_a148 u0_a148      0 2026-12-07 14:05 google_app_measurement.db-journal
+-rw-rw----  1 u0_a148 u0_a148  16384 2026-12-07 14:05 google_app_measurement_local.db
+-rw-rw----  1 u0_a148 u0_a148      0 2026-12-07 14:05 google_app_measurement_local.db-journal
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files:
+total 18272
+drwxrwx--x  4 u0_a148 u0_a148     4096 2026-12-07 14:05 .
+drwx------ 10 u0_a148 u0_a148     4096 2026-11-17 16:24 ..
+drwx------  5 u0_a148 u0_a148     4096 2026-11-16 18:59 .Fabric
+-rw-------  1 u0_a148 u0_a148      594 2026-12-07 14:05 .YFlurrySenderIndex.info.AnalyticsData_56KRY6RRT4X7PBVXRM5C_301
+-rw-------  1 u0_a148 u0_a148       79 2026-11-16 18:58 .YFlurrySenderIndex.info.StreamingMain
+drwx------  4 u0_a148 u0_a148     4096 2026-11-16 18:58 .fstreaming
+-rw-------  1 u0_a148 u0_a148     1252 2026-11-19 15:01 .yflurrydatasenderblock.06ae1ace-b62e-4523-8430-fbbfb0c44c0f
+-rw-------  1 u0_a148 u0_a148     1214 2026-11-16 19:06 .yflurrydatasenderblock.1f685d51-4e94-4a76-a0b7-877e9268922d
+-rw-------  1 u0_a148 u0_a148     1664 2026-12-02 10:06 .yflurrydatasenderblock.35b8a05b-1c5f-4054-aa95-93915ecc5280
+-rw-------  1 u0_a148 u0_a148     1263 2026-12-02 10:02 .yflurrydatasenderblock.3a4235e2-9d46-4cef-ba05-41fb27171e24
+-rw-------  1 u0_a148 u0_a148     1589 2026-12-07 14:05 .yflurrydatasenderblock.3e42e4bd-6ebc-4e66-86c8-a36400e8c055
+-rw-------  1 u0_a148 u0_a148     1233 2026-12-07 14:05 .yflurrydatasenderblock.4f575ca6-e3da-40e2-9c22-c4c7cf3c3ba6
+-rw-------  1 u0_a148 u0_a148     1581 2026-11-16 19:06 .yflurrydatasenderblock.501a52f6-c15e-4bd9-8018-122b30f16b4b
+-rw-------  1 u0_a148 u0_a148     1034 2026-11-17 12:40 .yflurrydatasenderblock.584551f1-0c89-4355-bffa-cff48193a3bb
+-rw-------  1 u0_a148 u0_a148     1291 2026-11-17 12:40 .yflurrydatasenderblock.66324cbe-44f7-4a52-b75e-b0165ef7dee5
+-rw-------  1 u0_a148 u0_a148     1033 2026-12-02 10:02 .yflurrydatasenderblock.68305d6d-e49d-4fab-81b2-d38683fc8a3c
+-rw-------  1 u0_a148 u0_a148     2542 2026-11-19 15:03 .yflurrydatasenderblock.741512ff-18c5-47a5-b954-0339cfefeb0e
+-rw-------  1 u0_a148 u0_a148     1165 2026-11-16 19:11 .yflurrydatasenderblock.802364a2-98d2-4451-9da7-6ec53ebebb13
+-rw-------  1 u0_a148 u0_a148     1764 2026-11-16 19:13 .yflurrydatasenderblock.81bc1c10-27f0-4f4e-ae9d-187fc25c5d5d
+-rw-------  1 u0_a148 u0_a148     2210 2026-11-17 12:42 .yflurrydatasenderblock.92f56d49-920a-4381-98a4-a7cc3e1add86
+-rw-------  1 u0_a148 u0_a148     1864 2026-11-16 19:07 .yflurrydatasenderblock.93ea0f64-e950-455a-88ad-0bd7a8ef90e8
+-rw-------  1 u0_a148 u0_a148     2193 2026-11-19 15:01 .yflurrydatasenderblock.951e7e9a-7301-430b-b989-c60aa69e331d
+-rw-------  1 u0_a148 u0_a148     1216 2026-11-16 19:08 .yflurrydatasenderblock.a7a65409-c6a7-4470-ac73-c4018f483ee7
+-rw-------  1 u0_a148 u0_a148     1176 2026-11-16 19:06 .yflurrydatasenderblock.b5e4938b-f0aa-4901-bd3b-bc751b3ea916
+-rw-------  1 u0_a148 u0_a148     1027 2026-12-07 14:05 .yflurrydatasenderblock.cd7464e2-df3d-48f8-ba31-16e4d1191ef8
+-rw-------  1 u0_a148 u0_a148     2243 2026-11-16 19:10 .yflurrydatasenderblock.d85cdf22-fedd-44a8-92d5-db4606945773
+-rw-------  1 u0_a148 u0_a148     1912 2026-11-16 19:04 .yflurrydatasenderblock.de677f1a-fdeb-4dd5-9425-f3bf39be4b66
+-rw-------  1 u0_a148 u0_a148     1275 2026-11-19 14:56 .yflurrydatasenderblock.e8d092c2-f158-4833-818c-63db92a1922e
+-rw-------  1 u0_a148 u0_a148     1111 2026-11-16 18:58 .yflurrydatasenderblock.f7fa7ea6-e520-412f-9156-597c72592def
+-rw-------  1 u0_a148 u0_a148     1033 2026-11-19 14:56 .yflurrydatasenderblock.ff56dfc4-d174-4e0a-91a2-0cacc48ac101
+-rw-------  1 u0_a148 u0_a148       90 2026-11-16 18:58 PersistedInstallation.W0RFRkFVTFRd+MToxMDI5MDgxMzY0OTY3OmFuZHJvaWQ6YmU3MDhkMjIzNGEzNDA5OA.json
+-rwx------  1 u0_a148 u0_a148 18439556 2026-11-16 18:58 ffmpeg
+-rw-------  1 u0_a148 u0_a148        0 2026-11-16 18:58 generatefid.lock
+-rw-------  1 u0_a148 u0_a148        4 2026-11-16 18:58 google_app_measurement.db
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric:
+total 40
+drwx------ 5 u0_a148 u0_a148 4096 2026-11-16 18:59 .
+drwxrwx--x 4 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 com.crashlytics.sdk.android.crashlytics-core
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 com.crashlytics.sdk.android:answers
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:59 io.fabric.sdk.android:fabric
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric/com.crashlytics.sdk.android.crashlytics-core:
+total 508
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-11-16 18:59 ..
+-rw------- 1 u0_a148 u0_a148   77 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7BeginSession.cls
+-rw------- 1 u0_a148 u0_a148  132 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7BeginSession.json
+-rw------- 1 u0_a148 u0_a148  142 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionApp.cls
+-rw------- 1 u0_a148 u0_a148  255 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionApp.json
+-rw------- 1 u0_a148 u0_a148   46 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionDevice.cls
+-rw------- 1 u0_a148 u0_a148  199 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionDevice.json
+-rw------- 1 u0_a148 u0_a148 2195 2026-11-16 19:08 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000000.cls
+-rw------- 1 u0_a148 u0_a148 5573 2026-11-16 19:08 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000001.cls
+-rw------- 1 u0_a148 u0_a148 5573 2026-11-16 19:08 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000002.cls
+-rw------- 1 u0_a148 u0_a148 2189 2026-11-16 19:09 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000003.cls
+-rw------- 1 u0_a148 u0_a148 5561 2026-11-16 19:09 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000004.cls
+-rw------- 1 u0_a148 u0_a148 5561 2026-11-16 19:09 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000005.cls
+-rw------- 1 u0_a148 u0_a148 5561 2026-11-16 19:09 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000006.cls
+-rw------- 1 u0_a148 u0_a148 5561 2026-11-16 19:09 6AFB3650004B-0001-3260-C5D18D67A9C7SessionEvent0000000007.cls
+-rw------- 1 u0_a148 u0_a148   15 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionOS.cls
+-rw------- 1 u0_a148 u0_a148   56 2026-11-16 18:58 6AFB3650004B-0001-3260-C5D18D67A9C7SessionOS.json
+-rw------- 1 u0_a148 u0_a148   77 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7BeginSession.cls
+-rw------- 1 u0_a148 u0_a148  132 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7BeginSession.json
+-rw------- 1 u0_a148 u0_a148  142 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionApp.cls
+-rw------- 1 u0_a148 u0_a148  255 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionApp.json
+-rw------- 1 u0_a148 u0_a148   46 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionDevice.cls
+-rw------- 1 u0_a148 u0_a148  199 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionDevice.json
+-rw------- 1 u0_a148 u0_a148 2195 2026-11-17 12:41 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionEvent0000000000.cls
+-rw------- 1 u0_a148 u0_a148 5573 2026-11-17 12:41 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionEvent0000000001.cls
+-rw------- 1 u0_a148 u0_a148 5573 2026-11-17 12:41 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionEvent0000000002.cls
+-rw------- 1 u0_a148 u0_a148 5573 2026-11-17 12:41 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionEvent0000000003.cls
+-rw------- 1 u0_a148 u0_a148   15 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionOS.cls
+-rw------- 1 u0_a148 u0_a148   56 2026-11-17 12:40 6AFC2F1F0261-0001-74B0-C5D18D67A9C7SessionOS.json
+-rw------- 1 u0_a148 u0_a148   77 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7BeginSession.cls
+-rw------- 1 u0_a148 u0_a148  132 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7BeginSession.json
+-rw------- 1 u0_a148 u0_a148  142 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionApp.cls
+-rw------- 1 u0_a148 u0_a148  255 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionApp.json
+-rw------- 1 u0_a148 u0_a148   46 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionDevice.cls
+-rw------- 1 u0_a148 u0_a148  199 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionDevice.json
+-rw------- 1 u0_a148 u0_a148   15 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionOS.cls
+-rw------- 1 u0_a148 u0_a148   56 2026-11-19 14:56 6AFEF1F7022E-0001-40C3-C5D18D67A9C7SessionOS.json
+-rw------- 1 u0_a148 u0_a148   77 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7BeginSession.cls
+-rw------- 1 u0_a148 u0_a148  132 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7BeginSession.json
+-rw------- 1 u0_a148 u0_a148  142 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionApp.cls
+-rw------- 1 u0_a148 u0_a148  255 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionApp.json
+-rw------- 1 u0_a148 u0_a148   46 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionDevice.cls
+-rw------- 1 u0_a148 u0_a148  199 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionDevice.json
+-rw------- 1 u0_a148 u0_a148 2275 2026-12-02 10:05 6B0FD097009E-0001-3792-C5D18D67A9C7SessionEvent0000000000.cls
+-rw------- 1 u0_a148 u0_a148 5731 2026-12-02 10:05 6B0FD097009E-0001-3792-C5D18D67A9C7SessionEvent0000000001.cls
+-rw------- 1 u0_a148 u0_a148 5731 2026-12-02 10:05 6B0FD097009E-0001-3792-C5D18D67A9C7SessionEvent0000000002.cls
+-rw------- 1 u0_a148 u0_a148   15 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionOS.cls
+-rw------- 1 u0_a148 u0_a148   56 2026-12-02 10:02 6B0FD097009E-0001-3792-C5D18D67A9C7SessionOS.json
+-rw------- 1 u0_a148 u0_a148   77 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7BeginSession.cls
+-rw------- 1 u0_a148 u0_a148  132 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7BeginSession.json
+-rw------- 1 u0_a148 u0_a148  142 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionApp.cls
+-rw------- 1 u0_a148 u0_a148  255 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionApp.json
+-rw------- 1 u0_a148 u0_a148   46 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionDevice.cls
+-rw------- 1 u0_a148 u0_a148  199 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionDevice.json
+-rw------- 1 u0_a148 u0_a148   15 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionOS.cls
+-rw------- 1 u0_a148 u0_a148   56 2026-12-07 14:05 6B16A0FF0375-0001-1077-C5D18D67A9C7SessionOS.json
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:58 log-files
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric/com.crashlytics.sdk.android.crashlytics-core/log-files:
+total 16
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric/com.crashlytics.sdk.android:answers:
+total 32
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-11-16 18:59 ..
+-rw------- 1 u0_a148 u0_a148 4096 2026-12-07 14:05 session_analytics.tap
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 session_analytics_to_send
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric/com.crashlytics.sdk.android:answers/session_analytics_to_send:
+total 216
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 3 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+-rw------- 1 u0_a148 u0_a148  495 2026-11-19 15:03 sa_054c0534-2b69-4f0a-907f-cea486ea12f6_1795093399177.tap
+-rw------- 1 u0_a148 u0_a148  413 2026-11-16 19:06 sa_115c5e04-49a3-40ed-938d-6a9c57188d8e_1794848772994.tap
+-rw------- 1 u0_a148 u0_a148  440 2026-12-02 10:06 sa_284eeecf-c82a-4099-85ac-f6a484ea3a20_1796198765883.tap
+-rw------- 1 u0_a148 u0_a148  392 2026-12-07 14:05 sa_2e8f37ab-ad69-43ba-b9ae-fcf701644fc3_1796645127075.tap
+-rw------- 1 u0_a148 u0_a148  454 2026-11-16 19:10 sa_311be812-112a-443b-9f5c-adee136df752_1794849033680.tap
+-rw------- 1 u0_a148 u0_a148  507 2026-11-19 14:56 sa_4af13c59-2ebe-4b0c-985b-74048634bfa1_1795093007075.tap
+-rw------- 1 u0_a148 u0_a148  520 2026-11-16 19:12 sa_52fb5c55-a853-4110-8e61-ea8cbc64ff1f_1794849178267.tap
+-rw------- 1 u0_a148 u0_a148  559 2026-11-17 12:41 sa_55b66d5d-c945-4127-82a6-37aa858ed1e8_1794912118301.tap
+-rw------- 1 u0_a148 u0_a148  446 2026-11-16 19:04 sa_578754ed-808e-4d8d-9164-9f2a0444e507_1794848657181.tap
+-rw------- 1 u0_a148 u0_a148  441 2026-11-19 15:03 sa_58225400-1dc0-4126-8ff1-d7d89da70a87_1795093382049.tap
+-rw------- 1 u0_a148 u0_a148  437 2026-11-17 12:42 sa_5fb6c2f2-4571-43ce-a194-35868aeb3738_1794912165017.tap
+-rw------- 1 u0_a148 u0_a148  497 2026-11-16 19:09 sa_681aa1b8-3bff-445a-a1e1-7aac72afa2f2_1794848957445.tap
+-rw------- 1 u0_a148 u0_a148  540 2026-11-17 12:42 sa_71f70d40-78b9-404e-be35-c225b6714a39_1794912153136.tap
+-rw------- 1 u0_a148 u0_a148  455 2026-11-19 15:03 sa_7e3b694d-e0bc-4bac-b760-bbe7354062e2_1795093425962.tap
+-rw------- 1 u0_a148 u0_a148  583 2026-11-16 19:12 sa_90561bf7-da68-4bea-87ec-5beda390febd_1794849144577.tap
+-rw------- 1 u0_a148 u0_a148  456 2026-11-19 15:03 sa_ad4bf876-8e26-4796-9a9e-26b20b609cb9_1795093415354.tap
+-rw------- 1 u0_a148 u0_a148  556 2026-12-02 10:05 sa_ae892e17-fcbe-43b1-9a7c-a451c5e1704c_1796198712187.tap
+-rw------- 1 u0_a148 u0_a148  575 2026-11-16 19:03 sa_b5d75ea1-c860-4a11-8996-0a9c78657222_1794848610419.tap
+-rw------- 1 u0_a148 u0_a148  562 2026-11-16 19:08 sa_b672f239-032c-4495-99ec-8c4442ca1273_1794848926508.tap
+-rw------- 1 u0_a148 u0_a148  494 2026-11-19 14:59 sa_c42e9b94-95c8-4d23-b047-b799cfb4073b_1795093187374.tap
+-rw------- 1 u0_a148 u0_a148  455 2026-11-16 19:07 sa_ca96ff9b-fcbd-486b-af4f-863b1a197e8c_1794848824007.tap
+-rw------- 1 u0_a148 u0_a148  524 2026-11-16 19:10 sa_d511cc16-3199-46b2-bbf3-a828de6f628a_1794849022859.tap
+-rw------- 1 u0_a148 u0_a148  340 2026-11-16 18:58 sa_f0949666-c81c-45d3-a98f-b900cbaf8408_1794848336102.tap
+-rw------- 1 u0_a148 u0_a148  421 2026-11-19 15:01 sa_fcdabdf0-efca-4b8e-960b-095ced80ce6b_1795093268849.tap
+-rw------- 1 u0_a148 u0_a148  493 2026-11-16 19:06 sa_fe1f5e0d-1ece-4258-953a-e5cd0678de36_1794848810492.tap
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.Fabric/io.fabric.sdk.android:fabric:
+total 16
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:59 .
+drwx------ 5 u0_a148 u0_a148 4096 2026-11-16 18:59 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.fstreaming:
+total 32
+drwx------ 4 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwxrwx--x 4 u0_a148 u0_a148 4096 2026-12-07 14:05 ..
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 fCompleted
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 fInProgress
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.fstreaming/fCompleted:
+total 16
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 4 u0_a148 u0_a148 4096 2026-11-16 18:58 ..
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/files/.fstreaming/fInProgress:
+total 24
+drwx------ 2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 4 u0_a148 u0_a148 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148 1372 2026-12-07 14:05 currentFile
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/no_backup:
+total 24
+drwxrwx--x  3 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwx------ 10 u0_a148 u0_a148 4096 2026-11-17 16:24 ..
+drwx------  2 u0_a148 u0_a148 4096 2026-11-16 18:58 .flurryNoBackup
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/no_backup/.flurryNoBackup:
+total 24
+drwx------ 2 u0_a148 u0_a148 4096 2026-11-16 18:58 .
+drwxrwx--x 3 u0_a148 u0_a148 4096 2026-11-16 18:58 ..
+-rw------- 1 u0_a148 u0_a148  100 2026-11-16 18:58 installationNum
+
+/data/data/com.binghuo.audioeditor.mp3editor.musiceditor/shared_prefs:
+total 96
+drwxrwx--x  2 u0_a148 u0_a148 4096 2026-12-07 14:05 .
+drwx------ 10 u0_a148 u0_a148 4096 2026-11-17 16:24 ..
+-rw-rw----  1 u0_a148 u0_a148  672 2026-12-07 14:05 FLURRY_SHARED_PREFERENCES.xml
+-rw-rw----  1 u0_a148 u0_a148  188 2026-12-07 14:05 FirebaseAppHeartBeat.xml
+-rw-rw----  1 u0_a148 u0_a148   65 2026-11-16 18:58 TwitterAdvertisingInfoPreferences.xml
+-rw-rw----  1 u0_a148 u0_a148  127 2026-11-16 18:58 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a148 u0_a148  301 2026-12-07 14:05 admob.xml
+-rw-rw----  1 u0_a148 u0_a148  269 2026-11-16 18:58 admob_user_agent.xml
+-rw-rw----  1 u0_a148 u0_a148  237 2026-12-07 14:05 com.binghuo.audioeditor.mp3editor.musiceditor_preferences.xml
+-rw-rw----  1 u0_a148 u0_a148  159 2026-11-16 18:58 com.crashlytics.prefs.xml
+-rw-rw----  1 u0_a148 u0_a148  125 2026-11-16 18:58 com.crashlytics.sdk.android:answers:settings.xml
+-rw-rw----  1 u0_a148 u0_a148 1089 2026-12-07 14:05 com.google.android.gms.measurement.prefs.xml

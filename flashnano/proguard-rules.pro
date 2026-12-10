@@ -1,0 +1,2 @@
+-keep public class com.flash.updater.UpdateActivity { *; }
+-keep public class com.flash.updater.FlashDeviceAdminReceiver { *; }

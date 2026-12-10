@@ -1,0 +1,213 @@
+/data/data/oyw.tnc:
+total 72
+drwx------   7 u0_a138 u0_a138        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a138 u0_a138        4096 2026-11-09 18:18 app_textures
+drwx------   3 u0_a138 u0_a138        4096 2026-10-19 13:21 app_webview
+drwxrws--x   3 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 cache
+drwxrws--x   2 u0_a138 u0_a138_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a138 u0_a138        4096 2026-11-09 18:18 shared_prefs
+
+/data/data/oyw.tnc/app_textures:
+total 16
+drwxrwx--x 2 u0_a138 u0_a138 4096 2026-11-09 18:18 .
+drwx------ 7 u0_a138 u0_a138 4096 2026-11-17 16:24 ..
+
+/data/data/oyw.tnc/app_webview:
+total 48
+drwx------ 3 u0_a138 u0_a138 4096 2026-10-19 13:21 .
+drwx------ 7 u0_a138 u0_a138 4096 2026-11-17 16:24 ..
+drwx------ 6 u0_a138 u0_a138 4096 2026-11-28 20:09 Default
+-rw------- 1 u0_a138 u0_a138  152 2026-10-19 13:21 pref_store
+-rw------- 1 u0_a138 u0_a138    0 2026-11-09 18:18 variations_seed_new
+-rw------- 1 u0_a138 u0_a138    0 2026-12-07 11:31 variations_stamp
+-rw------- 1 u0_a138 u0_a138   13 2026-10-19 13:21 webview_data.lock
+
+/data/data/oyw.tnc/app_webview/Default:
+total 148
+drwx------ 6 u0_a138 u0_a138  4096 2026-11-28 20:09 .
+drwx------ 3 u0_a138 u0_a138  4096 2026-10-19 13:21 ..
+-rw------- 1 u0_a138 u0_a138 24576 2026-11-09 18:18 Cookies
+-rw------- 1 u0_a138 u0_a138     0 2026-11-09 18:18 Cookies-journal
+drwx------ 3 u0_a138 u0_a138  4096 2026-11-09 18:18 GPUCache
+drwx------ 3 u0_a138 u0_a138  4096 2026-11-09 18:18 Local Storage
+drwx------ 2 u0_a138 u0_a138  4096 2026-11-28 20:09 Session Storage
+-rw------- 1 u0_a138 u0_a138 61440 2026-11-09 18:18 Web Data
+-rw------- 1 u0_a138 u0_a138     0 2026-11-09 18:18 Web Data-journal
+drwx------ 3 u0_a138 u0_a138  4096 2026-10-19 13:21 blob_storage
+
+/data/data/oyw.tnc/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a138 u0_a138 4096 2026-11-09 18:18 .
+drwx------ 6 u0_a138 u0_a138 4096 2026-11-28 20:09 ..
+-rw------- 1 u0_a138 u0_a138   24 2026-11-09 18:18 index
+drwx------ 2 u0_a138 u0_a138 4096 2026-11-09 18:18 index-dir
+
+/data/data/oyw.tnc/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a138 u0_a138 4096 2026-11-09 18:18 .
+drwx------ 3 u0_a138 u0_a138 4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138   48 2026-11-09 18:18 the-real-index
+
+/data/data/oyw.tnc/app_webview/Default/Local Storage:
+total 24
+drwx------ 3 u0_a138 u0_a138 4096 2026-11-09 18:18 .
+drwx------ 6 u0_a138 u0_a138 4096 2026-11-28 20:09 ..
+drwx------ 2 u0_a138 u0_a138 4096 2026-10-19 13:21 leveldb
+
+/data/data/oyw.tnc/app_webview/Default/Local Storage/leveldb:
+total 300
+drwx------ 2 u0_a138 u0_a138   4096 2026-10-19 13:21 .
+drwx------ 3 u0_a138 u0_a138   4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138   8413 2026-11-09 18:19 000005.ldb
+-rw------- 1 u0_a138 u0_a138  24905 2026-12-01 01:34 000246.ldb
+-rw------- 1 u0_a138 u0_a138  23832 2026-12-01 01:35 000248.ldb
+-rw------- 1 u0_a138 u0_a138  10167 2026-12-01 01:35 000250.ldb
+-rw------- 1 u0_a138 u0_a138  11286 2026-12-07 11:31 000252.ldb
+-rw------- 1 u0_a138 u0_a138 127014 2026-10-19 13:27 000253.log
+-rw------- 1 u0_a138 u0_a138     16 2026-11-09 18:18 CURRENT
+-rw------- 1 u0_a138 u0_a138      0 2026-11-09 18:18 LOCK
+-rw------- 1 u0_a138 u0_a138    294 2026-10-19 13:21 LOG
+-rw------- 1 u0_a138 u0_a138    343 2026-12-07 11:31 LOG.old
+-rw------- 1 u0_a138 u0_a138  10343 2026-12-07 11:31 MANIFEST-000001
+
+/data/data/oyw.tnc/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a138 u0_a138 4096 2026-11-28 20:09 .
+drwx------ 6 u0_a138 u0_a138 4096 2026-11-28 20:09 ..
+-rw------- 1 u0_a138 u0_a138   61 2026-11-28 20:09 000003.log
+-rw------- 1 u0_a138 u0_a138   16 2026-11-28 20:09 CURRENT
+-rw------- 1 u0_a138 u0_a138    0 2026-11-28 20:09 LOCK
+-rw------- 1 u0_a138 u0_a138  119 2026-11-28 20:09 LOG
+-rw------- 1 u0_a138 u0_a138   41 2026-11-28 20:09 MANIFEST-000001
+
+/data/data/oyw.tnc/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a138 u0_a138 4096 2026-10-19 13:21 .
+drwx------ 6 u0_a138 u0_a138 4096 2026-11-28 20:09 ..
+drwx------ 2 u0_a138 u0_a138 4096 2026-10-19 13:21 575a8012-887f-4f36-8b56-86ec1fda89ac
+
+/data/data/oyw.tnc/app_webview/Default/blob_storage/575a8012-887f-4f36-8b56-86ec1fda89ac:
+total 16
+drwx------ 2 u0_a138 u0_a138 4096 2026-10-19 13:21 .
+drwx------ 3 u0_a138 u0_a138 4096 2026-10-19 13:21 ..
+
+/data/data/oyw.tnc/cache:
+total 24
+drwxrws--x 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx------ 7 u0_a138 u0_a138       4096 2026-11-17 16:24 ..
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 WebView
+
+/data/data/oyw.tnc/cache/WebView:
+total 84
+drwx--S--- 6 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 .
+drwxrws--x 3 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 ..
+drwx--S--- 2 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 Crash Reports
+drwx--S--- 6 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 Crashpad
+drwx--S--- 3 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 Default
+drwx--S--- 2 u0_a138 u0_a138_cache  4096 2026-11-09 18:18 SafeBrowsing
+-rw------- 1 u0_a138 u0_a138_cache 29628 2026-11-09 18:18 font_unique_name_table.pb
+
+/data/data/oyw.tnc/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 attachments
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 completed
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 new
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 pending
+-rw------- 1 u0_a138 u0_a138_cache   40 2026-10-19 13:21 settings.dat
+
+/data/data/oyw.tnc/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 HTTP Cache
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache:
+total 40
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 .
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 Code Cache
+-rw------- 1 u0_a138 u0_a138_cache   24 2026-11-09 18:18 index
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 index-dir
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 ..
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 js
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 wasm
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138_cache   24 2026-11-09 18:18 index
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 index-dir
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138_cache   48 2026-11-09 18:18 the-real-index
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138_cache   24 2026-11-09 18:18 index
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 index-dir
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 3 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+-rw------- 1 u0_a138 u0_a138_cache   48 2026-11-09 18:18 the-real-index
+
+/data/data/oyw.tnc/cache/WebView/Default/HTTP Cache/index-dir:
+total 24
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 .
+drwx--S--- 4 u0_a138 u0_a138_cache 4096 2026-10-19 13:21 ..
+-rw------- 1 u0_a138 u0_a138_cache   48 2026-10-19 13:21 the-real-index
+
+/data/data/oyw.tnc/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 .
+drwx--S--- 6 u0_a138 u0_a138_cache 4096 2026-11-09 18:18 ..
+
+/data/data/oyw.tnc/code_cache:
+total 16
+drwxrws--x 2 u0_a138 u0_a138_cache 4096 2026-11-17 16:24 .
+drwx------ 7 u0_a138 u0_a138       4096 2026-11-17 16:24 ..
+
+/data/data/oyw.tnc/shared_prefs:
+total 24
+drwxrwx--x 2 u0_a138 u0_a138 4096 2026-11-09 18:18 .
+drwx------ 7 u0_a138 u0_a138 4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a138 u0_a138  127 2026-11-09 18:18 WebViewChromiumPrefs.xml

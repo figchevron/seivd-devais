@@ -1,0 +1,10 @@
+service fig_imei_restore_ui /system/bin/sh /system/etc/init/fig_imei_restore_ui.sh
+    class late_start
+    user root
+    group root system
+    oneshot
+    disabled
+    seclabel u:r:shell:s0
+
+on property:sys.fig.imei_restore_ui=1
+    start fig_imei_restore_ui

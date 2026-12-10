@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+def signingProps = new Properties()
+def signingFile = rootProject.file('keystore/signing.properties')
+if (signingFile.exists()) {
+    signingProps.load(new FileInputStream(signingFile))
+}
+
+android {
+    namespace 'com.flash.updater.nano'
+    compileSdk 34
+
+    signingConfigs {
+        release {
+            if (signingFile.exists()) {
+                storeFile rootProject.file(signingProps['storeFile'])
+                storePassword signingProps['storePassword']
+                keyAlias signingProps['keyAlias']
+                keyPassword signingProps['keyPassword']
+            }
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.flash.updater"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.1.0-nano"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (signingFile.exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+}

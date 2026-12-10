@@ -1,0 +1,2 @@
+Root method: /debug_ramdisk/su -mm (rc=0)
+ROOT_STAGE_COMPLETE

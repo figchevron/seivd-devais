@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="nusach" value="2" />
+    <int name="city" value="34" />
+    <boolean name="night" value="false" />
+    <string name="koteretText">blue</string>
+    <boolean name="autoHide" value="true" />
+    <string name="doctorNames"></string>
+    <boolean name="reverse" value="false" />
+    <boolean name="summerTime" value="false" />
+    <boolean name="doctor" value="false" />
+    <int name="purimDay" value="2" />
+    <boolean name="censor" value="true" />
+    <string name="specialText">red</string>
+    <boolean name="vaanenu" value="false" />
+    <int name="font" value="3" />
+    <int name="ratio" value="2" />
+</map>

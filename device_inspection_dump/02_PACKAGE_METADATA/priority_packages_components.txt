@@ -1,0 +1,2024 @@
+============================================================
+PACKAGE: ari.moovidos.com | ver=1.0.150 | sharedUserId=null
+  sourceDir=/data/app/~~P4qQ30S8mFsSnEwuuVaRkw==/ari.moovidos.com-ghLx-b2NebXgMRJ02BoPkw==/base.apk | dataDir=/data/user/0/ari.moovidos.com | targetSdk=33 | minSdk=19
+  Permissions:
+    [GRANTED] android.permission.CALL_PHONE
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [DENIED ] android.permission.MANAGE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+    [DENIED ] android.permission.REQUEST_INSTALL_PACKAGES
+    [GRANTED] android.permission.VIBRATE
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_LOCATION
+    [GRANTED] ari.moovidos.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    [GRANTED] com.mediatek.permission.CTA_CONFERENCE_CALL
+    [GRANTED] com.mediatek.permission.CTA_CALL_FORWARD
+  Activities:
+    ari.moovidos.com.ActivationActivity (exported=true, enabled=true, perm=null)
+    ari.moovidos.com.MainActivity (exported=true, enabled=true, perm=null)
+    ari.moovidos.com.ScheduleActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    ari.moovidos.com.RoutingReceiver (exported=true, enabled=true, perm=null)
+    ari.moovidos.com.utils.DownloadReceiver (exported=true, enabled=true, perm=null)
+  Services:
+    ari.moovidos.com.utils.ArrivalReminderService (exported=false, enabled=true, perm=null)
+  Providers:
+    androidx.core.content.FileProvider auth=ari.moovidos.com.fileprovider (exported=false)
+    androidx.startup.InitializationProvider auth=ari.moovidos.com.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.along.factorytest | ver=11 | sharedUserId=android.uid.system
+  sourceDir=/system/app/FactoryTest/FactoryTest.apk | dataDir=/data/user/0/com.along.factorytest | targetSdk=30 | minSdk=30
+  Permissions:
+    [GRANTED] android.permission.CALL_PHONE
+    [GRANTED] android.permission.CAMERA
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [GRANTED] android.permission.CHANGE_WIFI_STATE
+    [GRANTED] android.permission.ACCESS_CHECKIN_PROPERTIES
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.MODIFY_PHONE_STATE
+    [GRANTED] android.permission.HARDWARE_TEST
+    [GRANTED] android.permission.REBOOT
+    [GRANTED] android.permission.BLUETOOTH
+    [GRANTED] android.permission.BLUETOOTH_ADMIN
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.WRITE_SETTINGS
+    [DENIED ] android.permission.READ_SETTINGS
+    [GRANTED] android.permission.ACCESS_SURFACE_FLINGER
+    [GRANTED] android.permission.RECORD_AUDIO
+    [GRANTED] android.permission.DISABLE_KEYGUARD
+    [GRANTED] android.permission.MASTER_CLEAR
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+    [GRANTED] android.permission.CALL_PRIVILEGED
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [GRANTED] android.permission.USE_FINGERPRINT
+    [GRANTED] android.permission.MANAGE_FINGERPRINT
+    [GRANTED] android.permission.STATUS_BAR
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.READ_CALL_LOG
+    [GRANTED] android.permission.READ_CONTACTS
+    [GRANTED] android.permission.WRITE_CONTACTS
+    [GRANTED] android.permission.READ_SMS
+    [GRANTED] android.permission.RECEIVE_SMS
+    [GRANTED] com.mediatek.permission.CTA_CONFERENCE_CALL
+    [GRANTED] com.mediatek.permission.CTA_CALL_FORWARD
+  Activities:
+    com.along.factorytest.BootMainActivity (exported=true, enabled=true, perm=null)
+    com.along.factorytest.MainActivity (exported=true, enabled=true, perm=null)
+    com.along.factorytest.ResultActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$VersionActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$BarcodeActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$RtcActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$LcdActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$BacklightActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$SingleTouchpointActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$MutiTouchpointActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$VibratorActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$MelodyActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$PhoneIncallRingActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$PhoneCallActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$SIMCardActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$PhoneLoopbackActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$SDCardActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$ChargeActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$HeadsetActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$FMActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$WifiActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$BluetoothActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$GpsActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$GravitySensorActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$ProximitySensorAcitivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$LightSensorAcitivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$CameraActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$CameraActivityFront (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$KeyActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$FlashLightActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$MicrophoneActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$FingerprintActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$LightActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.MasterCleanDialog (exported=false, enabled=true, perm=null)
+    com.along.factorytest.AgingTestActiviyt (exported=false, enabled=true, perm=null)
+    com.along.factorytest.HardwareInfoDialog (exported=false, enabled=true, perm=null)
+    com.along.factorytest.ImeiSettingActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.ExtSwVersionDialog (exported=true, enabled=true, perm=null)
+    com.along.factorytest.InternalSwVersion (exported=true, enabled=true, perm=null)
+    com.along.factorytest.ClientIdDialog (exported=true, enabled=true, perm=null)
+    com.along.factorytest.SARDialog (exported=true, enabled=true, perm=null)
+    com.along.factorytest.NfcTestActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$NfcActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$SlideCoverActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.BaseActivity$SubLcmActivity (exported=false, enabled=true, perm=null)
+    com.along.factorytest.LcdTestActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.along.factorytest.FactoryModeReceiver (exported=true, enabled=true, perm=null)
+  Services:
+    com.along.factorytest.server.ImeiService (exported=false, enabled=true, perm=null)
+    com.along.factorytest.server.TeeKeyAndGoogleKeyTestService (exported=false, enabled=true, perm=null)
+  Providers:
+    com.along.factorytest.ResultProvider auth=com.along.factorytest.PROVIDER (exported=false)
+
+============================================================
+PACKAGE: com.android.carrierconfig | ver=1.0.0 | sharedUserId=null
+  sourceDir=/system/system_ext/priv-app/MtkCarrierConfig/MtkCarrierConfig.apk | dataDir=/data/user/0/com.android.carrierconfig | targetSdk=30 | minSdk=30
+  Permissions:
+    [GRANTED] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [DENIED ] android.permission.READ_PHONE_STATE
+  Services:
+    com.android.carrierconfig.DefaultCarrierConfigService (exported=true, enabled=true, perm=android.permission.BIND_CARRIER_SERVICES)
+
+============================================================
+PACKAGE: com.android.deskclock | ver=11 | sharedUserId=android.uid.system
+  sourceDir=/system/priv-app/MtkDeskClock/MtkDeskClock.apk | dataDir=/data/user/0/com.android.deskclock | targetSdk=29 | minSdk=30
+  Permissions:
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.DISABLE_KEYGUARD
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.CRYPT_KEEPER
+    [GRANTED] android.permission.STORAGE_INTERNAL
+    [GRANTED] android.permission.USE_FULL_SCREEN_INTENT
+  Activities:
+    com.android.deskclock.DeskClock (exported=true, enabled=true, perm=null)
+    com.android.deskclock.ringtone.RingtonePickerActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.worldclock.CitySelectionActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.settings.SettingsActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.HandleShortcuts (exported=false, enabled=true, perm=null)
+    com.android.deskclock.HandleApiCalls (exported=true, enabled=true, perm=null)
+    com.android.deskclock.HandleSetAlarmApiCalls (exported=true, enabled=true, perm=com.android.alarm.permission.SET_ALARM)
+    com.android.deskclock.alarms.AlarmActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.AlarmSelectionActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.timer.ExpiredTimersActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.ScreensaverActivity (exported=false, enabled=true, perm=null)
+    com.android.deskclock.settings.ScreensaverSettingsActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.android.deskclock.AlarmInitReceiver (exported=true, enabled=true, perm=null)
+    com.android.deskclock.alarms.AlarmStateManager (exported=false, enabled=true, perm=null)
+    com.android.deskclock.alarms.AlarmBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.android.deskclock.timer.TimerReceiver (exported=false, enabled=true, perm=null)
+    com.android.alarmclock.AnalogAppWidgetProvider (exported=true, enabled=true, perm=null)
+    com.android.alarmclock.DigitalAppWidgetProvider (exported=true, enabled=true, perm=null)
+  Services:
+    com.android.deskclock.alarms.AlarmService (exported=true, enabled=true, perm=null)
+    com.android.deskclock.timer.TimerService (exported=false, enabled=true, perm=null)
+    com.android.deskclock.stopwatch.StopwatchService (exported=false, enabled=true, perm=null)
+    com.android.deskclock.Screensaver (exported=true, enabled=true, perm=android.permission.BIND_DREAM_SERVICE)
+    com.android.alarmclock.DigitalAppWidgetCityService (exported=false, enabled=true, perm=android.permission.BIND_REMOTEVIEWS)
+  Providers:
+    com.android.deskclock.provider.ClockProvider auth=com.android.deskclock (exported=false)
+
+============================================================
+PACKAGE: com.android.networkstack.permissionconfig | ver=2019-09 | sharedUserId=android.uid.networkstack
+  sourceDir=/system/priv-app/NetworkPermissionConfig/NetworkPermissionConfig.apk | dataDir=/data/user/0/com.android.networkstack.permissionconfig | targetSdk=30 | minSdk=29
+
+============================================================
+PACKAGE: com.android.providers.blockednumber | ver=11 | sharedUserId=android.uid.shared
+  sourceDir=/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk | dataDir=/data/user_de/0/com.android.providers.blockednumber | targetSdk=30 | minSdk=30
+  Providers:
+    com.android.providers.blockednumber.BlockedNumberProvider auth=com.android.blockednumber (exported=true)
+
+============================================================
+PACKAGE: com.binghuo.audioeditor.mp3editor.musiceditor | ver=5.3.6 | sharedUserId=null
+  sourceDir=/data/app/~~XnMP8QrrZBQQ1gkmQkqk7Q==/com.binghuo.audioeditor.mp3editor.musiceditor-AWhk1aWaqM8GMOOBCsABuQ==/base.apk | dataDir=/data/user/0/com.binghuo.audioeditor.mp3editor.musiceditor | targetSdk=29 | minSdk=18
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [DENIED ] android.permission.WRITE_SETTINGS
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+  Activities:
+    com.binghuo.audioeditor.mp3editor.musiceditor.main.MainActivity (exported=true, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.select.SelectActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.trim.TrimActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.trim.TrimAdvancedActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.merge.MergeActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.convert.ConvertActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.video.VideoToAudioActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.creation.CreationActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.more.MoreActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.mix.MixActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.compress.CompressActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.tag.TagActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.split.SplitActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.reverse.ReverseActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.speed.SpeedActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.remove.RemoveActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.mute.MuteActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.volume.VolumeActivity (exported=false, enabled=true, perm=null)
+    com.binghuo.audioeditor.mp3editor.musiceditor.ad.google.AdPreparingActivity (exported=false, enabled=true, perm=null)
+    org.openintents.filemanager.FileManagerActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.ads.AdActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+  Providers:
+    com.crashlytics.android.CrashlyticsInitProvider auth=com.binghuo.audioeditor.mp3editor.musiceditor.crashlyticsinitprovider (exported=false)
+    com.flurry.android.agent.FlurryContentProvider auth=com.binghuo.audioeditor.mp3editor.musiceditor.FlurryContentProvider (exported=false)
+    com.google.android.gms.ads.MobileAdsInitProvider auth=com.binghuo.audioeditor.mp3editor.musiceditor.mobileadsinitprovider (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=com.binghuo.audioeditor.mp3editor.musiceditor.firebaseinitprovider (exported=false)
+
+============================================================
+PACKAGE: com.fig.calculator | ver=1.4.0 | sharedUserId=null
+  sourceDir=/data/app/~~IHh7d9FjMDkR-vDgbsn6mw==/com.fig.calculator-CRovtCdV6BwOldi_4Z41Ig==/base.apk | dataDir=/data/user/0/com.fig.calculator | targetSdk=36 | minSdk=26
+  Permissions:
+    [DENIED ] org.fossify.android.permission.WRITE_GLOBAL_SETTINGS
+  Activities:
+    org.fossify.math.activities.SplashActivity (exported=false, enabled=true, perm=null)
+    org.fossify.math.activities.SplashActivity.Grey_black (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Blue_grey (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Brown (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Deep_orange (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Orange (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Amber (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Yellow (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Lime (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Light_green (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Green (exported=true, enabled=true, perm=null)
+    org.fossify.math.activities.SplashActivity.Teal (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Cyan (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Light_blue (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Blue (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Indigo (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Deep_purple (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Purple (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Pink (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.SplashActivity.Red (exported=true, enabled=false, perm=null)
+    org.fossify.math.activities.MainActivity (exported=false, enabled=true, perm=null)
+    org.fossify.math.activities.UnitConverterActivity (exported=false, enabled=true, perm=null)
+    org.fossify.math.activities.UnitConverterPickerActivity (exported=false, enabled=true, perm=null)
+    org.fossify.math.activities.WidgetConfigureActivity (exported=true, enabled=true, perm=null)
+    org.fossify.math.activities.SettingsActivity (exported=true, enabled=true, perm=null)
+    org.fossify.commons.activities.AboutActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.CustomizationActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.ContributorsActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.FAQActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.LicenseActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.ManageBlockedNumbersActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.DonationActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.AppLockActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    org.fossify.math.helpers.MyWidgetProvider (exported=true, enabled=true, perm=null)
+    org.fossify.math.receivers.LocaleChangeReceiver (exported=true, enabled=true, perm=null)
+    org.fossify.commons.receivers.FossifyBroadcastReceiver (exported=true, enabled=true, perm=null)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+  Providers:
+    androidx.startup.InitializationProvider auth=com.fig.calculator.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.fig.contactguard | ver=null | sharedUserId=null
+  sourceDir=/system/app/ContactGuard/ContactGuard.apk | dataDir=/data/user/0/com.fig.contactguard | targetSdk=34 | minSdk=28
+  Permissions:
+    [GRANTED] android.permission.READ_CONTACTS
+    [GRANTED] android.permission.WRITE_CONTACTS
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+  Activities:
+    com.fig.contactguard.StartActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    com.fig.contactguard.BootReceiver (exported=true, enabled=true, perm=null)
+  Services:
+    com.fig.contactguard.ContactGuardService (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.fig.dt2w.overlay | ver=null | sharedUserId=null
+  sourceDir=/product/overlay/DT2WOverlay.apk | dataDir=/data/user/0/com.fig.dt2w.overlay | targetSdk=0 | minSdk=0
+  Permissions:
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.ACCESS_MEDIA_LOCATION
+
+============================================================
+PACKAGE: com.fig.filemanager | ver=1.6.22 | sharedUserId=null
+  sourceDir=/system/app/file-manager-29-core-release/file-manager-29-core-release.apk | dataDir=/data/user/0/com.fig.filemanager | targetSdk=36 | minSdk=26
+  Permissions:
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [DENIED ] android.permission.REQUEST_INSTALL_PACKAGES
+    [GRANTED] android.permission.MANAGE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.MANAGE_DOCUMENTS
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+    [DENIED ] org.fossify.android.permission.WRITE_GLOBAL_SETTINGS
+    [GRANTED] android.permission.USE_FINGERPRINT
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+  Activities:
+    com.fig.filemanager.activities.SplashActivity (exported=false, enabled=true, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Grey_black (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Blue_grey (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Brown (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Deep_orange (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Orange (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Amber (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Yellow (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Lime (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Light_green (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Green (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Teal (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Cyan (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Light_blue (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Blue (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Indigo (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Deep_purple (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Purple (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Pink (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.SplashActivity.Red (exported=true, enabled=false, perm=null)
+    com.fig.filemanager.activities.ApkPenaltyActivity (exported=false, enabled=true, perm=null)
+    com.fig.filemanager.activities.MainActivity (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.MimeTypesActivity (exported=false, enabled=true, perm=null)
+    com.fig.filemanager.activities.ReadTextActivity (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.DecompressActivity (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.SaveAsActivity (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.SettingsActivity (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.activities.FavoritesActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.AboutActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.CustomizationActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.ContributorsActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.FAQActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.LicenseActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.ManageBlockedNumbersActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.DonationActivity (exported=false, enabled=true, perm=null)
+    org.fossify.commons.activities.AppLockActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.fig.filemanager.PenaltyBootReceiver (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.ApkFoundReceiver (exported=true, enabled=true, perm=null)
+    com.fig.filemanager.ResumeApkPenaltyReceiver (exported=true, enabled=true, perm=null)
+    org.fossify.commons.receivers.FossifyBroadcastReceiver (exported=true, enabled=true, perm=null)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    com.fig.filemanager.ApkPenaltyResumeService (exported=false, enabled=true, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+  Providers:
+    androidx.core.content.FileProvider auth=com.fig.filemanager.provider (exported=false)
+    androidx.startup.InitializationProvider auth=com.fig.filemanager.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.fig.ringtone | ver=1.0.0 | sharedUserId=null
+  sourceDir=/system/app/FIGRingtone/FIGRingtone.apk | dataDir=/data/user/0/com.fig.ringtone | targetSdk=34 | minSdk=28
+  Permissions:
+    [GRANTED] android.permission.READ_CONTACTS
+    [GRANTED] android.permission.WRITE_CONTACTS
+  Activities:
+    com.fig.ringtone.RingtoneActivity (exported=true, enabled=true, perm=null)
+    com.fig.ringtone.PickRingtoneActivity (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.fig.service | ver=1.2.29 | sharedUserId=null
+  sourceDir=/data/app/~~Fb4zJX7CogiFvN5geTO5-w==/com.fig.service-CNkzWTItS8ZjhS2CYybSbw==/base.apk | dataDir=/data/user/0/com.fig.service | targetSdk=34 | minSdk=28
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+    [GRANTED] android.permission.DISABLE_KEYGUARD
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.READ_CALL_LOG
+    [DENIED ] android.permission.WRITE_CALL_LOG
+    [GRANTED] android.permission.READ_SMS
+    [DENIED ] android.permission.SEND_SMS
+    [DENIED ] android.permission.RECEIVE_SMS
+    [GRANTED] android.permission.CALL_PHONE
+    [DENIED ] android.permission.CALL_PRIVILEGED
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [DENIED ] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [DENIED ] android.permission.CHANGE_COMPONENT_ENABLED_STATE
+    [GRANTED] android.permission.GET_TASKS
+    [GRANTED] android.permission.WRITE_SECURE_SETTINGS
+    [DENIED ] android.permission.WRITE_SETTINGS
+    [DENIED ] android.permission.BIND_ACCESSIBILITY_SERVICE
+    [DENIED ] android.permission.MANAGE_APP_OPS_MODES
+    [DENIED ] android.permission.REBOOT
+    [DENIED ] android.permission.STATUS_BAR
+    [GRANTED] android.permission.SYSTEM_ALERT_WINDOW
+    [DENIED ] android.permission.INTERNAL_SYSTEM_WINDOW
+    [GRANTED] android.permission.REORDER_TASKS
+    [DENIED ] android.permission.REMOVE_TASKS
+    [DENIED ] android.permission.GET_DETAILED_TASKS
+    [GRANTED] android.permission.KILL_BACKGROUND_PROCESSES
+    [DENIED ] android.permission.FORCE_STOP_PACKAGES
+    [GRANTED] android.permission.ANSWER_PHONE_CALLS
+    [DENIED ] android.permission.MODIFY_PHONE_STATE
+    [DENIED ] android.permission.INJECT_EVENTS
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.READ_CONTACTS
+    [GRANTED] android.permission.WRITE_CONTACTS
+    [DENIED ] android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.READ_FRAME_BUFFER
+    [DENIED ] android.permission.MANAGE_ACTIVITY_STACKS
+    [DENIED ] android.permission.MANAGE_DEVICE_ADMINS
+    [DENIED ] android.permission.BIND_DEVICE_ADMIN
+    [GRANTED] android.permission.BATTERY_STATS
+    [DENIED ] android.permission.DEVICE_POWER
+    [DENIED ] android.permission.SHUTDOWN
+    [DENIED ] android.permission.ACCESS_KEYGUARD_SECURE_STORAGE
+    [DENIED ] android.permission.INSTALL_PACKAGES
+    [DENIED ] android.permission.DELETE_PACKAGES
+    [DENIED ] android.permission.MASTER_CLEAR
+    [DENIED ] android.permission.MANAGE_USB
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [DENIED ] android.permission.MANAGE_EXTERNAL_STORAGE
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] com.flash.updater.permission.MANAGE_RESTRICTIONS
+    [DENIED ] com.mediatek.permission.CTA_CONFERENCE_CALL
+    [DENIED ] com.mediatek.permission.CTA_CALL_FORWARD
+  Activities:
+    com.fig.service.FIGLockActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.UpdateProgressActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.EmergencyDialerActivity (exported=true, enabled=true, perm=null)
+    com.fig.service.LockSettingsActivity (exported=true, enabled=true, perm=null)
+    com.fig.service.ImeUnlockActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.RebootCountdownActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.DtmfSettingsActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.ContactsActivity (exported=true, enabled=true, perm=null)
+    com.fig.service.FactoryResetConfirmActivity (exported=false, enabled=true, perm=null)
+    com.fig.service.RecentAppsActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    com.fig.service.BootReceiver (exported=true, enabled=true, perm=null)
+    com.fig.service.FIGDeviceAdminReceiver (exported=true, enabled=true, perm=android.permission.BIND_DEVICE_ADMIN)
+    com.fig.service.ApkPenaltyReceiver (exported=true, enabled=true, perm=null)
+    com.fig.service.SecretCodeReceiver (exported=true, enabled=true, perm=null)
+    com.fig.service.DtmfCodeReceiver (exported=true, enabled=true, perm=null)
+  Services:
+    com.fig.service.FIGBackgroundService (exported=false, enabled=true, perm=null)
+    com.fig.service.SettingsRedirectService (exported=false, enabled=true, perm=android.permission.BIND_ACCESSIBILITY_SERVICE)
+    com.fig.service.EmergencyAlertListener (exported=true, enabled=true, perm=android.permission.BIND_NOTIFICATION_LISTENER_SERVICE)
+
+============================================================
+PACKAGE: com.fig.share | ver=1.1 | sharedUserId=null
+  sourceDir=/system/app/FIGShare/FIGShare.apk | dataDir=/data/user/0/com.fig.share | targetSdk=34 | minSdk=28
+  Permissions:
+    [GRANTED] android.permission.BLUETOOTH
+    [GRANTED] android.permission.BLUETOOTH_ADMIN
+    [DENIED ] android.permission.BLUETOOTH_CONNECT
+    [DENIED ] android.permission.BLUETOOTH_SCAN
+    [DENIED ] android.permission.BLUETOOTH_ADVERTISE
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [GRANTED] android.permission.CHANGE_WIFI_STATE
+    [GRANTED] android.permission.INTERNET
+    [DENIED ] android.permission.NEARBY_WIFI_DEVICES
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+  Activities:
+    com.fig.share.ShareActivity (exported=true, enabled=true, perm=null)
+    com.fig.share.SendActivity (exported=false, enabled=true, perm=null)
+    com.fig.share.ReceiveActivity (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.fig.simlock | ver=1.0.4 | sharedUserId=null
+  sourceDir=/system/priv-app/FIGSimLock/FIGSimLock.apk | dataDir=/data/user/0/com.fig.simlock | targetSdk=34 | minSdk=28
+  Permissions:
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.SYSTEM_ALERT_WINDOW
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.CALL_PHONE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_PHONE_CALL
+    [GRANTED] android.permission.MODIFY_PHONE_STATE
+    [GRANTED] android.permission.WRITE_SECURE_SETTINGS
+    [GRANTED] android.permission.WRITE_SETTINGS
+    [GRANTED] android.permission.STATUS_BAR
+    [GRANTED] android.permission.WAKE_LOCK
+    [DENIED ] com.mediatek.permission.CTA_CONFERENCE_CALL
+    [DENIED ] com.mediatek.permission.CTA_CALL_FORWARD
+  Activities:
+    com.fig.simlock.SerialDisplayActivity (exported=true, enabled=true, perm=null)
+    com.fig.simlock.BlockActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    com.fig.simlock.SimCheckReceiver (exported=true, enabled=true, perm=null)
+  Services:
+    com.fig.simlock.SimWatchService (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.fig.yanes.testswap | ver=0.1.0-test | sharedUserId=null
+  sourceDir=/data/app/~~oumcTnhQpBHAG0fWA3WRww==/com.fig.yanes.testswap-5y8UnIwPa08t0xJtc71Gvw==/base.apk | dataDir=/data/user/0/com.fig.yanes.testswap | targetSdk=34 | minSdk=26
+  Permissions:
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [DENIED ] android.permission.REQUEST_INSTALL_PACKAGES
+    [DENIED ] com.flash.updater.permission.MANAGE_RESTRICTIONS
+    [GRANTED] com.fig.yanes.testswap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  Activities:
+    com.fig.testswap.MainActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Providers:
+    androidx.startup.InitializationProvider auth=com.fig.yanes.testswap.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.figautoupdater | ver=null | sharedUserId=null
+  sourceDir=/system/app/FigAutoUpdate/FigAutoUpdate.apk | dataDir=/data/user/0/com.figautoupdater | targetSdk=34 | minSdk=28
+  Activities:
+    com.figautoupdater.activity.UpdatesControlCenter (exported=true, enabled=true, perm=null)
+    com.figautoupdater.MainActivity (exported=true, enabled=true, perm=null)
+    com.figautoupdater.activity.MainActivity (exported=true, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.figms | ver=FIG0.1 | sharedUserId=android.uid.system
+  sourceDir=/system/app/FMS/FMS.apk | dataDir=/data/user/0/com.figms | targetSdk=32 | minSdk=27
+  Permissions:
+    [GRANTED] android.permission.READ_PHONE_NUMBERS
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [GRANTED] android.permission.WRITE_SECURE_SETTINGS
+    [GRANTED] android.permission.WRITE_SETTINGS
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+    [GRANTED] android.permission.BIND_DEVICE_ADMIN
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+  Activities:
+    com.figms.FigNewsActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.figms.MessageBroadcastReceiver (exported=false, enabled=false, perm=null)
+    com.figms.BootListener (exported=false, enabled=true, perm=android.permission.RECEIVE_BOOT_COMPLETED)
+    com.figms.DeviceAdminEnabler (exported=true, enabled=false, perm=android.permission.BIND_DEVICE_ADMIN)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    com.figms.FigTileService (exported=true, enabled=true, perm=android.permission.BIND_QUICK_SETTINGS_TILE)
+    androidx.work.impl.background.systemalarm.SystemAlarmService (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+  Providers:
+    com.figms.Provider.LimitProvider auth=limit (exported=true)
+    androidx.startup.InitializationProvider auth=com.figms.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.flash.alarm | ver=2.9.0 | sharedUserId=null
+  sourceDir=/data/app/~~-UWh9m9tfeh8ddUCUp0BLg==/com.flash.alarm-ArKXYjbRujpSXw9I7_5y_g==/base.apk | dataDir=/data/user/0/com.flash.alarm | targetSdk=34 | minSdk=26
+  Permissions:
+    [DENIED ] android.permission.SCHEDULE_EXACT_ALARM
+    [DENIED ] android.permission.USE_EXACT_ALARM
+    [GRANTED] android.permission.USE_FULL_SCREEN_INTENT
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.DISABLE_KEYGUARD
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+    [DENIED ] android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+    [DENIED ] android.permission.SYSTEM_ALERT_WINDOW
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.MODIFY_AUDIO_SETTINGS
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.ACCESS_NOTIFICATION_POLICY
+    [GRANTED] android.permission.ACTIVITY_RECOGNITION
+    [GRANTED] android.permission.CAMERA
+    [GRANTED] android.permission.FLASHLIGHT
+    [GRANTED] android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+    [GRANTED] android.permission.REORDER_TASKS
+    [GRANTED] android.permission.GET_TASKS
+    [GRANTED] com.android.alarm.permission.SET_ALARM
+    [GRANTED] com.flash.alarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  Activities:
+    com.flash.alarm.ui.MainActivity (exported=true, enabled=true, perm=null)
+    com.flash.alarm.ui.AlarmEditActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.SettingsActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.SoundPickerActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.DeviceSimulatorActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.PhotoCaptureActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.NightstandClockActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.SleepSoundActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.SystemAlarmIntentActivity (exported=true, enabled=true, perm=null)
+    com.flash.alarm.ui.AlarmRingActivity (exported=false, enabled=true, perm=null)
+    com.flash.alarm.ui.WakeUpCheckActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.flash.alarm.engine.AlarmTriggerReceiver (exported=true, enabled=true, perm=null)
+    com.flash.alarm.engine.AlarmDeviceAdminReceiver (exported=true, enabled=true, perm=android.permission.BIND_DEVICE_ADMIN)
+    com.flash.alarm.ui.AlarmHomeWidgetProvider (exported=true, enabled=true, perm=null)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    com.flash.alarm.engine.AlarmEngineService (exported=false, enabled=true, perm=null)
+    com.flash.alarm.engine.SleepSoundService (exported=false, enabled=true, perm=null)
+    com.flash.alarm.engine.AlarmWatchdogService (exported=false, enabled=true, perm=null)
+    com.flash.alarm.engine.AlarmLockAccessibilityService (exported=true, enabled=true, perm=android.permission.BIND_ACCESSIBILITY_SERVICE)
+  Providers:
+    androidx.startup.InitializationProvider auth=com.flash.alarm.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.flash.updater | ver=6.37 | sharedUserId=null
+  sourceDir=/data/app/~~FeOUo_12-S7WCC1jQJKTrA==/com.flash.updater-tTSjA_PAKeFyuif7cv9lPQ==/base.apk | dataDir=/data/user/0/com.flash.updater | targetSdk=33 | minSdk=26
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.CHANGE_NETWORK_STATE
+    [GRANTED] com.android.launcher.permission.INSTALL_SHORTCUT
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [GRANTED] android.permission.CHANGE_WIFI_STATE
+    [GRANTED] android.permission.CONNECTIVITY_INTERNAL
+    [DENIED ] android.permission.ACCESS_FINE_LOCATION
+    [DENIED ] android.permission.ACCESS_COARSE_LOCATION
+    [DENIED ] android.permission.ACCESS_BACKGROUND_LOCATION
+    [DENIED ] android.permission.FOREGROUND_SERVICE_LOCATION
+    [GRANTED] android.permission.INSTALL_PACKAGES
+    [GRANTED] android.permission.DELETE_PACKAGES
+    [DENIED ] android.permission.REQUEST_INSTALL_PACKAGES
+    [GRANTED] android.permission.CLEAR_APP_CACHE
+    [GRANTED] android.permission.FORCE_STOP_PACKAGES
+    [GRANTED] android.permission.CHANGE_COMPONENT_ENABLED_STATE
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+    [GRANTED] android.permission.PACKAGE_USAGE_STATS
+    [GRANTED] android.permission.WRITE_SETTINGS
+    [GRANTED] android.permission.WRITE_SECURE_SETTINGS
+    [DENIED ] android.permission.MANAGE_DEVICE_ADMINS
+    [DENIED ] android.permission.BIND_DEVICE_ADMIN
+    [DENIED ] android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS
+    [GRANTED] android.permission.MANAGE_USERS
+    [GRANTED] android.permission.INTERACT_ACROSS_USERS
+    [DENIED ] android.permission.INTERACT_ACROSS_USERS_FULL
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.REBOOT
+    [GRANTED] android.permission.RECOVERY
+    [GRANTED] android.permission.SET_TIME
+    [GRANTED] android.permission.SET_TIME_ZONE
+    [GRANTED] android.permission.CHANGE_CONFIGURATION
+    [GRANTED] android.permission.STATUS_BAR
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.MANAGE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+    [GRANTED] android.permission.ACCESS_CACHE_FILESYSTEM
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_PRIVILEGED_PHONE_STATE
+    [GRANTED] android.permission.MODIFY_PHONE_STATE
+    [GRANTED] android.permission.MASTER_CLEAR
+    [DENIED ] android.permission.CLEAR_APP_USER_DATA
+    [GRANTED] android.permission.START_ACTIVITIES_FROM_BACKGROUND
+    [GRANTED] android.permission.OVERRIDE_WIFI_CONFIG
+    [GRANTED] android.permission.MOVE_PACKAGE
+    [GRANTED] android.permission.REAL_GET_TASKS
+    [DENIED ] android.permission.SET_PREFERRED_APPLICATIONS
+    [DENIED ] android.permission.MANAGE_NOTIFICATIONS
+    [GRANTED] android.permission.ACCESS_NOTIFICATION_POLICY
+    [GRANTED] android.permission.READ_LOGS
+    [GRANTED] android.permission.DUMP
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [DENIED ] com.google.android.c2dm.permission.RECEIVE
+    [DENIED ] com.google.android.gms.permission.AD_ID
+    [DENIED ] android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+    [DENIED ] android.permission.ACCESS_ADSERVICES_AD_ID
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [GRANTED] com.flash.updater.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  Activities:
+    com.flash.updater.LogViewerActivity (exported=false, enabled=true, perm=null)
+    com.flash.updater.DiagActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.StatusActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.SerialActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.FactoryResetActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.SystemUpdateDoneActivity (exported=false, enabled=true, perm=null)
+    com.flash.updater.UnauthorizedAppBlockActivity (exported=false, enabled=true, perm=null)
+    com.flash.updater.UpdateActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.PreloadManagerActivity (exported=true, enabled=true, perm=null)
+    com.flash.updater.SettingsFigApps (exported=true, enabled=false, perm=null)
+    com.flash.updater.LauncherEntryHebron (exported=true, enabled=false, perm=null)
+    com.flash.updater.LauncherEntry (exported=true, enabled=false, perm=null)
+    com.flash.updater.FigHomeLauncher (exported=true, enabled=false, perm=null)
+    com.flash.updater.GifBlockActivity (exported=true, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.flash.updater.BootReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.SelfUpdateReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.RestrictionReceiver (exported=true, enabled=true, perm=com.flash.updater.permission.MANAGE_RESTRICTIONS)
+    com.flash.updater.AlarmReceiver (exported=false, enabled=true, perm=null)
+    com.flash.updater.ConnectivityReceiver (exported=false, enabled=true, perm=null)
+    com.flash.updater.InstallWatchReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.FlashDeviceAdminReceiver (exported=true, enabled=true, perm=android.permission.BIND_DEVICE_ADMIN)
+    com.flash.updater.SecretCodeReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.SerialCodeReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.LogCodeReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.ResetCodeReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.ApkBlockReportReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.LockSyncReceiver (exported=true, enabled=true, perm=null)
+    com.flash.updater.NotificationActionReceiver (exported=false, enabled=true, perm=null)
+    com.google.firebase.iid.FirebaseInstanceIdReceiver (exported=true, enabled=true, perm=com.google.android.c2dm.permission.SEND)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    com.flash.updater.UpdateService (exported=true, enabled=true, perm=null)
+    com.flash.updater.PushKeepAliveService (exported=false, enabled=true, perm=null)
+    com.flash.updater.FcmService (exported=false, enabled=true, perm=null)
+    com.flash.updater.FigAppsTileService (exported=true, enabled=false, perm=android.permission.BIND_QUICK_SETTINGS_TILE)
+    com.google.firebase.messaging.FirebaseMessagingService (exported=false, enabled=true, perm=null)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    com.google.firebase.sessions.SessionLifecycleService (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    com.flash.updater.BootRestrictionsProvider auth=com.flash.updater.bootrestrictions (exported=false)
+
+============================================================
+PACKAGE: com.google.android.apps.translate | ver=9.10.70.766168802.3-release | sharedUserId=null
+  sourceDir=/data/app/~~5urtwnjxIkeMb_0RWWZ5Tw==/com.google.android.apps.translate-cfQMaMNT9wfiXpfmldZMdg==/base.apk | dataDir=/data/user/0/com.google.android.apps.translate | targetSdk=35 | minSdk=26
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.MODIFY_AUDIO_SETTINGS
+    [GRANTED] android.permission.RECORD_AUDIO
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_MICROPHONE
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] com.google.android.apps.translate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [DENIED ] android.permission.SYSTEM_ALERT_WINDOW
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.NFC
+    [GRANTED] android.permission.GET_PACKAGE_SIZE
+    [DENIED ] com.google.android.providers.gsf.permission.READ_GSERVICES
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+  Activities:
+    com.google.android.apps.translate.TranslateActivity (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.VoiceInputActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.ContinuousTranslateActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.ContinuousTranslateTranscriptActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.SavedContinuousTranslateActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.ConversationIntroActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.openmic.SavedTranscriptActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.PhrasebookActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.restore.RestorePackagesActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.languagepicker.LanguagePickerActivity (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.social.licenses.LicenseMenuActivity (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.help.HelpActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.speakeasy.SpeakEasyWebviewActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.pref.SettingsActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.offline.OfflineManagerActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.offline.OfflineDialogActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.copydrop.gm3.TapToTranslateShowFloatingIconOnboardingActivity (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.copydrop.gm3.TapToTranslateActivity (exported=true, enabled=true, perm=null)
+    com.google.android.play.core.common.PlayCoreDialogWrapperActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.onegoogle.accountmanagement.AddAccountActivity (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.social.licenses.LicenseActivity (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.surveys.internal.view.SurveyActivity (exported=false, enabled=true, perm=null)
+    androidx.compose.ui.tooling.PreviewActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    com.google.android.apps.translate.TranslateAPIReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.RebootReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.phenotype.PhenotypeBroadcastReceiver (exported=true, enabled=true, perm=com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST)
+    com.google.android.apps.translate.bisto.BistoBroadcastReceiver (exported=true, enabled=false, perm=null)
+    com.google.android.apps.translate.bisto.BistoBackgroundSessionReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.appwidget.TranslateReplacementReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.appwidget.QuickActionsAppWidgetProvider (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.appwidget.SavedHistoryAppWidgetProvider (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.appdoctor.AppDoctorReceiver (exported=true, enabled=true, perm=com.google.android.gms.permission.INTERNAL_BROADCAST)
+    com.google.android.libraries.internal.growth.growthkit.internal.debug.TestingToolsBroadcastReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.libraries.performance.primes.transmitter.LifeboatReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver (exported=true, enabled=true, perm=com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    com.google.android.apps.translate.inputs.ContinuousTranslateService (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.phrasebook.PhraseSyncService (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.copydrop.CopyDropService (exported=false, enabled=true, perm=null)
+    com.google.android.apps.translate.bisto.BistoAudioInputService (exported=true, enabled=true, perm=null)
+    com.google.android.apps.translate.inputs.BistoSessionService (exported=true, enabled=true, perm=null)
+    com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService (exported=false, enabled=false, perm=null)
+    com.google.android.apps.translate.appwidget.SavedHistoryListRemoteViewService (exported=false, enabled=true, perm=android.permission.BIND_REMOTEVIEWS)
+    com.google.android.libraries.notifications.platform.executor.impl.GnpExecutorApiService (exported=false, enabled=true, perm=null)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    android.net.http.MetaDataHolder (exported=false, enabled=false, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.SystemAlarmService (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    com.google.android.build.data.PropertiesServiceHolder (exported=false, enabled=false, perm=null)
+  Providers:
+    com.google.android.apps.translate.util.SafeFileProvider auth=com.google.android.apps.translate.offline.fileprovider (exported=false)
+    androidx.startup.InitializationProvider auth=com.google.android.apps.translate.androidx-startup (exported=false)
+    androidx.lifecycle.ProcessLifecycleOwnerInitializer auth=com.google.android.apps.translate.lifecycle-process (exported=false)
+
+============================================================
+PACKAGE: com.ichi2.ankiFree | ver=2.23.Anki4Tora-1.7 | sharedUserId=null
+  sourceDir=/data/app/~~4EQ7a7EqMBq3PzoF02dc3Q==/com.ichi2.ankiFree-4rsPDrSWFUjLYGFkpKtRAA==/base.apk | dataDir=/data/user/0/com.ichi2.ankiFree | targetSdk=35 | minSdk=24
+  Permissions:
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.RECORD_AUDIO
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_DATA_SYNC
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [DENIED ] android.permission.MANAGE_EXTERNAL_STORAGE
+    [DENIED ] com.ichi2.anki.permission.READ_WRITE_DATABASE
+    [GRANTED] com.ichi2.ankiFree.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+  Activities:
+    com.ichi2.anki.ui.windows.managespace.ManageSpaceActivity (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.IntentHandler (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.DeckPicker (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.StudyOptionsActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.CardBrowser (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.CardBrowserContextMenuAction (exported=true, enabled=false, perm=null)
+    com.ichi2.anki.notetype.ManageNotetypes (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.ui.windows.permissions.AllPermissionsExplanationActivity (exported=true, enabled=true, perm=android.permission.START_VIEW_PERMISSION_USAGE)
+    com.ichi2.anki.ui.windows.permissions.PermissionsActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.NoteTypeFieldEditor (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.Reviewer (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.account.AccountActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.multimedia.MultimediaActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.preferences.PreferencesActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.FilteredDeckOptions (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.Info (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.IntentHandler2 (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.AnkiCardContextMenuAction (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.analytics.AnkiDroidCrashReportDialog (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.SingleFragmentActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.NoteEditorActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.previewer.CardViewerActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.CardTemplateEditor (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.CardTemplateBrowserAppearanceEditor (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.SharedDecksActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.IntroductionActivity (exported=false, enabled=true, perm=null)
+    com.ichi2.widget.deckpicker.DeckPickerWidgetConfig (exported=false, enabled=true, perm=null)
+    com.ichi2.widget.cardanalysis.CardAnalysisWidgetConfig (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.instantnoteeditor.InstantNoteEditorActivity (exported=true, enabled=true, perm=null)
+    com.canhub.cropper.CropImageActivity (exported=true, enabled=true, perm=null)
+    org.acra.dialog.CrashReportDialog (exported=false, enabled=true, perm=null)
+    leakcanary.internal.activity.LeakActivity (exported=true, enabled=true, perm=null)
+    leakcanary.internal.activity.LeakLauncherActivity (exported=true, enabled=false, perm=null)
+    leakcanary.internal.RequestPermissionActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.ichi2.widget.AnkiDroidWidgetSmall (exported=true, enabled=true, perm=null)
+    com.ichi2.widget.AddNoteWidget (exported=true, enabled=true, perm=null)
+    com.ichi2.widget.deckpicker.DeckPickerWidget (exported=false, enabled=true, perm=null)
+    com.ichi2.widget.cardanalysis.CardAnalysisWidget (exported=false, enabled=true, perm=null)
+    com.ichi2.widget.WidgetPermissionReceiver (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.receiver.SdCardReceiver (exported=true, enabled=true, perm=null)
+    com.ichi2.anki.services.NotificationService (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.services.AlarmManagerService (exported=false, enabled=true, perm=null)
+    com.ichi2.anki.services.BootService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    leakcanary.internal.NotificationReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    androidx.appcompat.app.AppLocalesMetadataHolderService (exported=false, enabled=false, perm=null)
+    com.ichi2.widget.AnkiDroidWidgetSmall$UpdateService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    org.acra.sender.LegacySenderService (exported=false, enabled=false, perm=null)
+    org.acra.sender.JobSenderService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    com.ichi2.anki.provider.CardContentProvider auth=com.ichi2.ankiFree.flashcards (exported=true)
+    androidx.core.content.FileProvider auth=com.ichi2.ankiFree.apkgfileprovider (exported=false)
+    com.canhub.cropper.CropFileProvider auth=com.ichi2.ankiFree.cropper.fileprovider (exported=false)
+    androidx.startup.InitializationProvider auth=com.ichi2.ankiFree.androidx-startup (exported=false)
+    org.acra.attachment.AcraContentProvider auth=com.ichi2.ankiFree.acra (exported=false)
+    leakcanary.internal.LeakCanaryFileProvider auth=com.squareup.leakcanary.fileprovider.com.ichi2.ankiFree (exported=false)
+    leakcanary.internal.MainProcessAppWatcherInstaller auth=com.ichi2.ankiFree.leakcanary-installer (exported=false)
+    leakcanary.internal.PlumberInstaller auth=com.ichi2.ankiFree.plumber-installer (exported=false)
+
+============================================================
+PACKAGE: com.lionscribe.hebdate | ver=7.06 | sharedUserId=null
+  sourceDir=/data/app/~~sacjRsq7V6fFkU_F7Q11vQ==/com.lionscribe.hebdate-iFn4bmb_dt5M9SVRS62fXw==/base.apk | dataDir=/data/user/0/com.lionscribe.hebdate | targetSdk=28 | minSdk=14
+  Permissions:
+    [GRANTED] com.lionscribe.hebdate.permission.API
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.READ_CONTACTS
+    [GRANTED] android.permission.READ_CALENDAR
+    [GRANTED] android.permission.WRITE_CALENDAR
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.GET_ACCOUNTS
+    [DENIED ] android.permission.SET_ALARM
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [DENIED ] com.android.vending.BILLING
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [DENIED ] com.google.android.c2dm.permission.RECEIVE
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.ACCESS_BACKGROUND_LOCATION
+    [GRANTED] android.permission.ACCESS_MEDIA_LOCATION
+  Activities:
+    com.lionscribe.hebdate.MainActivity (exported=true, enabled=true, perm=null)
+    com.lionscribe.hebdate.DatePickerActivity (exported=true, enabled=true, perm=null)
+    o.bt (exported=false, enabled=true, perm=null)
+    o.gw (exported=false, enabled=true, perm=null)
+    o.gC (exported=false, enabled=true, perm=null)
+    o.gJ (exported=false, enabled=true, perm=null)
+    o.bv (exported=false, enabled=true, perm=null)
+    o.gb (exported=false, enabled=true, perm=null)
+    com.lionscribe.hebdate.SearchActivity (exported=true, enabled=true, perm=null)
+    com.lionscribe.hebdate.EventInfoActivity (exported=true, enabled=true, perm=null)
+    com.lionscribe.hebdate.events.EditEventActivity (exported=false, enabled=true, perm=null)
+    com.lionscribe.hebdate.EditEventActivity (exported=true, enabled=true, perm=null)
+    o.go (exported=false, enabled=true, perm=null)
+    o.dB (exported=false, enabled=true, perm=null)
+    com.lionscribe.hebdate.appwidget.HebDateAppWidgetConfigure (exported=true, enabled=true, perm=null)
+    com.lionscribe.adclient.BeaconAlertDialog (exported=true, enabled=true, perm=null)
+    com.lionscribe.adclient.MessageDetailsActivity (exported=true, enabled=true, perm=null)
+    o.as (exported=false, enabled=true, perm=null)
+    com.lionscribe.adclient.WebviewActivity (exported=true, enabled=true, perm=null)
+    com.google.android.libraries.places.widget.AutocompleteActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.lionscribe.hebdate.appwidget.HebDateAppWidgetBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.lionscribe.hebdate.HebDateAPIProvider (exported=true, enabled=true, perm=com.lionscribe.hebdate.permission.API)
+    com.lionscribe.hebdate.TodaysDateSmallProvider (exported=true, enabled=true, perm=null)
+    com.lionscribe.hebdate.TodaysDateProvider (exported=true, enabled=true, perm=null)
+    com.lionscribe.hebdate.appwidget.MonthWidgetProvider (exported=true, enabled=true, perm=null)
+    org.altbeacon.beacon.startup.StartupBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.lionscribe.adclient.BootCompletedIntentReceiver (exported=true, enabled=true, perm=null)
+    com.google.firebase.iid.FirebaseInstanceIdReceiver (exported=true, enabled=true, perm=com.google.android.c2dm.permission.SEND)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver (exported=true, enabled=true, perm=android.permission.INSTALL_PACKAGES)
+  Services:
+    o.eu (exported=false, enabled=true, perm=null)
+    o.dI (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    o.dN (exported=false, enabled=true, perm=null)
+    o.ap (exported=false, enabled=true, perm=null)
+    o.aE (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.lionscribe.adclient.UpdateAdsJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.lionscribe.adclient.SetTokensJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.lionscribe.adclient.ShowPendingNotificationsJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.lionscribe.adclient.OpenUDID_service (exported=true, enabled=true, perm=null)
+    com.lionscribe.adclient.GCMIntentService (exported=false, enabled=true, perm=null)
+    o.ag (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    org.altbeacon.beacon.service.BeaconService (exported=false, enabled=true, perm=null)
+    org.altbeacon.beacon.BeaconIntentProcessor (exported=false, enabled=true, perm=null)
+    org.altbeacon.beacon.service.ScanJob (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.lionscribe.adclient.AdClientFirebaseMessagingService (exported=true, enabled=true, perm=null)
+    o.aj (exported=false, enabled=true, perm=null)
+    com.google.firebase.messaging.FirebaseMessagingService (exported=false, enabled=true, perm=null)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    com.google.firebase.iid.FirebaseInstanceIdService (exported=true, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    org.altbeacon.bluetooth.BluetoothTestJob (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.firebase.jobdispatcher.GooglePlayReceiver (exported=true, enabled=true, perm=com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE)
+  Providers:
+    o.Ⅰ auth=com.lionscribe.hebdate.fileprovider (exported=false)
+    o.eA auth=com.lionscribe.hebdate.events.CalendarRecentSuggestionsProvider (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=com.lionscribe.hebdate.firebaseinitprovider (exported=false)
+    com.crashlytics.android.CrashlyticsInitProvider auth=com.lionscribe.hebdate.crashlyticsinitprovider (exported=false)
+
+============================================================
+PACKAGE: com.mosko.ravkav | ver=2.0.10 | sharedUserId=null
+  sourceDir=/data/app/~~_sdlHKA8pFdoveBLN6Lldg==/com.mosko.ravkav-IGW9gvUEYlR46SvX-MeR3g==/base.apk | dataDir=/data/user/0/com.mosko.ravkav | targetSdk=27 | minSdk=14
+  Permissions:
+    [GRANTED] android.permission.NFC
+  Activities:
+    com.mosko.ravkav.MainActivity (exported=false, enabled=true, perm=null)
+    com.mosko.ravkav.RavkavActivity (exported=true, enabled=true, perm=null)
+  Receivers:
+    com.mosko.ravkav.NotificationReceiver (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: com.oceanwing.soundcore | ver=3.8.2 | sharedUserId=null
+  sourceDir=/data/app/~~tZl86RYyDuxA8CKRMq-hVQ==/com.oceanwing.soundcore-JKsG3zoRCglhVcovHS5exA==/base.apk | dataDir=/data/user/0/com.oceanwing.soundcore | targetSdk=34 | minSdk=24
+  Permissions:
+    [GRANTED] com.android.alarm.permission.SET_ALARM
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_MICROPHONE
+    [DENIED ] android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+    [GRANTED] android.permission.MODIFY_AUDIO_SETTINGS
+    [DENIED ] android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+    [GRANTED] android.permission.READ_PHONE_STATE
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [DENIED ] android.permission.READ_MEDIA_IMAGES
+    [DENIED ] android.permission.READ_MEDIA_VIDEO
+    [DENIED ] android.permission.READ_MEDIA_AUDIO
+    [GRANTED] android.permission.BLUETOOTH
+    [GRANTED] android.permission.BLUETOOTH_ADMIN
+    [DENIED ] android.permission.BLUETOOTH_CONNECT
+    [GRANTED] android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+    [DENIED ] android.permission.SYSTEM_OVERLAY_WINDOW
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [DENIED ] android.permission.ACCESS_FINE_LOCATION
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [DENIED ] android.permission.BLUETOOTH_SCAN
+    [GRANTED] android.permission.RECORD_AUDIO
+    [DENIED ] com.google.android.c2dm.permission.RECEIVE
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [DENIED ] com.google.android.gms.permission.AD_ID
+    [GRANTED] com.oceanwing.soundcore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    [DENIED ] android.permission.PREVENT_POWER_KEY
+    [GRANTED] android.permission.CAMERA
+    [GRANTED] android.permission.FLASHLIGHT
+  Activities:
+    com.oceanwing.soundcore.activity.a6611.v2.scheduledShutdown.ScheduledShutdownActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.A6611SleepDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.PostureCalibrationActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.A6611GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3133.A3133MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3133.eq.A3133EqHomeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3133.eq.A3133DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3133.eq.A3133CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3172.A3172MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3172.eq.A3172EqHomeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.WidgetDetailsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3399.A3399DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.speaker.lights.ui.activity.SwitchLightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a33a1.A33A1DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398DjColorActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398LightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.ExternalSettingsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398SoundSourceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.PartyCastGuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.speaker.power.PowerOffSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.WelcomeActivity (exported=true, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.SoundCoreMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.ThemeSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.SwitchLanguageActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.main.A3161MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.main.A3161RenameActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.EQActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.SelectBTDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.ota.FirmwareUpdateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.WhatsNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.LightsActivity2 (exported=false, enabled=true, perm=null)
+    com.oceanwing.common.ui.activity.WebViewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.partymode.AddSpeakerActivityBle (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.SearchBTDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z6111.DolbyActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z6111.DeviceOtherInfoActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z6111.ListAndHomeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z6111.Z6111NoGoogleServiceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z5180.Z5180AdaptionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z5180.StandByTimeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3201.A3201MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.cmmbt.CmmBtMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3201.MaxAndCustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3201.A3201EQActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.cmmbt.CmmBtFUActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z5180.Z5180CustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.EQWithCustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3201.A3201ConnectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.FeedbackActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.common.ui.activity.WebView2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.AboutActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.UserResearchActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.z6111.S2SearchingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.BleSearchDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3163.A3163MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3163.A3163FUActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391.A3391MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391.A3390DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391.A3391DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391.RaveLightEffectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3372.A3372MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3372.A3372ThemeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3372.A3372EditActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.SelectDeviceForFbActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3116.A3116MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3116.A3116APActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3116.A3116EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300AlarmActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.AlarmAddOrEditActivity2 (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300FMActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300BetterSleepActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.BetterSleepSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300FirmwareUpdateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3300.A3300LEDSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.PhoneActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.EmailActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3116.A3123FirmwareUpdateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.hearid.A3909HearIdDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.hearid.A3909HearIdActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909PresetActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909GrammyEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.CustomLoginActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3301.A3301MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3301.A3301OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165MoreAutoActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165MoreBroadcastActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165MoreRenameActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165LightEffectColorSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165LightEffectColorSelect2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165LightEffectBallActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165LightGameModeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3165.A3165CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.PromoCodeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.FMTouchNotificationActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.SettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.MessageActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3909.A3909CvcActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3301.A3301MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3301.A3301MoreAutoActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.AutoPowerOffActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395DJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3398.A3398CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3395.A3395LightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3145.A3145MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3145.A3145OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3145.A3145EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3145.A3145CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390ESoundSourceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390EDJActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390ELightEffectBallActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390ELightEffectColor2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390ElightEffectColorActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3390e.A3390ELightEfeectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.MyDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951JLOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3028ABOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951GrammyEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.BesOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3027.A3027HearIdDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951HearIdActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951HearIdDataAvtivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951HearIdCustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951HearIdAdvanceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951AmbientSoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3930.A3930TransparencyActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951HearIdHistoryActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951RecommendActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951ControllerSelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3931.A3931AutoPowerOffActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951BetaDataReportActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.DevicesHelpActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.ShopActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3117.A3117MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3117.A3117MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3117.A3117EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951WhatsNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3118.A3118MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3118.A3118EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3118.A3118MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951OverlayEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.JPHelpActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.ui.activity.PlayingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.HelpActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3926.A3926DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127LightEfeectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127LightEffectBallActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127LightEffectColorActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127LightEffectColor2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127EqDetailsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3127.A3127CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3126.A3126LightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3167.A3167MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3167.A3167LightEfeectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3167.A3167EqDetailsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3167.A3167LightEffectBallActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3931p.A3391PEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3931p.A3391PCustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391p.A3391PLightEfeectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391p.A3391PlightEffectColorActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3391p.A3391PLightEffectColor2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933AmbientActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933FindDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933SleepActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3939w.A3939WCustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933CustomUiSelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3939w.A3939WCustomUiSelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3933.A3933WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3939w.A3939WqOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600VoiceCommandActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952GrammyEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952AmbientSoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.BesOta2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.sound.A3952HearIdDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.sound.A3952HearIdActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.sound.A3952HearIdAdvanceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952OverlayEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.sound.A3952HearIdCustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.SoundQualityActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.A3951NewGrammyEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952SelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952SoundQualityActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952PowerOffActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.anc.A3952PersonalAncTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.anc.A3952PersonalAncMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.hearId.A3952PersonalHearIdActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600FramesSelectionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600BetaTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600LabFuncActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.viewmodel.a3600.A3600CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3600.A3600FitTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952DeviceListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3952VoicePromptActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.NoiseReductionInstructionsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3116.A3116NewFirmwareUpdateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.A3561MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561MoreSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561EditNameActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561TimerActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561AddTimerActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561SelectRepeatDayActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561SelectEffectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.bluetooth.LedBleSearchActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.bluetooth.LedBluetoothActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.settings.A3561PartycastDescriptionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.edit.A3561EditEffectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.edit.A3561EditPlaylistActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.ledstrip.activity.edit.A3561AddPaintActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3951.WqOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961CustomUiSelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961AmbientSoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961FlutterActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3968.A3968FlutterActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3961.A3961CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936TransparentModeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936CustomUiSelectedActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936HearIdActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936HearIdDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936HearIdAdvanceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936HearIdCustomActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936OverlayEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936FindDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3936.A3936GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040TransparentModeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040MoreMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040CustomUiActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040HearingProtectionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040VoicePromptActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040WearTestResultActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3040.A3040DeviceListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.SoundCoreCareFlutterActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.menu.SoundcoreIntegralFlutterActivity (exported=false, enabled=true, perm=null)
+    com.amazon.identity.auth.device.workflow.WorkflowActivity (exported=true, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3952.A3953GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.A6610MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.eq.A6610EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.eq.A6610DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.eq.A6610CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.eq.A6610CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.controller.A6610ControllerSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.ota.A6610OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.ota.A6610OtaNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.controller.A6610ControllerActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.controller.A6610NewControllerActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.more.A6610MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.music.A6610SleepMusicSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.more.A6610PlayTimeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.more.A6610AlarmClockActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.more.A6610AddAlarmClockActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.A6610SleepActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.A6610GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6610.music.A6610MostPopularSongsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.A3850MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.eq.A3850EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.eq.A3850DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.eq.A3850CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.A3850MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.ota.A3850OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.dongle.A3850DongleActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.A3850LightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.eq.A3850CustomEqSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.dongle.A3850DongleInfoActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.dongle.A3850DongleSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.controller.A3850ControllerActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.controller.A3850ControllerSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3850.A3850GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953AboutActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953DeviceListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953PromptActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953SpatialActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953HearId3TestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953HearIdDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953HearIdPreferenceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.CommonCalibrateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.inear.A3953DetectionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.anctest.A3953AncTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953SoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953PressSensActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3953.A3953BetaTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947TransActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947AncActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947SoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947PromptVoiceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947WearTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3947.A3947BetaTestActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3948.A3948MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3948.A3948MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130EqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130FullEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3133.eq.A3133FullEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130SoundQualityActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3130.A3130ButtonBrightnessActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3004.A3004MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3004.A3004MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3005.A3005MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3005.A3005MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3004.A3004GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3944.A3944MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3927.A3927MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035GuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035PromptVoiceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035SmartTalkActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035WearDetectionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035WearDetectionCalibrateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3871.A3871MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3871.A3873MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3871.A3871MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3871.A3871VolumeBalanceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3871.A3871SoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3874.A3874MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3035.A3035SoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3135.eq.A3135DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3135.eq.AdaptiveSoundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3135.eq.A3135CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3135.A3135MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3135.A3135MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3136.A3136MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3136.A3136MoreActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3136.A3136LightSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3166.A3166LightSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3136.A3136AllLightActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3131.A3131MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3131.A3131EQActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3955.A3955MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.anc.activity.HearIdAncMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3968.A3968MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3955.A3955AncActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3968.hearid.A3968HearidActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3131.light.A3131EQLightSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3131.eq.A3131CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3131.eq.A3131DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3954.A3954MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.hearid.HearId3FlutterActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3330.A3330MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3331.A3331MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3388.A3388MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3138.A3138MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3148.A3148MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3138.eq.A3138EQActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3138.eq.A3138CustomEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3138.eq.A3138DefaultEqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3134.A3134MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3134.A3134LightSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a31a3.A31A3MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a31a3.A31A3LightSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a31a3.A31A3ColorSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.whitenoise.WhiteNoiseBGEditActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3994.A3994MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.RouterSchemeActivity (exported=true, enabled=true, perm=null)
+    com.ijm.detect.drisk.IjiamiActivityOfflineAttack (exported=false, enabled=true, perm=null)
+    com.oceanwing.common.ui.activity.RiskDialogActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.v2.A6611MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.A6611MusicOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.SleepSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.A6611SleepingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.A6611SleepingRingingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.v2.sleepingReport.A6611SleepingReportActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.v2.sleepSetting.SleepingSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3012.A3012MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.devtools.DevToolsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3958.A3958MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3025.A3025MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062CustomUIActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062AncActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062DebugActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3062.A3062SmartTalkActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3876.A3876MainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3876.A3876LightEffectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.betadata.activity.BetaTestDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.A6611AudioLibraryActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.things.main.ThingsMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.sleep.v2.SleepDataRecordActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.betadata.activity.BataDataFilesActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.healing.QQMusicHealingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.sounds.v2.audioLibrary.recommended.RecommendedAudioActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.sounds.v2.audioLibrary.headphone.HeadphoneAudioActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.sounds.v2.audioLibrary.custom.CustomAudioActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.ui.activity.WhiteNoisePlayActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.ui.activity.MedPlayActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.ui.activity.BackgroundActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.ui.activity.WhiteNoiseMainActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.control.TwsCustomUIActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.FeedbackWebViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.CommunityWebViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.XTestWebViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.CommonWebViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.SleepKnowledgeViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.UpLoadLogWebViewActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.h5.ui.ComfortLetterWebViewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonBesOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonBes2OtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonActionsOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonWqActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonJLOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.ota.ui.CommonABOtaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.course.ui.CourseDetailActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.course.ui.MyWorkoutSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.train.histroy.HistoryActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.train.statistics.StatisticsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.train.result.FitnessTrainResultActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.course.ui.AddCourseStepActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.course.ui.AddCustomCourseActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.course.ui.SportTypeSelectActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.settings.UserInfoSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.main.DailyCareMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.settings.guide.ui.UserInfoGuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.ShareDemoActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.start.FitnessStartActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.train.FitnessTrainingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.fitness.screenLock.ui.FitnessScreenLockActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.heart.HeartRateActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressManualTestingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressManualMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressManualRecordActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressSilentMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressSilentSettingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressSilentRecordListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.stress.ui.activity.StressSilentDayRecordActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.neck.ui.activity.NeckPostureMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.guide.WellnessGuideActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.heart.resting.RestingActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.heart.healthy.HealthyReminderActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dailycare.settings.DailyCarePrivacyActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_fit_test.ui.SoundcoreFitTestActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_fit_test.ui.test.FitTestDataActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.finddevice.ui.FindDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.finddevice.ui.FindDeviceV2Activity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dualdevice.ui.activity.DualDeviceMainActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.dualdevice.ui.activity.DualDeviceManagerActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.sound.effects.activity.SoundEffectsMainActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.sound.effects.activity.SpatialV2MainActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.eq.ui.EqEditActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.eq.ui.DefaultEQActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.eq.ui.CustomEQActivity (exported=false, enabled=true, perm=null)
+    com.soundcore.eq.ui.DefaultEqSortActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.SoundcoreMoreActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.PromptToneActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.CardButtonBrightnessActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.CardPowerOffSettingActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.BoxSettingsActivity (exported=false, enabled=true, perm=null)
+    com.anker.module_more.activity.AuraCastTipsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.share.activity.ScanCodeActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.PermissionActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.DeviceNotInListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.BluetoothOffActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.DeviceConnectFailActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.ProductItemActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.ProductListActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.SearchDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.deviceconnect.activity.PairDeviceActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.LoginNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.SignUpNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.ForgotPsdNewActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.ChangeAreaActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.DeleteUserActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.BindTelActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.ChangePsActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.RenameNickActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.SelectedUserPortraitActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.UserDetailActivity (exported=false, enabled=true, perm=null)
+    com.oceanwing.account.activity.ChangePhoneNumActivity (exported=false, enabled=true, perm=null)
+    com.anker.lib_keepalive.keep.OnePixelActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureSelectorActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureSelectorWeChatStyleActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureSelectorCameraEmptyActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureCustomCameraActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PicturePreviewActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureSelectorPreviewWeChatStyleActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureVideoPlayActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PictureExternalPreviewActivity (exported=false, enabled=true, perm=null)
+    com.luck.picture.lib.PicturePlayAudioActivity (exported=false, enabled=true, perm=null)
+    com.yalantis.ucrop.UCropActivity (exported=false, enabled=true, perm=null)
+    com.yalantis.ucrop.PictureMultiCuttingActivity (exported=false, enabled=true, perm=null)
+    com.blankj.utilcode.util.UtilsTransActivity4MainProcess (exported=false, enabled=true, perm=null)
+    com.blankj.utilcode.util.UtilsTransActivity (exported=false, enabled=true, perm=null)
+    com.lxj.xpopup.util.XPermission$PermissionActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.oceanwing.soundcore.widget.SoundcoreWidget (exported=false, enabled=true, perm=null)
+    androidx.media.session.MediaButtonReceiver (exported=false, enabled=true, perm=null)
+    com.anker.lib_keepalive.receivers.LanguageReceiver (exported=false, enabled=true, perm=null)
+    dev.fluttercommunity.plus.share.SharePlusPendingIntent (exported=false, enabled=true, perm=null)
+    com.google.firebase.iid.FirebaseInstanceIdReceiver (exported=true, enabled=true, perm=com.google.android.c2dm.permission.SEND)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+  Services:
+    com.oceanwing.soundcore.service.Z6111DiscoveryService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a3161.partymode.BluetoothLeService (exported=false, enabled=true, perm=null)
+    com.ijm.detect.drisk.IsolatedService (exported=false, enabled=true, perm=null)
+    com.qualcomm.qti.gaiacontrol.services.GAIABREDRService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.widget.provider.EnvSoundDetailsService (exported=false, enabled=true, perm=android.permission.BIND_REMOTEVIEWS)
+    com.oceanwing.soundcore.ledstrip.service.LedMusicDetectService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.service.a6610.AdaptiveNoiseService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.service.a6611.A6611AdaptiveNoiseService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.activity.a6611.service.AlarmJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.oceanwing.soundcore.activity.betadata.SleepDataForeService (exported=false, enabled=true, perm=null)
+    com.oceanwing.soundcore.music.service.MusicService (exported=false, enabled=true, perm=null)
+    com.soundcore.module_firebase.service.MyFirebaseMessagingService (exported=false, enabled=true, perm=null)
+    com.anker.lib_keepalive.keep.ForeService (exported=false, enabled=true, perm=null)
+    com.blankj.utilcode.util.MessengerUtils$ServerService (exported=false, enabled=true, perm=null)
+    com.google.firebase.messaging.FirebaseMessagingService (exported=false, enabled=true, perm=null)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.camera.core.impl.MetadataHolderService (exported=false, enabled=false, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    com.oceanwing.soundcore.music.core.SoundcoreMusicInitializer auth=com.oceanwing.soundcore.SoundcoreMusicInitializer (exported=false)
+    com.luck.picture.lib.PictureFileProvider auth=com.oceanwing.soundcore.luckProvider (exported=false)
+    androidx.core.content.FileProvider auth=com.oceanwing.soundcore.fileprovider (exported=false)
+    dev.fluttercommunity.plus.share.ShareFileProvider auth=com.oceanwing.soundcore.flutter.share_provider (exported=false)
+    com.blankj.utilcode.util.UtilsFileProvider auth=com.oceanwing.soundcore.utilcode.fileprovider (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=com.oceanwing.soundcore.firebaseinitprovider (exported=false)
+    androidx.startup.InitializationProvider auth=com.oceanwing.soundcore.androidx-startup (exported=false)
+    com.anker.tracker.core.AnkerTracerContentProvider auth=com.oceanwing.soundcore.library-tool (exported=false)
+
+============================================================
+PACKAGE: com.socialnmobile.dictapps.notepad.color.note | ver=4.8.4 | sharedUserId=colordict.uid.shared
+  sourceDir=/data/app/~~cVw3ijMn68953kQvH5OLnw==/com.socialnmobile.dictapps.notepad.color.note-AUprmMJlbC0TUMX__BaLWw==/base.apk | dataDir=/data/user/0/com.socialnmobile.dictapps.notepad.color.note | targetSdk=35 | minSdk=21
+  Permissions:
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [DENIED ] android.permission.SCHEDULE_EXACT_ALARM
+    [DENIED ] com.google.android.gms.permission.AD_ID
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [DENIED ] android.permission.FOREGROUND_SERVICE_DATA_SYNC
+    [DENIED ] com.android.vending.BILLING
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [GRANTED] com.socialnmobile.dictapps.notepad.color.note.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+  Activities:
+    com.socialnmobile.colornote.activity.Search (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.Archive (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.Main (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.NoteList (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.ActionReceiver (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.NoteEditor (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.Today (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.AccountSettings (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.Settings (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.PasswordSetting (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.ReminderSettings (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.SendToClipboard (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.SendAsAttachment (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.SendToPrinter (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.SendToNoteByTitle (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.NoteWidgetConfigure (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.SyncActivity (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.oauth.RedirectOauthReceiverActivity (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.AppAction (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.activity.WidgetAction (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.oss.OssLicenseActivity (exported=false, enabled=true, perm=null)
+    com.facebook.FacebookActivity (exported=false, enabled=true, perm=null)
+    com.facebook.CustomTabMainActivity (exported=false, enabled=true, perm=null)
+    com.facebook.CustomTabActivity (exported=true, enabled=true, perm=null)
+    com.android.billingclient.api.ProxyBillingActivity (exported=false, enabled=true, perm=null)
+    com.android.billingclient.api.ProxyBillingActivityV2 (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+    com.google.android.play.core.common.PlayCoreDialogWrapperActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.socialnmobile.colornote.receiver.TimeChangedReceiver (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.PowerConnectedReceiver (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.BuildWidgetReceiver (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.ReminderReceiver (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.AutoSyncReceiver (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.PinAppWidgetReceiver (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.NoteWidget (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.NoteWidget2x2 (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.receiver.TodayWidget2x2 (exported=true, enabled=true, perm=null)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    com.facebook.CurrentAccessTokenExpirationBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.service.BackgroundSyncService (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.service.LocalBackupService (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.service.BootJobIntentService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.socialnmobile.colornote.service.RenewJobIntentService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.socialnmobile.colornote.service.DailySyncJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.socialnmobile.colornote.oauth.KeepAliveService (exported=true, enabled=true, perm=null)
+    com.socialnmobile.colornote.sync.SyncService (exported=false, enabled=true, perm=null)
+    com.socialnmobile.colornote.sync.RealtimeSyncService (exported=false, enabled=true, perm=null)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.SystemAlarmService (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    androidx.startup.InitializationProvider auth=com.socialnmobile.dictapps.notepad.color.note.androidx-startup (exported=false)
+    com.socialnmobile.colornote.data.NoteProvider auth=note.socialnmobile.provider.colornote (exported=true)
+    com.socialnmobile.colornote.provider.MyFileProvider auth=note.socialnmobile.provider.fileprovider (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=com.socialnmobile.dictapps.notepad.color.note.firebaseinitprovider (exported=false)
+
+============================================================
+PACKAGE: com.thewisejewish | ver=2.1.13 | sharedUserId=null
+  sourceDir=/data/app/~~AQ0cc76EpOFH3kxfEkH8vA==/com.thewisejewish-kpwPSNKsZ6Tdv63efMAu1A==/base.apk | dataDir=/data/user/0/com.thewisejewish | targetSdk=33 | minSdk=23
+  Permissions:
+    [GRANTED] android.permission.CAMERA
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.VIBRATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] android.permission.MODIFY_AUDIO_SETTINGS
+    [GRANTED] android.permission.ACCESS_NOTIFICATION_POLICY
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [DENIED ] com.google.android.c2dm.permission.RECEIVE
+    [DENIED ] com.google.android.providers.gsf.permisson.READ_GSERVICES
+    [DENIED ] com.google.android.providers.gsf.permission.WRITE_GSERVICES
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [DENIED ] com.google.android.gms.permission.AD_ID
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [DENIED ] com.android.vending.BILLING
+  Activities:
+    com.thewisejewish.MainActivity (exported=true, enabled=true, perm=null)
+    com.thewisejewish.widget.DayTimeWidgetConfigureActivity (exported=true, enabled=true, perm=null)
+    com.thewisejewish.widget.MeatMilkTimeWidgetConfigureActivity (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.in_app_browser.InAppBrowserActivity (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ChromeCustomTabsActivity (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.TrustedWebActivity (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.TrustedWebActivitySingleInstance (exported=true, enabled=true, perm=null)
+    io.flutter.plugins.urllauncher.WebViewActivity (exported=false, enabled=true, perm=null)
+    com.google.firebase.auth.internal.GenericIdpActivity (exported=true, enabled=true, perm=null)
+    com.google.firebase.auth.internal.RecaptchaActivity (exported=true, enabled=true, perm=null)
+    com.google.android.gms.auth.api.signin.internal.SignInHubActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+    com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity (exported=false, enabled=false, perm=null)
+    com.google.android.play.core.common.PlayCoreDialogWrapperActivity (exported=false, enabled=false, perm=null)
+    com.android.billingclient.api.ProxyBillingActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.thewisejewish.NotificationsReceiver (exported=false, enabled=true, perm=null)
+    com.thewisejewish.ShabbatModeReceiver (exported=false, enabled=true, perm=null)
+    com.thewisejewish.AutoStart (exported=true, enabled=true, perm=null)
+    com.thewisejewish.widget.DayTimeWidget (exported=true, enabled=true, perm=null)
+    com.thewisejewish.widget.DayEventWidget (exported=true, enabled=true, perm=null)
+    com.thewisejewish.widget.MeatMilkTimeWidget (exported=true, enabled=true, perm=null)
+    com.pichillilorenzo.flutter_inappwebview.chrome_custom_tabs.ActionBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    com.thewisejewish.widget.DayTimeWidgetService (exported=false, enabled=true, perm=android.permission.BIND_REMOTEVIEWS)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    com.baseflow.geolocator.GeolocatorLocationService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.auth.api.signin.RevocationBoundService (exported=true, enabled=true, perm=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.android.play.core.assetpacks.AssetPackExtractionService (exported=true, enabled=false, perm=null)
+    com.google.android.play.core.assetpacks.ExtractionForegroundService (exported=false, enabled=false, perm=null)
+  Providers:
+    dev.fluttercommunity.plus.share.ShareFileProvider auth=com.thewisejewish.flutter.share_provider (exported=false)
+    io.flutter.plugins.imagepicker.ImagePickerFileProvider auth=com.thewisejewish.flutter.image_provider (exported=false)
+    net.nfet.flutter.printing.PrintFileProvider auth=com.thewisejewish.flutter.printing (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=com.thewisejewish.firebaseinitprovider (exported=false)
+    androidx.startup.InitializationProvider auth=com.thewisejewish.androidx-startup (exported=false)
+
+============================================================
+PACKAGE: com.topjohnwu.magisk | ver=1.0 | sharedUserId=null
+  sourceDir=/data/app/~~qvjzcWSS-qW6X4uZU3cC5A==/com.topjohnwu.magisk-AIj55hXswriB_h_j3mRDZA==/base.apk | dataDir=/data/user/0/com.topjohnwu.magisk | targetSdk=36 | minSdk=23
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [DENIED ] android.permission.REQUEST_INSTALL_PACKAGES
+    [DENIED ] android.permission.HIDE_OVERLAY_WINDOWS
+    [DENIED ] android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [DENIED ] android.permission.RUN_USER_INITIATED_JOBS
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.QUERY_ALL_PACKAGES
+  Activities:
+    x.COMPONENT_PLACEHOLDER_2 (exported=true, enabled=true, perm=null)
+    x.COMPONENT_PLACEHOLDER_3 (exported=false, enabled=true, perm=null)
+  Receivers:
+    x.COMPONENT_PLACEHOLDER_1 (exported=false, enabled=true, perm=null)
+  Services:
+    x.COMPONENT_PLACEHOLDER_5 (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    x.COMPONENT_PLACEHOLDER_4 (exported=false, enabled=true, perm=null)
+  Providers:
+    x.COMPONENT_PLACEHOLDER_0 auth=com.topjohnwu.magisk.provider (exported=false)
+
+============================================================
+PACKAGE: in.krosbits.musicolet | ver=6.9 build445 | sharedUserId=null
+  sourceDir=/data/app/~~VmjtRe2PQJt-933rzZ3m9g==/in.krosbits.musicolet-vzVOCpvteIdMtNpdry2l9g==/base.apk | dataDir=/data/user/0/in.krosbits.musicolet | targetSdk=33 | minSdk=21
+  Permissions:
+    [GRANTED] android.permission.READ_EXTERNAL_STORAGE
+    [GRANTED] android.permission.WRITE_EXTERNAL_STORAGE
+    [GRANTED] android.permission.MODIFY_AUDIO_SETTINGS
+    [DENIED ] android.permission.READ_MEDIA_AUDIO
+    [DENIED ] android.permission.READ_MEDIA_IMAGES
+    [DENIED ] android.permission.READ_MEDIA_VIDEO
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] android.permission.BLUETOOTH
+    [DENIED ] android.permission.BLUETOOTH_CONNECT
+    [DENIED ] android.permission.WRITE_SETTINGS
+    [GRANTED] android.permission.WAKE_LOCK
+    [GRANTED] com.android.launcher.permission.INSTALL_SHORTCUT
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+    [GRANTED] android.permission.USE_FULL_SCREEN_INTENT
+    [GRANTED] android.permission.EXPAND_STATUS_BAR
+    [DENIED ] in.krosbits.musicolet.ALLOW_CAST_AUDIO
+    [DENIED ] com.android.vending.BILLING
+  Activities:
+    in.krosbits.rs.RestartActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.MusicActivity (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.MiniPlayerActivity (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.SearchActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.IapActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.SettingsActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.Tag2Activity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.AboutActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.KitkatHackActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.GhostActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.LockScreenActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.GhostSearchActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.FolderExcluderActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.IVActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.FAQActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.FileUtilsActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.PlaylistActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.IncludedFoldersActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.EqualizerActivity2 (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.RestoreActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.WelcomeActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.DbCleanActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.WidgetPrefActivity (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.RGReadCalcActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.FixCcOptimizeActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.LyricsEditActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.MostPlayedActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.SetLcWallActivity (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.PlaylistEditActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+    com.android.billingclient.api.ProxyBillingActivity (exported=false, enabled=true, perm=null)
+    com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity (exported=false, enabled=false, perm=null)
+    com.google.android.play.core.common.PlayCoreDialogWrapperActivity (exported=false, enabled=true, perm=null)
+  Receivers:
+    in.krosbits.musicolet.RemoteMediaControlReceiver (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.MyReceiver (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.IndieReceiver (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.BluetoothUsbReceiver (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.MediaMountedReceiver (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.Widget4X1 (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.Widget4X1Adv (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.Widget4X3 (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.LockScreenReceiver (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.fh (exported=false, enabled=true, perm=null)
+    androidx.mediarouter.media.MediaTransferReceiver (exported=true, enabled=true, perm=null)
+    com.google.android.gms.cast.framework.media.MediaIntentReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    in.krosbits.musicolet.ReplayGainReadCalcService (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.MusicService (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.TaskSaviour (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.WidgetService (exported=true, enabled=true, perm=android.permission.BIND_REMOTEVIEWS)
+    in.krosbits.musicolet.fg (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.lc (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.MediaBrowserServiceImpl (exported=true, enabled=true, perm=null)
+    in.krosbits.musicolet.LibDBUpdaterService (exported=false, enabled=true, perm=null)
+    in.krosbits.musicolet.QsService (exported=true, enabled=true, perm=android.permission.BIND_QUICK_SETTINGS_TILE)
+    com.google.android.gms.cast.framework.ReconnectionService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.SystemAlarmService (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    com.google.android.play.core.assetpacks.AssetPackExtractionService (exported=true, enabled=false, perm=null)
+    com.google.android.play.core.assetpacks.ExtractionForegroundService (exported=false, enabled=false, perm=null)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    in.krosbits.musicolet.providers.AAProvider auth=in.krosbits.musicolet.providers.AAProvider (exported=true)
+    in.krosbits.musicolet.providers.CastProvider auth=in.krosbits.musicolet.providers.CastProvider (exported=false)
+    androidx.core.content.FileProvider auth=in.krosbits.musicolet (exported=false)
+
+============================================================
+PACKAGE: oyw.tnc | ver=32.0 | sharedUserId=null
+  sourceDir=/data/app/~~irQLd15lE6Bcas5Y2EznWg==/oyw.tnc-6HNoQ8ie7BSGT8gIt_GrlQ==/base.apk | dataDir=/data/user/0/oyw.tnc | targetSdk=29 | minSdk=17
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+  Activities:
+    oyw.tnc.MainActivity (exported=true, enabled=true, perm=null)
+
+============================================================
+PACKAGE: tfilon.tfilon | ver=3.1.11 | sharedUserId=null
+  sourceDir=/data/app/~~CPBB3b9AIFWqLKMdJfDsTw==/tfilon.tfilon-W2FMtcfbvjc0N76sTgNGsA==/base.apk | dataDir=/data/user/0/tfilon.tfilon | targetSdk=35 | minSdk=3
+  Activities:
+    tfilon.tfilon.TfilonStartActivity (exported=true, enabled=true, perm=null)
+    tfilon.tfilon.Tfilon (exported=false, enabled=true, perm=null)
+
+============================================================
+PACKAGE: tisinadev.activegps | ver=2.0.178 | sharedUserId=null
+  sourceDir=/data/app/~~pj0sI4ApaKKN_vLdRe7aXw==/tisinadev.activegps-tAojn2jm2lbvZG3ZfcRsNA==/base.apk | dataDir=/data/user/0/tisinadev.activegps | targetSdk=35 | minSdk=23
+  Permissions:
+    [GRANTED] android.permission.INTERNET
+    [GRANTED] android.permission.BLUETOOTH
+    [GRANTED] android.permission.ACCESS_FINE_LOCATION
+    [GRANTED] android.permission.ACCESS_COARSE_LOCATION
+    [GRANTED] android.permission.RECEIVE_BOOT_COMPLETED
+    [DENIED ] com.google.android.gms.permission.ACTIVITY_RECOGNITION
+    [GRANTED] android.permission.ACTIVITY_RECOGNITION
+    [GRANTED] android.permission.ACCESS_BACKGROUND_LOCATION
+    [DENIED ] android.permission.POST_NOTIFICATIONS
+    [GRANTED] tisinadev.activegps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    [GRANTED] android.permission.ACCESS_NETWORK_STATE
+    [GRANTED] android.permission.WAKE_LOCK
+    [DENIED ] com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    [GRANTED] android.permission.ACCESS_WIFI_STATE
+    [DENIED ] android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+    [DENIED ] android.permission.ACCESS_ADSERVICES_AD_ID
+    [GRANTED] android.permission.FOREGROUND_SERVICE
+  Activities:
+    tisinadev.activegps.ui.MainActivityClass (exported=true, enabled=true, perm=null)
+    tisinadev.activegps.ui.MainActivity (exported=false, enabled=true, perm=null)
+    tisinadev.activegps.ui.Settings (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.ui.activities.NotificationClickActivity (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.ui.activities.InterstitialActivity (exported=false, enabled=true, perm=null)
+    com.google.android.gms.tagmanager.TagManagerPreviewActivity (exported=true, enabled=true, perm=null)
+    com.google.android.gms.common.api.GoogleApiActivity (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.extension.DummyForContext (exported=false, enabled=true, perm=null)
+  Receivers:
+    com.anagog.jedai.ui.notifications.DismissReceiver (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementReceiver (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.extension.AndroidIntents (exported=false, enabled=false, perm=null)
+    com.anagog.jedai.extension.ActivityFromBackground (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.extension.WatchDog (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.core.watchdog.AlarmReceiver (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.core.service.broadcast.TransitionBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.core.service.broadcast.FusedLocationBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.core.service.broadcast.FusedWakeupBroadcastReceiver (exported=false, enabled=true, perm=null)
+    com.anagog.jedai.core.service.AlarmWakeupReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.RescheduleReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver (exported=false, enabled=false, perm=null)
+    androidx.work.impl.diagnostics.DiagnosticsReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    androidx.profileinstaller.ProfileInstallReceiver (exported=true, enabled=true, perm=android.permission.DUMP)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver (exported=false, enabled=true, perm=null)
+  Services:
+    com.google.android.gms.tagmanager.TagManagerService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementService (exported=false, enabled=true, perm=null)
+    com.google.android.gms.measurement.AppMeasurementJobService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    com.google.firebase.components.ComponentDiscoveryService (exported=false, enabled=true, perm=null)
+    androidx.work.impl.background.systemalarm.SystemAlarmService (exported=false, enabled=false, perm=null)
+    androidx.work.impl.background.systemjob.SystemJobService (exported=true, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+    androidx.work.impl.foreground.SystemForegroundService (exported=false, enabled=true, perm=null)
+    androidx.room.MultiInstanceInvalidationService (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.backends.TransportBackendDiscovery (exported=false, enabled=true, perm=null)
+    com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService (exported=false, enabled=true, perm=android.permission.BIND_JOB_SERVICE)
+  Providers:
+    androidx.startup.InitializationProvider auth=tisinadev.activegps.androidx-startup (exported=false)
+    com.google.firebase.provider.FirebaseInitProvider auth=tisinadev.activegps.firebaseinitprovider (exported=false)
+    com.anagog.jedai.jema.JemaFileProvider auth=tisinadev.activegps.jema.FileProvider (exported=false)
+

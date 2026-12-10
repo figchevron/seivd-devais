@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="keyMusicLumId" value="-1" />
+    <boolean name="keyswitchlum" value="true" />
+    <string name="keyLumListId"></string>
+</map>

@@ -1,0 +1,275 @@
+=== telephony.registry ===
+last known state:
+  Phone Id=0
+    mCallState=0
+    mRingingCallState=0
+    mForegroundCallState=0
+    mBackgroundCallState=0
+    mPreciseCallState=Ringing call state: -1, Foreground call state: -1, Background call state: -1, Disconnect cause: -1, Precise disconnect cause: -1
+    mCallDisconnectCause=-1
+    mCallIncomingNumber=
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=null, mOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=true, isUsingCarrierAggregation=false, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=PS transportType=WLAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 0 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=null}, NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=true availableServices=[EMERGENCY] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE rRplmn=}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 16 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false, Ril Voice Regist state=0, Ril Data Regist state=4, mProprietaryDataRadioTechnology=0, VoiceRejectCause=-1, DataRejectCause=-1, IwlanRegState=1, CellularVoiceRegState=1, CellularDataRegState=1, RilCellularDataRegState=4, CellularDataRoamingType=0, CellularDataNetworkType=0}
+    mVoiceActivationState= 0
+    mDataActivationState= 0
+    mUserMobileDataState= false
+    mSignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 evdoSnr=2147483647 level=0,mGsm=CellSignalStrengthGsm: rssi=2147483647 ber=2147483647 mTa=2147483647 mLevel=0,mWcdma=CellSignalStrengthWcdma: ss=-85 ber=99 rscp=-83 ecno=-3 level=3,mTdscdma=CellSignalStrengthTdscdma: rssi=2147483647 ber=2147483647 rscp=2147483647 level=0,mLte=CellSignalStrengthLte: rssi=2147483647 rsrp=2147483647 rsrq=2147483647 rssnr=2147483647 cqi=2147483647 ta=2147483647 level=0 parametersUseForLevel=0,mNr=CellSignalStrengthNr:{ csiRsrp = 2147483647 csiRsrq = 2147483647 csiSinr = 2147483647 ssRsrp = 2147483647 ssRsrq = 2147483647 ssSinr = 2147483647 level = 0 parametersUseForLevel = 0 },primary=CellSignalStrengthWcdma}, phoneId=0, mMtkLevel=-1, mMtkRsrpOnly=true, mMtkLteRsrpThreshold=null, mMtkLteRssnrThreshold=null
+    mMessageWaiting=false
+    mCallForwarding=false
+    mDataActivity=0
+    mDataConnectionState=0
+    mCellIdentity=null
+    mCellInfo=null
+    mImsCallDisconnectCause=null
+    mSrvccState=-1
+    mCallPreciseDisconnectCause=-1
+    mCallQuality=CallQuality: {downlinkCallQualityLevel=0 uplinkCallQualityLevel=0 callDuration=0 numRtpPacketsTransmitted=0 numRtpPacketsReceived=0 numRtpPacketsTransmittedLost=0 numRtpPacketsNotReceived=0 averageRelativeJitter=0 maxRelativeJitter=0 averageRoundTripTime=0 codecType=0 rtpInactivityDetected=false txSilenceDetected=false rxSilenceDetected=false}
+    mCallAttributes=mPreciseCallState=Ringing call state: -1, Foreground call state: -1, Background call state: -1, Disconnect cause: -1, Precise disconnect cause: -1 mNetworkType=0 mCallQuality=CallQuality: {downlinkCallQualityLevel=0 uplinkCallQualityLevel=0 callDuration=0 numRtpPacketsTransmitted=0 numRtpPacketsReceived=0 numRtpPacketsTransmittedLost=0 numRtpPacketsNotReceived=0 averageRelativeJitter=0 maxRelativeJitter=0 averageRoundTripTime=0 codecType=0 rtpInactivityDetected=false txSilenceDetected=false rxSilenceDetected=false}
+    mCallNetworkType=0
+    mPreciseDataConnectionStates={512=Data Connection state: 0, Network type: 0, APN types: emergency, APN: emergency, Link properties: {LinkAddresses: [ ] DnsAddresses: [ ] Domains: null MTU: 0 Routes: [ ]}, Fail cause: NONE, Apn Setting: null, 17=Data Connection state: 0, Network type: 0, APN types: hipri,default, APN: default, Link properties: null, Fail cause: NONE, Apn Setting: null}
+    mOutgoingCallEmergencyNumber=null
+    mOutgoingSmsEmergencyNumber=null
+    mBarringInfo=BarringInfo {mCellIdentity=null, mBarringServiceInfos={}}
+    mRadioPowerState=1
+  mCarrierNetworkChangeState=false
+  mPhoneCapability=maxActiveVoiceCalls=0 maxActiveData=1 max5G=0logicalModemList:[modemId=0 rat=0 isVoiceSupported:true isDataSupported:true, modemId=1 rat=0 isVoiceSupported:true isDataSupported:true]
+  mActiveDataSubId=-1
+  mEmergencyNumberList={-1=[EmergencyNumber:Number-100|CountryIso-il|Mnc-|ServiceCategories-1|Urns-[]|Sources-10000|Routing-0, EmergencyNumber:Number-101|CountryIso-il|Mnc-|ServiceCategories-10|Urns-[]|Sources-10000|Routing-0, EmergencyNumber:Number-102|CountryIso-il|Mnc-|ServiceCategories-100|Urns-[]|Sources-10000|Routing-0, EmergencyNumber:Number-000|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-08|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-110|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-112|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-118|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-119|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-911|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0, EmergencyNumber:Number-999|CountryIso-|Mnc-|ServiceCategories-0|Urns-[]|Sources-1000|Routing-0]}
+  mDefaultPhoneId=-1
+  mDefaultSubId=-1
+local logs:
+  2026-07-06T16:59:04.793 - onDataConnectionStateChanged(DISCONNECTED, UNKNOWN) subId=-1, phoneId=0
+  2026-07-06T16:59:06.360 - notifyServiceStateForSubscriber: subId=2147483646 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=null, mOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=PS transportType=WLAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 0 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=null}, NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE rRplmn=}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 16 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false, Ril Voice Regist state=2, Ril Data Regist state=0, mProprietaryDataRadioTechnology=0, VoiceRejectCause=-1, DataRejectCause=-1, IwlanRegState=1, CellularVoiceRegState=1, CellularDataRegState=1, RilCellularDataRegState=0, CellularDataRoamingType=0, CellularDataNetworkType=0}
+  2026-07-06T16:59:06.369 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=null, mOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=PS transportType=WLAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 0 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=null}, NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE rRplmn=}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 16 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false, Ril Voice Regist state=2, Ril Data Regist state=0, mProprietaryDataRadioTechnology=0, VoiceRejectCause=-1, DataRejectCause=-1, IwlanRegState=1, CellularVoiceRegState=1, CellularDataRegState=1, RilCellularDataRegState=0, CellularDataRoamingType=0, CellularDataNetworkType=0}
+  2026-07-06T16:59:08.388 - notifyServiceStateForSubscriber: subId=2147483646 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=null, mOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=true, isUsingCarrierAggregation=false, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=PS transportType=WLAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 0 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=null}, NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=true availableServices=[EMERGENCY] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE rRplmn=}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 16 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false, Ril Voice Regist state=0, Ril Data Regist state=4, mProprietaryDataRadioTechnology=0, VoiceRejectCause=-1, DataRejectCause=-1, IwlanRegState=1, CellularVoiceRegState=1, CellularDataRegState=1, RilCellularDataRegState=4, CellularDataRoamingType=0, CellularDataNetworkType=0}
+  2026-07-06T16:59:08.402 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mOperatorAlphaLong=null, mOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=true, isUsingCarrierAggregation=false, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=PS transportType=WLAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 0 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=null}, NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=true availableServices=[EMERGENCY] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE rRplmn=}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 16 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE rRplmn=}], mNrFrequencyRange=0, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false, Ril Voice Regist state=0, Ril Data Regist state=4, mProprietaryDataRadioTechnology=0, VoiceRejectCause=-1, DataRejectCause=-1, IwlanRegState=1, CellularVoiceRegState=1, CellularDataRegState=1, RilCellularDataRegState=4, CellularDataRoamingType=0, CellularDataNetworkType=0}
+  listen logs:
+  2026-07-06T16:59:00.039 - listen: E pkg=*** uid=1000 events=0x1c1 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:00.044 - listen: E pkg=*** uid=1000 events=0x400000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:00.109 - listen: E pkg=*** uid=1000 events=0x20 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:00.807 - listen: E pkg=*** uid=1000 events=0x400000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:01.711 - listen: E pkg=*** uid=1000 events=0x20 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:01.879 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.288 - listen: E pkg=*** uid=1073 events=0x400000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.503 - listen: E pkg=*** uid=10124 events=0x20 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.548 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.773 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.938 - listen: E pkg=*** uid=1001 events=0x10000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:03.999 - listen: E pkg=*** uid=1001 events=0x10000 notifyNow=false subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:04.254 - listen: E pkg=*** uid=1001 events=0x400001 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:04.715 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:05.070 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:05.456 - listen: E pkg=*** uid=1001 events=0x20 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:05.486 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:06.280 - listen: E pkg=*** uid=1001 events=0x8000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:06.377 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:06.503 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:06.534 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:07.663 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T16:59:12.420 - listen: E pkg=*** uid=1000 events=0x1 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:00:34.616 - listen: E pkg=*** uid=1000 events=0x0 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:00:34.619 - listen: E pkg=*** uid=1000 events=0x1000 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:00:45.698 - listen: E pkg=*** uid=1000 events=0x0 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:01:00.185 - listen: E pkg=*** uid=1000 events=0x0 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:01:00.187 - listen: E pkg=*** uid=1000 events=0x1000 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:01:03.209 - listen: E pkg=*** uid=1000 events=0x0 notifyNow=true subId=-1 myUserId=0 callerUserId=0
+  2026-07-06T17:01:21.361 - listen: E pkg=*** uid=1000 events=0x1 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:01:31.856 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:01:44.804 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:01:52.942 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:01:54.553 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:02:12.173 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:03:13.687 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:03:14.912 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:03:27.303 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:03:43.850 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:09.941 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:12.144 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:14.100 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:14.767 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:32.916 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:33.622 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:35.226 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:36.165 - listen: E pkg=*** uid=10124 events=0x400000 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+  2026-07-06T17:04:38.751 - listen: E pkg=*** uid=10124 events=0x0 notifyNow=true subId=2147483647 myUserId=0 callerUserId=0
+registrations: count=41
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@6531f46 callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@6531f46 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@b0fd507 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@b0fd507 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=1c1}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@3100634 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@3100634 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@feeac5d callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@feeac5d onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=20}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@e11e9d2 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@e11e9d2 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@d4abaa3 callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@d4abaa3 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@ac151a0 callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@ac151a0 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@ceeb159 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@ceeb159 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=20}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@f80d11e callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@f80d11e onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@4c45dff callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@4c45dff onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@e79e7cc callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@2500a15 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@64e12a callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@80adb1b onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.TelephonyRegistryManager$1@d43b4b8 callback=null onSubscriptionsChangedListenererCallback=android.telephony.TelephonyRegistryManager$1@d43b4b8 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1073 binder=android.os.BinderProxy@5343291 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@bc7e5f6 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@e720df7 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@adb6464 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=20}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@15866cd callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@1846b82 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@6af9293 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@81c62d0 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@711a2c9 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@291bdce onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@b36c4ef callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@62cdbfc onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1002 binder=android.os.BinderProxy@d08a285 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@60fe8da onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@54c10b callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@69bbe8 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@1b5e201 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@313b8a6 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=10000}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@80c62e7 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@912ae94 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@89d9d3d callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@b32b932 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=10000}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@7b24683 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@4b62000 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@f4bd039 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@1cf367e onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@b48c7df callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@5d3c2c onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@61036f5 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@c243c8a onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@29c02fb callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@e77ef18 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@87a4d71 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@6119756 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@41dd3d7 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@688e4c4 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400001}
+  {callingPackage=*** callerUid=10124 binder=android.os.BinderProxy@1954fad callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@7a7d2e2 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=400000}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@181d673 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@3918930 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@7e439a9 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@7743b2e onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=20}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@a1966cf callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@d3e085c onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@d1dc765 callback=com.android.internal.telephony.IPhoneStateListener$Stub$Proxy@58cdc3a onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=8000}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@6efa0eb callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@7d14e48 onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@da874e1 callback=null onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@b5c8206 subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@ca560c7 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@ca560c7 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=1}
+  {callingPackage=*** callerUid=1001 binder=android.os.BinderProxy@6d106f4 callback=null onSubscriptionsChangedListenererCallback=com.android.internal.telephony.IOnSubscriptionsChangedListener$Stub$Proxy@bd67e1d onOpportunisticSubscriptionsChangedListenererCallback=null subId=-1 phoneId=-1 events=0}
+  {callingPackage=*** callerUid=1000 binder=android.telephony.PhoneStateListener$IPhoneStateListenerStub@c2eb892 callback=android.telephony.PhoneStateListener$IPhoneStateListenerStub@c2eb892 onSubscriptionsChangedListenererCallback=null onOpportunisticSubscriptionsChangedListenererCallback=null subId=2147483647 phoneId=-1 events=1}
+=== connectivity ===
+NetworkProviders for: WifiNetworkFactory PhoneSwitcherNetworkRequstListener Ethernet UntrustedWifiNetworkFactory TelephonyNetworkFactory[0]
+
+Active default network: none
+
+Current Networks:
+
+Restrict background: false
+
+Status for known UIDs:
+  UID=10051 rules=64 (REJECT_ALL)
+  UID=10052 rules=32 (ALLOW_ALL)
+  UID=10054 rules=64 (REJECT_ALL)
+  UID=10059 rules=32 (ALLOW_ALL)
+  UID=10060 rules=32 (ALLOW_ALL)
+  UID=10061 rules=64 (REJECT_ALL)
+  UID=10062 rules=32 (ALLOW_ALL)
+  UID=10066 rules=32 (ALLOW_ALL)
+  UID=10068 rules=64 (REJECT_ALL)
+  UID=10070 rules=64 (REJECT_ALL)
+  UID=10071 rules=64 (REJECT_ALL)
+  UID=10074 rules=64 (REJECT_ALL)
+  UID=10081 rules=64 (REJECT_ALL)
+  UID=10088 rules=64 (REJECT_ALL)
+  UID=10089 rules=64 (REJECT_ALL)
+  UID=10090 rules=64 (REJECT_ALL)
+  UID=10093 rules=64 (REJECT_ALL)
+  UID=10096 rules=64 (REJECT_ALL)
+  UID=10101 rules=64 (REJECT_ALL)
+  UID=10112 rules=64 (REJECT_ALL)
+  UID=10117 rules=64 (REJECT_ALL)
+  UID=10118 rules=64 (REJECT_ALL)
+  UID=10120 rules=64 (REJECT_ALL)
+  UID=10128 rules=64 (REJECT_ALL)
+  UID=10131 rules=64 (REJECT_ALL)
+  UID=10133 rules=32 (ALLOW_ALL)
+  UID=10135 rules=64 (REJECT_ALL)
+  UID=10137 rules=64 (REJECT_ALL)
+  UID=10138 rules=64 (REJECT_ALL)
+  UID=10140 rules=64 (REJECT_ALL)
+  UID=10141 rules=64 (REJECT_ALL)
+  UID=10146 rules=64 (REJECT_ALL)
+  UID=10148 rules=64 (REJECT_ALL)
+  UID=10150 rules=64 (REJECT_ALL)
+  UID=10151 rules=64 (REJECT_ALL)
+  
+Network Requests:
+  uid/pid:1000/1031 NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ BACKGROUND_REQUEST id=2, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=4, [ Capabilities: FOREGROUND AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=5, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN&FOREGROUND Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=6, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=7, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=8, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&VALIDATED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1000/1031 NetworkRequest [ TRACK_DEFAULT id=9, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:1073/1345 NetworkRequest [ TRACK_DEFAULT id=10, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.android.networkstack] ]
+  uid/pid:1073/1345 NetworkRequest [ LISTEN id=11, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.android.networkstack] ]
+  uid/pid:1073/1345 NetworkRequest [ REQUEST id=12, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.android.networkstack] ]
+  uid/pid:10124/1221 NetworkRequest [ LISTEN id=13, [ Transports: WIFI Capabilities: NOT_VPN AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  uid/pid:10124/1221 NetworkRequest [ TRACK_DEFAULT id=14, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10124 AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  uid/pid:10124/1221 NetworkRequest [ TRACK_DEFAULT id=15, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10124 AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  uid/pid:1001/1475 NetworkRequest [ LISTEN id=16, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  uid/pid:10124/1221 NetworkRequest [ LISTEN id=17, [ AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  uid/pid:1001/1804 NetworkRequest [ LISTEN id=19, [ Transports: CELLULAR Capabilities: IMS&TRUSTED&NOT_VPN Specifier: <TelephonyNetworkSpecifier [mSubId = -1]> Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1001/1804 NetworkRequest [ LISTEN id=20, [ Transports: CELLULAR Capabilities: EIMS&TRUSTED&NOT_VPN Specifier: <TelephonyNetworkSpecifier [mSubId = -1]> Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1001/1804 NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1001/1804 NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1001/1804 NetworkRequest [ LISTEN id=23, [ Capabilities: IMS&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1001/1804 NetworkRequest [ LISTEN id=24, [ Capabilities: EIMS&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  uid/pid:1000/1031 NetworkRequest [ LISTEN id=25, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  uid/pid:10066/2081 NetworkRequest [ LISTEN id=26, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10066 AdministratorUids: [] RequestorUid: 10066 RequestorPackageName: com.flash.updater] ]
+  uid/pid:1001/1409 NetworkRequest [ LISTEN id=27, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.smartratswitch.service] ]
+  uid/pid:10151/3987 NetworkRequest [ TRACK_DEFAULT id=28, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10151 AdministratorUids: [] RequestorUid: 10151 RequestorPackageName: com.ichi2.ankiFree] ]
+  uid/pid:10151/3987 NetworkRequest [ LISTEN id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10151 AdministratorUids: [] RequestorUid: 10151 RequestorPackageName: com.ichi2.ankiFree] ]
+
+mLegacyTypeTracker:
+  Supported types: 0 1 2 3 4 5 9 10 11 12 13 14 15 17
+  Current state:
+
+
+Supported Socket keepalives: [1, 3, 0, 0, 0, 0, 0, 0]
+Reserved Privileged keepalives: 2
+Allowed Unprivileged keepalives per uid: 2
+Socket keepalives:
+
+Bad Wi-Fi avoidance: unrestricted
+
+MultipathPolicyTracker:
+
+mNetworkRequestInfoLogs (most recent first):
+  2026-07-06T17:00:54.173 - REGISTER uid/pid:10151/3987 NetworkRequest [ LISTEN id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10151 AdministratorUids: [] RequestorUid: 10151 RequestorPackageName: com.ichi2.ankiFree] ]
+  2026-07-06T17:00:54.164 - REGISTER uid/pid:10151/3987 NetworkRequest [ TRACK_DEFAULT id=28, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10151 AdministratorUids: [] RequestorUid: 10151 RequestorPackageName: com.ichi2.ankiFree] ]
+  2026-07-06T16:59:57.513 - REGISTER uid/pid:1001/1409 NetworkRequest [ LISTEN id=27, [ Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.smartratswitch.service] ]
+  2026-07-06T16:59:11.583 - REGISTER uid/pid:10066/2081 NetworkRequest [ LISTEN id=26, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 10066 AdministratorUids: [] RequestorUid: 10066 RequestorPackageName: com.flash.updater] ]
+  2026-07-06T16:59:10.644 - REGISTER uid/pid:1000/1031 NetworkRequest [ LISTEN id=25, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1000 AdministratorUids: [] RequestorUid: 1000 RequestorPackageName: android] ]
+  2026-07-06T16:59:10.165 - RELEASE uid/pid:1001/1475 NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  2026-07-06T16:59:05.491 - REGISTER uid/pid:1001/1804 NetworkRequest [ LISTEN id=24, [ Capabilities: EIMS&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.487 - REGISTER uid/pid:1001/1804 NetworkRequest [ LISTEN id=23, [ Capabilities: IMS&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.467 - REGISTER uid/pid:1001/1804 NetworkRequest [ TRACK_DEFAULT id=22, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.464 - REGISTER uid/pid:1001/1804 NetworkRequest [ TRACK_DEFAULT id=21, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.378 - REGISTER uid/pid:1001/1804 NetworkRequest [ LISTEN id=20, [ Transports: CELLULAR Capabilities: EIMS&TRUSTED&NOT_VPN Specifier: <TelephonyNetworkSpecifier [mSubId = -1]> Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.376 - REGISTER uid/pid:1001/1804 NetworkRequest [ LISTEN id=19, [ Transports: CELLULAR Capabilities: IMS&TRUSTED&NOT_VPN Specifier: <TelephonyNetworkSpecifier [mSubId = -1]> Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+  2026-07-06T16:59:05.161 - REGISTER uid/pid:1001/1475 NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  2026-07-06T16:59:04.008 - REGISTER uid/pid:10124/1221 NetworkRequest [ LISTEN id=17, [ AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  2026-07-06T16:59:03.914 - REGISTER uid/pid:1001/1475 NetworkRequest [ LISTEN id=16, [ Transports: WIFI Capabilities: INTERNET&TRUSTED&NOT_VPN Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.android.phone] ]
+  2026-07-06T16:59:03.544 - REGISTER uid/pid:10124/1221 NetworkRequest [ TRACK_DEFAULT id=15, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10124 AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  2026-07-06T16:59:03.533 - REGISTER uid/pid:10124/1221 NetworkRequest [ TRACK_DEFAULT id=14, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10124 AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  2026-07-06T16:59:03.532 - REGISTER uid/pid:10124/1221 NetworkRequest [ LISTEN id=13, [ Transports: WIFI Capabilities: NOT_VPN AdministratorUids: [] RequestorUid: 10124 RequestorPackageName: com.android.systemui] ]
+  2026-07-06T16:59:03.305 - REGISTER uid/pid:1073/1345 NetworkRequest [ REQUEST id=12, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.android.networkstack] ]
+  2026-07-06T16:59:03.037 - REGISTER uid/pid:1073/1345 NetworkRequest [ LISTEN id=11, [ Transports: WIFI Capabilities: NOT_RESTRICTED&TRUSTED&NOT_VPN Uid: 1073 AdministratorUids: [] RequestorUid: 1073 RequestorPackageName: com.android.networkstack] ]
+
+mNetworkInfoBlockingLogs (most recent first):
+
+NetTransition WakeLock activity (most recent first):
+  total acquisitions: 0
+  total releases: 0
+  cumulative duration: 0s
+  longest duration: 0s
+  
+  bandwidth update requests (by uid):
+
+NetworkStackClient logs:
+  2026-07-06T16:58:59.500 - Network stack init
+  2026-07-06T16:59:01.863 - Network stack service start requested
+  2026-07-06T16:59:03.790 - Network stack service connected
+  2026-07-06T16:59:03.794 - Network stack service registered
+  2026-07-06T16:58:59.494 - Network stack init
+  2026-07-06T16:59:01.850 - Starting networking module android.net.INetworkStackConnector
+  2026-07-06T16:59:01.851 - Starting networking module in network_stack process
+  2026-07-06T16:59:01.860 - Networking module service start requested
+  2026-07-06T16:59:01.865 - Starting networking module android.net.ITetheringConnector
+  2026-07-06T16:59:01.866 - Starting networking module in network_stack process
+  2026-07-06T16:59:01.867 - Networking module service start requested
+  2026-07-06T16:59:03.790 - Networking module service connected
+  2026-07-06T16:59:03.798 - Networking module service connected
+  
+  pendingNetStackRequests length: 0
+
+Permission Monitor:
+  Interface filtering rules:

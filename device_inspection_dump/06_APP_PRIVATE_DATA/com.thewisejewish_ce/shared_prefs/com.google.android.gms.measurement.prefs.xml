@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="last_upload" value="1796644311831" />
+    <long name="first_open_time" value="1784761391909" />
+    <string name="gmp_app_id">1:243158291314:android:7e83718d1ba62018</string>
+    <string name="app_instance_id">8a4e2be399f745d365c30dfc80d0d1ef</string>
+    <boolean name="app_backgrounded" value="true" />
+    <long name="health_monitor:start" value="1783344759968" />
+    <boolean name="deferred_analytics_collection" value="false" />
+    <long name="last_delete_stale" value="50975" />
+    <string name="previous_os_version">11</string>
+    <boolean name="has_been_opened" value="true" />
+    <string name="health_monitor:value">2WC68000:Service invalid</string>
+    <boolean name="allow_remote_dynamite" value="true" />
+    <long name="last_pause_time" value="1796647083668" />
+    <long name="midnight_offset" value="65821945" />
+    <boolean name="start_new_session" value="false" />
+    <long name="health_monitor:count" value="16" />
+    <long name="last_upload_attempt" value="1792403916730" />
+</map>

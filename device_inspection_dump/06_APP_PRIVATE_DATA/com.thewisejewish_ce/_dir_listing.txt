@@ -1,0 +1,336 @@
+/data/data/com.thewisejewish:
+total 96
+drwx------  10 u0_a133 u0_a133        4096 2026-07-23 02:03 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a133 u0_a133        4096 2026-07-23 02:03 app_flutter
+drwxrwx--x   2 u0_a133 u0_a133        4096 2026-07-23 02:03 app_textures
+drwx------   3 u0_a133 u0_a133        4096 2026-12-07 14:38 app_webview
+drwxrws--x   4 u0_a133 u0_a133_cache  4096 2026-08-25 16:32 cache
+drwxrws--x   3 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 code_cache
+drwxrwx--x   2 u0_a133 u0_a133        4096 2026-09-12 11:49 databases
+drwxrwx--x   3 u0_a133 u0_a133        4096 2026-09-17 18:16 files
+drwxrwx--x   2 u0_a133 u0_a133        4096 2026-07-06 16:59 shared_prefs
+
+/data/data/com.thewisejewish/app_flutter:
+total 16
+drwxrwx--x  2 u0_a133 u0_a133 4096 2026-07-23 02:03 .
+drwx------ 10 u0_a133 u0_a133 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/app_textures:
+total 16
+drwxrwx--x  2 u0_a133 u0_a133 4096 2026-07-23 02:03 .
+drwx------ 10 u0_a133 u0_a133 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/app_webview:
+total 48
+drwx------  3 u0_a133 u0_a133 4096 2026-12-07 14:38 .
+drwx------ 10 u0_a133 u0_a133 4096 2026-07-23 02:03 ..
+drwx------  3 u0_a133 u0_a133 4096 2026-07-23 02:03 Default
+-rw-------  1 u0_a133 u0_a133  153 2026-12-07 14:38 pref_store
+-rw-------  1 u0_a133 u0_a133    0 2026-07-23 02:03 variations_seed_new
+-rw-------  1 u0_a133 u0_a133    0 2026-12-07 14:38 variations_stamp
+-rw-------  1 u0_a133 u0_a133   23 2026-12-07 14:38 webview_data.lock
+
+/data/data/com.thewisejewish/app_webview/Default:
+total 92
+drwx------ 3 u0_a133 u0_a133  4096 2026-07-23 02:03 .
+drwx------ 3 u0_a133 u0_a133  4096 2026-12-07 14:38 ..
+-rw------- 1 u0_a133 u0_a133 61440 2026-07-23 02:03 Web Data
+-rw------- 1 u0_a133 u0_a133     0 2026-07-23 02:03 Web Data-journal
+drwx------ 3 u0_a133 u0_a133  4096 2026-12-07 14:38 blob_storage
+
+/data/data/com.thewisejewish/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a133 u0_a133 4096 2026-12-07 14:38 .
+drwx------ 3 u0_a133 u0_a133 4096 2026-07-23 02:03 ..
+drwx------ 2 u0_a133 u0_a133 4096 2026-12-07 14:38 6d6eaaaa-c71c-4896-a62d-3bed50caf8e7
+
+/data/data/com.thewisejewish/app_webview/Default/blob_storage/6d6eaaaa-c71c-4896-a62d-3bed50caf8e7:
+total 16
+drwx------ 2 u0_a133 u0_a133 4096 2026-12-07 14:38 .
+drwx------ 3 u0_a133 u0_a133 4096 2026-12-07 14:38 ..
+
+/data/data/com.thewisejewish/cache:
+total 2324
+drwxrws--x  4 u0_a133 u0_a133_cache    4096 2026-08-25 16:32 .
+drwx------ 10 u0_a133 u0_a133          4096 2026-07-23 02:03 ..
+-rw-------  1 u0_a133 u0_a133_cache 2342657 2026-08-25 16:32 .pdf-0.png5423927235279988706.tmp
+drwx--S---  6 u0_a133 u0_a133_cache    4096 2026-07-23 02:03 WebView
+drwx--S---  2 u0_a133 u0_a133_cache    4096 2026-08-25 16:32 libCachedImageData
+
+/data/data/com.thewisejewish/cache/WebView:
+total 84
+drwx--S--- 6 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 .
+drwxrws--x 4 u0_a133 u0_a133_cache  4096 2026-08-25 16:32 ..
+drwx--S--- 2 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 Crash Reports
+drwx--S--- 6 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 Crashpad
+drwx--S--- 3 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 Default
+drwx--S--- 2 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 SafeBrowsing
+-rw------- 1 u0_a133 u0_a133_cache 29628 2026-07-23 02:03 font_unique_name_table.pb
+
+/data/data/com.thewisejewish/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 attachments
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 completed
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 new
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 pending
+-rw------- 1 u0_a133 u0_a133_cache   40 2026-12-07 14:38 settings.dat
+
+/data/data/com.thewisejewish/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 HTTP Cache
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 4 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 Code Cache
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 js
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 wasm
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 4 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+-rw------- 1 u0_a133 u0_a133_cache   24 2026-07-23 02:03 index
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 index-dir
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+-rw------- 1 u0_a133 u0_a133_cache   48 2026-07-23 02:03 the-real-index
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 4 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+-rw------- 1 u0_a133 u0_a133_cache   24 2026-07-23 02:03 index
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 index-dir
+
+/data/data/com.thewisejewish/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+-rw------- 1 u0_a133 u0_a133_cache   48 2026-07-23 02:03 the-real-index
+
+/data/data/com.thewisejewish/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 6 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+
+/data/data/com.thewisejewish/cache/libCachedImageData:
+total 160
+drwx--S--- 2 u0_a133 u0_a133_cache   4096 2026-08-25 16:32 .
+drwxrws--x 4 u0_a133 u0_a133_cache   4096 2026-08-25 16:32 ..
+-rw------- 1 u0_a133 u0_a133_cache 140684 2026-08-25 16:32 6f144880-a089-11f1-8696-9b946bc5b3cd.pdf
+
+/data/data/com.thewisejewish/code_cache:
+total 24
+drwxrws--x  3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx------ 10 u0_a133 u0_a133       4096 2026-07-23 02:03 ..
+drwx--S---  3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 flutter_engine
+
+/data/data/com.thewisejewish/code_cache/flutter_engine:
+total 24
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwxrws--x 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 5e9e0e0aa8be4ff69facadd706b713f0bb54d5b3
+
+/data/data/com.thewisejewish/code_cache/flutter_engine/5e9e0e0aa8be4ff69facadd706b713f0bb54d5b3:
+total 24
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 skia
+
+/data/data/com.thewisejewish/code_cache/flutter_engine/5e9e0e0aa8be4ff69facadd706b713f0bb54d5b3/skia:
+total 24
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 ..
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-10-13 02:01 e2ba2f5b20e0d188dbfb5d3df64aa9787ebb3f37
+
+/data/data/com.thewisejewish/code_cache/flutter_engine/5e9e0e0aa8be4ff69facadd706b713f0bb54d5b3/skia/e2ba2f5b20e0d188dbfb5d3df64aa9787ebb3f37:
+total 1012
+drwx--S--- 3 u0_a133 u0_a133_cache  4096 2026-10-13 02:01 .
+drwx--S--- 3 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 ..
+-rw------- 1 u0_a133 u0_a133_cache  9896 2026-07-23 02:03 028b1f011742eb91fcb3d98a9405c5a6b06c4f05
+-rw------- 1 u0_a133 u0_a133_cache 15280 2026-07-29 02:23 0996e7c0fc28cb37efb34263550a8a27880348a0
+-rw------- 1 u0_a133 u0_a133_cache  8980 2026-07-23 02:04 0e4c51aadabc921c263ef6e62e5bec86ccd7081f
+-rw------- 1 u0_a133 u0_a133_cache 10052 2026-08-07 02:36 14f9dc1f9732286e38a92c1964bc1c9dcc015999
+-rw------- 1 u0_a133 u0_a133_cache  9736 2026-08-11 01:41 1594f484b2ecdc74af91223502c67ff99c465432
+-rw------- 1 u0_a133 u0_a133_cache  8828 2026-07-23 02:03 16db3dbc6e0931d5b29149581808cb6401ad41a9
+-rw------- 1 u0_a133 u0_a133_cache 14572 2026-07-29 02:25 26a4ca74873a0202389e566eea8d3ecde5e2ddcf
+-rw------- 1 u0_a133 u0_a133_cache 13544 2026-07-23 02:03 2a0c59149dee3176131bfab61d8f8ec7f3f65cf8
+-rw------- 1 u0_a133 u0_a133_cache  9236 2026-07-23 02:04 3fe140c169e93e72b28c949fe905021673f6208c
+-rw------- 1 u0_a133 u0_a133_cache  9316 2026-07-23 02:03 4039e3a9c5ecfc4cbfdc0a786d5d84cda12e7206
+-rw------- 1 u0_a133 u0_a133_cache 10060 2026-07-29 02:25 40dbafee35a2d3167894824bcdac10af1aa2d3b8
+-rw------- 1 u0_a133 u0_a133_cache  9280 2026-07-23 02:04 44d064aa0014fbaf02ce0e55b069021fee110e1c
+-rw------- 1 u0_a133 u0_a133_cache  9876 2026-07-23 02:04 455914120c46bd44a4e650b487aecd365800cb88
+-rw------- 1 u0_a133 u0_a133_cache  8160 2026-07-23 02:03 4a989d5ed9c8b085383b018436e0b83c0ca38eda
+-rw------- 1 u0_a133 u0_a133_cache  9292 2026-07-23 02:04 4c300a3843c36450be6a8b1cede5364392b4b1ea
+-rw------- 1 u0_a133 u0_a133_cache 14628 2026-08-20 02:38 4f86a3f2f3d19f9f30465e99b04c59d557637d32
+-rw------- 1 u0_a133 u0_a133_cache  9408 2026-08-07 02:38 56b929f13412adb517b2cccbcb731400f57fc194
+-rw------- 1 u0_a133 u0_a133_cache 14808 2026-10-13 02:01 5723a8884a578e5c997c017a0d9e18e364e8c625
+-rw------- 1 u0_a133 u0_a133_cache 14608 2026-07-23 02:03 5759d8f8e852aa2f413d69127c8b7c14bdc484b2
+-rw------- 1 u0_a133 u0_a133_cache  9996 2026-07-29 02:23 57f0a3e13798571a7a850aba095d511130e9099c
+-rw------- 1 u0_a133 u0_a133_cache 10048 2026-07-26 03:31 5c0758238c84465467544000ca7e30d01933ddc5
+-rw------- 1 u0_a133 u0_a133_cache 14804 2026-07-26 03:31 5e0883fc68e9cbff732929df6deeaba5587521f5
+-rw------- 1 u0_a133 u0_a133_cache  9372 2026-07-29 02:25 5fa9cee53ce87ef3a0304e77b962e8176b343e8b
+-rw------- 1 u0_a133 u0_a133_cache  8484 2026-07-23 02:03 705add3ecd0197f2b88943a82db10f640105cfb2
+-rw------- 1 u0_a133 u0_a133_cache  8396 2026-07-23 02:03 70a4b8c8ee794e8ca65df2df17e953fdc49faf43
+-rw------- 1 u0_a133 u0_a133_cache 10516 2026-07-29 02:23 76b7227c77f00ecf1206439f0287fa4e3557d754
+-rw------- 1 u0_a133 u0_a133_cache 12216 2026-07-23 02:04 7916ba0ed64110d5b78decc8fcc50a96f376330d
+-rw------- 1 u0_a133 u0_a133_cache  8116 2026-07-23 02:03 7b39a766bda0d5dc51d4f5bec77beb90a6675b8b
+-rw------- 1 u0_a133 u0_a133_cache 10424 2026-07-23 02:04 8578ff20282b6d4c7cb83cef20fb61ccc1c2a981
+-rw------- 1 u0_a133 u0_a133_cache  8828 2026-07-29 02:25 8837f5bed47845d922f7d21206307501f1218e81
+-rw------- 1 u0_a133 u0_a133_cache  9404 2026-07-23 02:03 9914cdac01b83908cf184d3f2637a496bd19fe37
+-rw------- 1 u0_a133 u0_a133_cache  9920 2026-08-05 03:28 99fb973a5e18f7476491e61479e5f7e41fa75fc0
+-rw------- 1 u0_a133 u0_a133_cache  9404 2026-07-26 03:31 9b2cb1c26ecec6f19d31409a743cb05d93fff874
+-rw------- 1 u0_a133 u0_a133_cache 14784 2026-07-29 02:25 a33a3d98b3df1a759f62ad406ad9fe11b0733911
+-rw------- 1 u0_a133 u0_a133_cache  9124 2026-07-23 02:03 a34b99d0fea7226c46aef76bd20757e826c064d0
+-rw------- 1 u0_a133 u0_a133_cache  8864 2026-07-23 02:03 a38d2be86c8dff629ac4f7198a9701d7d503ee05
+-rw------- 1 u0_a133 u0_a133_cache  9104 2026-07-29 02:25 a569242e9773e7fdbcdba8f2f566e07e2dade970
+-rw------- 1 u0_a133 u0_a133_cache  9844 2026-07-29 02:25 a5fcea0c71d559f6545e704efce616361a9e048d
+-rw------- 1 u0_a133 u0_a133_cache  8900 2026-07-23 02:04 ab6d23d4979b23431a1d1ae863cbe4b4253064f8
+-rw------- 1 u0_a133 u0_a133_cache  8896 2026-07-23 02:03 b0d68b6bd3210ebeb488bdbc045e9d6381eef345
+-rw------- 1 u0_a133 u0_a133_cache  9348 2026-07-29 02:25 b232806b3e1e7d1f8d053736864b84671bb2e9f3
+-rw------- 1 u0_a133 u0_a133_cache  9872 2026-07-23 02:03 bb59b6ea074a76d91945f2de0861a2b41849270e
+-rw------- 1 u0_a133 u0_a133_cache 10496 2026-08-02 02:41 bd8b64c24a969f5f7ef24b969cf96bd0f4c57f86
+-rw------- 1 u0_a133 u0_a133_cache  8360 2026-07-23 02:03 c10b1cbfe6a95e031c414d21f75092880bdeccba
+-rw------- 1 u0_a133 u0_a133_cache 14540 2026-07-25 22:38 c47fbe41755c6f017d4db7e7ccfeddfe19f6b37f
+-rw------- 1 u0_a133 u0_a133_cache  8956 2026-07-23 02:03 cd0aebc6a5ab1f494cd5a032873289a051acbce1
+-rw------- 1 u0_a133 u0_a133_cache  8112 2026-07-23 02:03 ceca73ae461180265254e94a260758b596d08a5a
+-rw------- 1 u0_a133 u0_a133_cache 12184 2026-07-23 02:04 d3ac3e3c08cc459b4b42702a6e28312b13cae15b
+-rw------- 1 u0_a133 u0_a133_cache  9136 2026-09-09 03:21 d9802b1d754a7419dde1ed934e00b1bca4896018
+-rw------- 1 u0_a133 u0_a133_cache  9980 2026-07-23 02:03 d9c844a26c04df204181621fb0f1ece21125aa63
+-rw------- 1 u0_a133 u0_a133_cache  9136 2026-09-22 03:44 dbae2542e52ceedfee49a93960aaff2c577c9828
+-rw------- 1 u0_a133 u0_a133_cache 10068 2026-07-29 02:25 ddc543b5e9aff53e97b0312c89743582be2ada13
+-rw------- 1 u0_a133 u0_a133_cache 14720 2026-07-23 02:03 e2870789d960d36060ee09711fc935b6ad89c5ff
+-rw------- 1 u0_a133 u0_a133_cache  8272 2026-07-29 02:23 e9abfd58c8747c763b28413ef9910488083c6ac7
+-rw------- 1 u0_a133 u0_a133_cache  9328 2026-07-23 02:03 f3b6eee0e13615308ecf4546915440a6e74788e7
+-rw------- 1 u0_a133 u0_a133_cache  9388 2026-08-24 02:32 f41da2db838a9bc4d067e3bce23236742c5f4ad6
+-rw------- 1 u0_a133 u0_a133_cache  8848 2026-07-23 02:04 f8d107059e6f1b6549039a89222cda87f3816ca4
+-rw------- 1 u0_a133 u0_a133_cache  9392 2026-08-20 02:38 f959f21e4469dea6bb10ae846081f165ad279013
+-rw------- 1 u0_a133 u0_a133_cache  9812 2026-07-29 02:23 fb66498eea73ec70ce9282af4b46e08354a5147e
+-rw------- 1 u0_a133 u0_a133_cache  9392 2026-07-29 02:25 fb7a2c9cb8546b3b007ce5d689333a7148ba705d
+drwx--S--- 2 u0_a133 u0_a133_cache  4096 2026-07-23 02:03 sksl
+
+/data/data/com.thewisejewish/code_cache/flutter_engine/5e9e0e0aa8be4ff69facadd706b713f0bb54d5b3/skia/e2ba2f5b20e0d188dbfb5d3df64aa9787ebb3f37/sksl:
+total 16
+drwx--S--- 2 u0_a133 u0_a133_cache 4096 2026-07-23 02:03 .
+drwx--S--- 3 u0_a133 u0_a133_cache 4096 2026-10-13 02:01 ..
+
+/data/data/com.thewisejewish/databases:
+total 529528
+drwxrwx--x  2 u0_a133 u0_a133      4096 2026-09-12 11:49 .
+drwx------ 10 u0_a133 u0_a133      4096 2026-07-23 02:03 ..
+-rw-rw----  1 u0_a133 u0_a133     57344 2026-07-23 02:03 com.google.android.datatransport.events
+-rw-rw----  1 u0_a133 u0_a133         0 2026-07-23 02:03 com.google.android.datatransport.events-journal
+-rw-------  1 u0_a133 u0_a133 270925824 2026-09-12 11:49 eBook.db
+-rw-------  1 u0_a133 u0_a133         0 2026-09-12 11:49 eBook.db-journal
+-rw-------  1 u0_a133 u0_a133         0 2026-07-23 02:04 eBook.db-journal-tempj
+-rw-------  1 u0_a133 u0_a133 270925824 2026-07-23 02:04 eBook.db-temp
+-rw-rw----  1 u0_a133 u0_a133    241664 2026-07-06 16:59 google_app_measurement.db
+-rw-rw----  1 u0_a133 u0_a133         0 2026-07-06 16:59 google_app_measurement.db-journal
+-rw-rw----  1 u0_a133 u0_a133     16384 2026-07-06 16:59 google_app_measurement_local.db
+-rw-rw----  1 u0_a133 u0_a133         0 2026-07-06 16:59 google_app_measurement_local.db-journal
+
+/data/data/com.thewisejewish/files:
+total 68
+drwxrwx--x  3 u0_a133 u0_a133  4096 2026-09-17 18:16 .
+drwx------ 10 u0_a133 u0_a133  4096 2026-07-23 02:03 ..
+drwx------  6 u0_a133 u0_a133  4096 2026-07-06 16:59 .com.google.firebase.crashlytics.files.v2:com.thewisejewish
+-rw-------  1 u0_a133 u0_a133   559 2026-09-17 18:16 PersistedInstallation.W0RFRkFVTFRd+MToyNDMxNTgyOTEzMTQ6YW5kcm9pZDo3ZTgzNzE4ZDFiYTYyMDE4.json
+-rw-------  1 u0_a133 u0_a133     0 2026-07-23 02:03 generatefid.lock
+-rw-------  1 u0_a133 u0_a133     4 2026-07-23 02:03 google_app_measurement.db
+-rw-------  1 u0_a133 u0_a133 16384 2026-08-25 16:32 libCachedImageData.db
+-rw-------  1 u0_a133 u0_a133     0 2026-08-25 16:32 libCachedImageData.db-journal
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish:
+total 52
+drwx------ 6 u0_a133 u0_a133 4096 2026-07-06 16:59 .
+drwxrwx--x 3 u0_a133 u0_a133 4096 2026-09-17 18:16 ..
+-rw------- 1 u0_a133 u0_a133    0 2026-11-08 01:10 .ae1794093001916
+drwx------ 2 u0_a133 u0_a133 4096 2026-07-23 02:03 native-reports
+drwx------ 3 u0_a133 u0_a133 4096 2026-07-06 16:59 open-sessions
+drwx------ 2 u0_a133 u0_a133 4096 2026-11-08 01:10 priority-reports
+drwx------ 2 u0_a133 u0_a133 4096 2026-11-08 01:10 reports
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish/native-reports:
+total 16
+drwx------ 2 u0_a133 u0_a133 4096 2026-07-23 02:03 .
+drwx------ 6 u0_a133 u0_a133 4096 2026-07-06 16:59 ..
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish/open-sessions:
+total 24
+drwx------ 3 u0_a133 u0_a133 4096 2026-07-06 16:59 .
+drwx------ 6 u0_a133 u0_a133 4096 2026-07-06 16:59 ..
+drwx------ 2 u0_a133 u0_a133 4096 2026-12-07 14:38 6B16A762033600010BFD01652CEDB780
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish/open-sessions/6B16A762033600010BFD01652CEDB780:
+total 36
+drwx------ 2 u0_a133 u0_a133 4096 2026-12-07 14:38 .
+drwx------ 3 u0_a133 u0_a133 4096 2026-07-06 16:59 ..
+-rw------- 1 u0_a133 u0_a133  775 2026-12-07 14:32 report
+-rw------- 1 u0_a133 u0_a133    0 2026-12-07 14:32 start-time
+-rw------- 1 u0_a133 u0_a133 4096 2026-12-07 14:38 userlog
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish/priority-reports:
+total 40
+drwx------ 2 u0_a133 u0_a133  4096 2026-11-08 01:10 .
+drwx------ 6 u0_a133 u0_a133  4096 2026-07-06 16:59 ..
+-rw------- 1 u0_a133 u0_a133 17056 2026-11-08 01:10 6AEF8532036B00010C0601652CEDB780
+
+/data/data/com.thewisejewish/files/.com.google.firebase.crashlytics.files.v2:com.thewisejewish/reports:
+total 428
+drwx------ 2 u0_a133 u0_a133   4096 2026-11-08 01:10 .
+drwx------ 6 u0_a133 u0_a133   4096 2026-07-06 16:59 ..
+-rw------- 1 u0_a133 u0_a133   8137 2026-08-30 23:07 6A937147003B00010D8601652CEDB780
+-rw------- 1 u0_a133 u0_a133 132447 2026-10-19 20:59 6ACE4125039900014AFB01652CEDB780
+-rw------- 1 u0_a133 u0_a133 265655 2026-11-06 02:46 6AEBE26001EF00010C3F01652CEDB780
+
+/data/data/com.thewisejewish/shared_prefs:
+total 76
+drwxrwx--x  2 u0_a133 u0_a133 4096 2026-07-06 16:59 .
+drwx------ 10 u0_a133 u0_a133 4096 2026-07-23 02:03 ..
+-rw-rw----  1 u0_a133 u0_a133   65 2026-08-31 19:34 DayTimeWidget.xml
+-rw-rw----  1 u0_a133 u0_a133 1207 2026-07-06 16:33 FirebaseHeartBeatW0RFRkFVTFRd+MToyNDMxNTgyOTEzMTQ6YW5kcm9pZDo3ZTgzNzE4ZDFiYTYyMDE4.xml
+-rw-rw----  1 u0_a133 u0_a133 7373 2026-12-07 03:10 FlutterSharedPreferences.xml
+-rw-rw----  1 u0_a133 u0_a133  547 2026-08-25 02:41 MeatMilkTimeWidget.xml
+-rw-rw----  1 u0_a133 u0_a133  127 2026-07-23 02:03 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a133 u0_a133 1088 2026-07-06 16:59 com.google.android.gms.measurement.prefs.xml
+-rw-rw----  1 u0_a133 u0_a133  330 2026-07-23 19:24 com.google.firebase.crashlytics.xml

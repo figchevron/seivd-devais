@@ -1,0 +1,23 @@
+07-06 16:48:34.725   430   430 I : Magisk 30.7(30700) daemon started
+07-06 16:48:34.727   430   430 D : resetprop: prop [ro.kernel.qemu] does not exist
+07-06 16:48:34.727   430   430 D : resetprop: prop [ro.boot.qemu] does not exist
+07-06 16:48:34.727   430   430 D : resetprop: get prop [ro.product.device]=[FIG-H52]
+07-06 16:48:34.727   430   430 I : * Device API level: 30
+07-06 16:48:34.727   430   430 D : resetprop: get prop [ro.config.per_app_memcg]=[false]
+07-06 16:48:34.831   430   432 D : resetprop: get prop [ro.crypto.state]=[encrypted]
+07-06 16:48:34.831   430   432 D : resetprop: get prop [init.svc.vold]=[running]
+07-06 16:48:34.835   430   432 I : ** post-fs-data mode running
+07-06 16:48:35.016   430   432 I : * Initializing Magisk environment
+07-06 16:48:35.020   430   432 E : * Magisk environment incomplete, abort
+07-06 16:49:00.470   430   432 I : ** boot-complete triggered
+07-06 16:49:00.527   430   432 W : mount: preinit dir not found
+07-06 16:49:04.313   430   432 D : su: request from uid=[10052], pid=[2672], client=[8]
+07-06 16:49:04.348   430   432 D : su: waiting child pid=[2678]
+07-06 16:49:04.356  2678  2678 D : su: fork handler
+07-06 16:49:04.360  2678  2678 D : su: use namespace of pid=[2672]
+07-06 16:49:05.503   430   432 D : su: return code=[0]
+07-06 16:49:19.309   430   432 D : su: request from uid=[10052], pid=[3131], client=[7]
+07-06 16:49:19.318   430   432 D : su: waiting child pid=[3136]
+07-06 16:49:19.318  3136  3136 D : su: fork handler
+07-06 16:49:19.321  3136  3136 D : su: use namespace of pid=[3131]
+07-06 16:49:19.358   430   432 D : su: return code=[0]

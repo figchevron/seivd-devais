@@ -1,0 +1,152 @@
+/data/data/in.krosbits.musicolet:
+total 80
+drwx------   8 u0_a136 u0_a136        4096 2026-07-23 01:33 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrws--x   4 u0_a136 u0_a136_cache  4096 2026-07-07 02:57 cache
+drwxrws--x   2 u0_a136 u0_a136_cache  4096 2026-07-22 23:54 code_cache
+drwxrwx--x   2 u0_a136 u0_a136        4096 2026-07-23 02:00 databases
+drwxrwx--x   5 u0_a136 u0_a136        4096 2026-12-09 20:41 files
+drwxrwx--x   2 u0_a136 u0_a136        4096 2026-07-23 01:33 no_backup
+drwxrwx--x   2 u0_a136 u0_a136        4096 2026-07-06 17:02 shared_prefs
+
+/data/data/in.krosbits.musicolet/cache:
+total 444
+drwxrws--x 4 u0_a136 u0_a136_cache   4096 2026-07-07 02:57 .
+drwx------ 8 u0_a136 u0_a136         4096 2026-07-23 01:33 ..
+drwx--S--- 3 u0_a136 u0_a136_cache   4096 2026-07-23 01:33 data
+drwx--S--- 2 u0_a136 u0_a136_cache   4096 2026-11-08 18:59 lrc_c
+-rw------- 1 u0_a136 u0_a136_cache 108580 2026-12-01 16:57 הכי מושמעים אמנים השבוע.jpg
+-rw------- 1 u0_a136 u0_a136_cache 148212 2026-11-30 01:11 הכי מושמעים נובמבר 2026.jpg
+-rw------- 1 u0_a136 u0_a136_cache 146185 2026-12-01 16:57 הכי מושמעים שירים השבוע.jpg
+
+/data/data/in.krosbits.musicolet/cache/data:
+total 24
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 .
+drwxrws--x 4 u0_a136 u0_a136_cache 4096 2026-07-07 02:57 ..
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 user
+
+/data/data/in.krosbits.musicolet/cache/data/user:
+total 24
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 .
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 ..
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 0
+
+/data/data/in.krosbits.musicolet/cache/data/user/0:
+total 24
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 .
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 ..
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 in.krosbits.musicolet
+
+/data/data/in.krosbits.musicolet/cache/data/user/0/in.krosbits.musicolet:
+total 24
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 .
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 ..
+drwx--S--- 2 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 no_backup
+
+/data/data/in.krosbits.musicolet/cache/data/user/0/in.krosbits.musicolet/no_backup:
+total 20
+drwx--S--- 2 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 .
+drwx--S--- 3 u0_a136 u0_a136_cache 4096 2026-07-23 01:33 ..
+-rw------- 1 u0_a136 u0_a136_cache    0 2026-07-06 16:59 androidx.work.workdb.lck
+
+/data/data/in.krosbits.musicolet/cache/lrc_c:
+total 136
+drwx--S--- 2 u0_a136 u0_a136_cache 4096 2026-11-08 18:59 .
+drwxrws--x 4 u0_a136 u0_a136_cache 4096 2026-07-07 02:57 ..
+-rw------- 1 u0_a136 u0_a136_cache   57 2026-09-03 12:54 1538
+-rw------- 1 u0_a136 u0_a136_cache  238 2026-07-24 17:10 1826
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2087
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:00 25
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-09-01 19:19 2503
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2665
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2666
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2678
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2679
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-14 19:01 2680
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-04 23:37 3024
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-10-28 11:54 3134
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-11-08 18:59 3365
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-11-08 18:59 3911
+-rw------- 1 u0_a136 u0_a136_cache   37 2026-08-10 13:06 440
+
+/data/data/in.krosbits.musicolet/code_cache:
+total 16
+drwxrws--x 2 u0_a136 u0_a136_cache 4096 2026-07-22 23:54 .
+drwx------ 8 u0_a136 u0_a136       4096 2026-07-23 01:33 ..
+
+/data/data/in.krosbits.musicolet/databases:
+total 4388
+drwxrwx--x 2 u0_a136 u0_a136    4096 2026-07-23 02:00 .
+drwx------ 8 u0_a136 u0_a136    4096 2026-07-23 01:33 ..
+-rw-rw---- 1 u0_a136 u0_a136   24576 2026-11-19 22:55 DB_BDN
+-rw-rw---- 1 u0_a136 u0_a136       0 2026-11-19 22:55 DB_BDN-journal
+-rw-rw---- 1 u0_a136 u0_a136 4366336 2026-07-07 06:14 DB_SONGS_LOG
+-rw-rw---- 1 u0_a136 u0_a136       0 2026-07-07 06:14 DB_SONGS_LOG-journal
+-rw-rw---- 1 u0_a136 u0_a136   57344 2026-07-23 01:33 com.google.android.datatransport.events
+-rw-rw---- 1 u0_a136 u0_a136       0 2026-07-23 01:33 com.google.android.datatransport.events-journal
+
+/data/data/in.krosbits.musicolet/files:
+total 520
+drwxrwx--x 5 u0_a136 u0_a136   4096 2026-12-09 20:41 .
+drwx------ 8 u0_a136 u0_a136   4096 2026-07-23 01:33 ..
+-rw------- 1 u0_a136 u0_a136      0 2026-07-23 01:33 .nomedia
+-rw------- 1 u0_a136 u0_a136  10848 2026-12-04 00:32 0.favs
+-rw------- 1 u0_a136 u0_a136     90 2026-10-30 02:50 0.names
+-rw------- 1 u0_a136 u0_a136  35996 2026-12-09 20:41 0.qstk
+drwx------ 2 u0_a136 u0_a136   4096 2026-07-06 16:49 PCs
+drwx------ 2 u0_a136 u0_a136   4096 2026-11-02 14:49 info
+drwx------ 3 u0_a136 u0_a136   4096 2026-07-22 23:54 splitcompat
+-rw------- 1 u0_a136 u0_a136 286179 2026-12-03 15:39 ברירה(+).mpl
+-rw------- 1 u0_a136 u0_a136 124049 2026-11-08 01:34 משוקי(+).mpl
+
+/data/data/in.krosbits.musicolet/files/PCs:
+total 92
+drwx------ 2 u0_a136 u0_a136  4096 2026-07-06 16:49 .
+drwxrwx--x 5 u0_a136 u0_a136  4096 2026-12-09 20:41 ..
+-rw------- 1 u0_a136 u0_a136 20480 2026-07-23 01:33 PCs_M_2026.5
+-rw------- 1 u0_a136 u0_a136     0 2026-07-23 01:33 PCs_M_2026.5.tmp-journal
+-rw------- 1 u0_a136 u0_a136 20480 2026-07-06 16:32 PCs_W_2026.27
+-rw------- 1 u0_a136 u0_a136 20480 2026-07-23 01:33 PCs_Y_2025
+
+/data/data/in.krosbits.musicolet/files/info:
+total 24
+drwx------ 2 u0_a136 u0_a136 4096 2026-11-02 14:49 .
+drwxrwx--x 5 u0_a136 u0_a136 4096 2026-12-09 20:41 ..
+-rw------- 1 u0_a136 u0_a136   12 2026-11-02 14:49 3955
+
+/data/data/in.krosbits.musicolet/files/splitcompat:
+total 24
+drwx------ 3 u0_a136 u0_a136 4096 2026-07-22 23:54 .
+drwxrwx--x 5 u0_a136 u0_a136 4096 2026-12-09 20:41 ..
+drwx------ 3 u0_a136 u0_a136 4096 2026-07-22 23:54 44500
+
+/data/data/in.krosbits.musicolet/files/splitcompat/44500:
+total 24
+drwx------ 3 u0_a136 u0_a136 4096 2026-07-22 23:54 .
+drwx------ 3 u0_a136 u0_a136 4096 2026-07-22 23:54 ..
+drwx------ 2 u0_a136 u0_a136 4096 2026-07-22 23:54 verified-splits
+
+/data/data/in.krosbits.musicolet/files/splitcompat/44500/verified-splits:
+total 16
+drwx------ 2 u0_a136 u0_a136 4096 2026-07-22 23:54 .
+drwx------ 3 u0_a136 u0_a136 4096 2026-07-22 23:54 ..
+
+/data/data/in.krosbits.musicolet/no_backup:
+total 604
+drwxrwx--x 2 u0_a136 u0_a136   4096 2026-07-23 01:33 .
+drwx------ 8 u0_a136 u0_a136   4096 2026-07-23 01:33 ..
+-rw-rw---- 1 u0_a136 u0_a136 102400 2026-07-06 16:59 androidx.work.workdb
+-rw------- 1 u0_a136 u0_a136  32768 2026-07-06 16:59 androidx.work.workdb-shm
+-rw------- 1 u0_a136 u0_a136 453232 2026-07-06 16:59 androidx.work.workdb-wal
+
+/data/data/in.krosbits.musicolet/shared_prefs:
+total 76
+drwxrwx--x 2 u0_a136 u0_a136 4096 2026-07-06 17:02 .
+drwx------ 8 u0_a136 u0_a136 4096 2026-07-23 01:33 ..
+-rw-rw---- 1 u0_a136 u0_a136  115 2026-07-07 06:35 FSP.xml
+-rw-rw---- 1 u0_a136 u0_a136 7818 2026-12-04 00:36 PP.xml
+-rw-rw---- 1 u0_a136 u0_a136  225 2026-12-05 21:12 RPN.xml
+-rw-rw---- 1 u0_a136 u0_a136  247 2026-07-22 23:54 SAFP.xml
+-rw-rw---- 1 u0_a136 u0_a136 1931 2026-12-07 10:53 SSP.xml
+-rw-rw---- 1 u0_a136 u0_a136 1172 2026-07-06 17:02 USP.xml
+-rw-rw---- 1 u0_a136 u0_a136  119 2026-07-23 12:45 perf_img_scale.xml

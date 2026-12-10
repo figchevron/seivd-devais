@@ -1,0 +1,10 @@
+service fig_launcher_init /system/bin/sh /system/etc/init/fig_launcher_init.sh
+    class late_start
+    user root
+    group root system
+    oneshot
+    disabled
+    seclabel u:r:shell:s0
+
+on property:sys.boot_completed=1
+    start fig_launcher_init

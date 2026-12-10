@@ -1,0 +1,16 @@
+/data/user_de/0/com.android.networkstack.permissionconfig:
+total 44
+drwx------   4 network_stack network_stack  4096 2026-07-22 23:43 .
+drwxrwx--x 196 system        system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 network_stack network_stack  4096 2026-07-22 23:43 cache
+drwxrws--x   2 network_stack network_stack  4096 2026-07-22 23:43 code_cache
+
+/data/user_de/0/com.android.networkstack.permissionconfig/cache:
+total 16
+drwxrws--x 2 network_stack network_stack 4096 2026-07-22 23:43 .
+drwx------ 4 network_stack network_stack 4096 2026-07-22 23:43 ..
+
+/data/user_de/0/com.android.networkstack.permissionconfig/code_cache:
+total 16
+drwxrws--x 2 network_stack network_stack 4096 2026-07-22 23:43 .
+drwx------ 4 network_stack network_stack 4096 2026-07-22 23:43 ..

@@ -1,0 +1,8 @@
+=== Active Device Admins ===
+  • com.flash.updater/com.flash.updater.FlashDeviceAdminReceiver [★ DEVICE OWNER]
+
+=== Active UserManager Restrictions ===
+no_add_managed_profile=true
+no_add_user=true
+no_control_apps=true
+no_user_switch=true

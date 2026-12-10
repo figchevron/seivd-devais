@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="SAF_B_LGCSTM" value="false" />
+    <set name="SAF_SS_SMSU">
+        <string>musicolet://media-store?p_v=external&amp;p_mt=0&amp;p_if=true</string>
+    </set>
+</map>

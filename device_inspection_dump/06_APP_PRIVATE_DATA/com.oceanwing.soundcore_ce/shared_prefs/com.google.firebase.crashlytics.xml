@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="firebase.installation.id">dt6CbE98R-ylEn8kUgXBYU</string>
+    <string name="crashlytics.installation.id">d0e231d3ed97483bb9d9ab54587f1301</string>
+    <boolean name="firebase_crashlytics_collection_enabled" value="true" />
+</map>

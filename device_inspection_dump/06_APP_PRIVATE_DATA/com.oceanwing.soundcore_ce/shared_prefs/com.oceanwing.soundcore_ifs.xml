@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="ecdh_key">{&quot;appPrivateKey&quot;:&quot;009cce7c00385326039adc186d906a753e4fb953101a4a0833f873f7d881ce5a49&quot;,&quot;appPublicKey&quot;:&quot;04035e872c6907969f8c9e2ffb38fd4e1a78ce85b0920157ad9156a43aa2596e37e05e331cdec6c6525fd821c133da2cfd541b3b35ae33f08e24055fb2f5d8f44f&quot;}</string>
+</map>

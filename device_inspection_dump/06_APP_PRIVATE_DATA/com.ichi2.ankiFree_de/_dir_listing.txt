@@ -1,0 +1,18 @@
+/data/user_de/0/com.ichi2.ankiFree:
+total 44
+drwx------   4 u0_a151 u0_a151        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a151 u0_a151_cache  4096 2026-11-17 16:24 cache
+drwxrws--x   2 u0_a151 u0_a151_cache  4096 2026-11-24 13:07 code_cache
+
+/data/user_de/0/com.ichi2.ankiFree/cache:
+total 16
+drwxrws--x 2 u0_a151 u0_a151_cache 4096 2026-11-17 16:24 .
+drwx------ 4 u0_a151 u0_a151       4096 2026-11-17 16:24 ..
+
+/data/user_de/0/com.ichi2.ankiFree/code_cache:
+total 280
+drwxrws--x 2 u0_a151 u0_a151_cache   4096 2026-11-24 13:07 .
+drwx------ 4 u0_a151 u0_a151         4096 2026-11-17 16:24 ..
+-r-------- 1 u0_a151 u0_a151_cache  58972 2026-11-24 13:07 com.android.opengl.shaders_cache
+-r-------- 1 u0_a151 u0_a151_cache 199564 2026-11-24 13:07 com.android.skia.shaders_cache

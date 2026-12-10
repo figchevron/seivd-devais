@@ -1,0 +1,139 @@
+--- Root Context ---
+uid=0(root) gid=0(root) groups=0(root) context=u:r:magisk:s0
+u:r:magisk:s0
+Enforcing
+Linux localhost 4.19.127 #1 SMP PREEMPT Wed Jul 23 16:06:40 CST 2025 aarch64
+/:
+total 68
+drwxr-xr-x  22 root   root       4096 2009-01-01 02:00 .
+drwxr-xr-x  22 root   root       4096 2009-01-01 02:00 ..
+dr-xr-xr-x  71 root   root          0 2026-07-06 16:58 acct
+drwxr-xr-x  22 root   root        440 2026-07-06 16:58 apex
+lrw-r--r--   1 root   root         11 2009-01-01 02:00 bin -> /system/bin
+lrw-r--r--   1 root   root         50 2009-01-01 02:00 bugreports -> /data/user_de/0/com.android.shell/files/bugreports
+lrw-r--r--   1 root   root         11 2009-01-01 02:00 cache -> /data/cache
+drwxr-xr-x   5 root   root          0 2026-07-06 16:58 config
+lrw-r--r--   1 root   root         17 2009-01-01 02:00 d -> /sys/kernel/debug
+drwxrwx--x  49 system system     4096 2026-07-06 16:59 data
+drwx------   5 root   system      100 2026-07-06 16:58 data_mirror
+drwx--x--x   3 root   root        160 2026-07-06 16:58 debug_ramdisk
+lrw-------   1 root   root         23 2009-01-01 02:00 default.prop -> system/etc/prop.default
+drwxr-xr-x  25 root   root       3420 2026-07-06 16:58 dev
+lrw-r--r--   1 root   root         11 2009-01-01 02:00 etc -> /system/etc
+lrwxr-x---   1 root   shell        16 2009-01-01 02:00 init -> /system/bin/init
+-rwxr-x---   1 root   shell      2881 2009-01-01 02:00 init.environ.rc
+drwxr-xr-x   9 root   root        200 2026-07-06 16:58 linkerconfig
+drwx------   2 root   root      16384 2009-01-01 02:00 lost+found
+drwxr-xr-x  10 root   root       4096 2026-07-22 23:42 metadata
+drwxr-xr-x  16 root   system      340 2026-07-06 16:58 mnt
+drwxr-xr-x   2 root   root       4096 2009-01-01 02:00 odm
+drwxr-xr-x   2 root   root       4096 2009-01-01 02:00 oem
+drwxr-xr-x   2 root   root       4096 2009-01-01 02:00 postinstall
+dr-xr-xr-x 503 root   root          0 1970-01-01 02:00 proc
+drwxr-xr-x   9 root   root       4096 2009-01-01 02:00 product
+lrw-r--r--   1 root   root         21 2009-01-01 02:00 sdcard -> /storage/self/primary
+drwx--x---   4 shell  everybody    80 2026-07-06 16:58 storage
+dr-xr-xr-x  13 root   root          0 2026-07-06 16:58 sys
+drwxr-xr-x  16 root   root       4096 2026-07-06 16:32 system
+lrw-r--r--   1 root   root         18 2009-01-01 02:00 system_ext -> /system/system_ext
+drwxr-xr-x  13 root   shell      4096 2009-01-01 02:00 vendor
+
+/data/adb:
+total 92
+drwx------  6 root   root    4096 2026-07-06 17:05 .
+drwxrwx--x 49 system system  4096 2026-07-06 16:59 ..
+drwxr-xr-x  2 root   root    4096 2026-07-22 23:45 magisk
+----------  1 root   root   40960 2026-07-06 17:05 magisk.db
+drwxr-xr-x  2 root   root    4096 2026-07-22 23:45 modules
+drwxr-xr-x  2 root   root    4096 2026-07-22 23:45 post-fs-data.d
+drwxr-xr-x  2 root   root    4096 2026-07-22 23:45 service.d
+
+/data/adb/modules:
+total 16
+drwxr-xr-x 2 root root 4096 2026-07-22 23:45 .
+drwx------ 6 root root 4096 2026-07-06 17:05 ..
+
+/data/adb/post-fs-data.d:
+total 16
+drwxr-xr-x 2 root root 4096 2026-07-22 23:45 .
+drwx------ 6 root root 4096 2026-07-06 17:05 ..
+
+/data/adb/service.d:
+total 16
+drwxr-xr-x 2 root root 4096 2026-07-22 23:45 .
+drwx------ 6 root root 4096 2026-07-06 17:05 ..
+
+/debug_ramdisk:
+total 760
+drwx--x--x  3 root root    160 2026-07-06 16:58 .
+drwxr-xr-x 22 root root   4096 2009-01-01 02:00 ..
+drwx--x--x  6 root root    160 2026-07-06 17:04 .magisk
+-rwxr-xr-x  1 root root 507232 2026-07-06 16:58 magisk
+-rwxr-x---  1 root root 263928 2026-07-06 16:58 magiskinit
+lrwxrwxrwx  1 root root      8 2026-07-06 16:58 resetprop -> ./magisk
+lrwxrwxrwx  1 root root      8 2026-07-06 16:58 su -> ./magisk
+lrwxrwxrwx  1 root root     14 2026-07-06 16:58 supolicy -> ./magiskpolicy
+
+/debug_ramdisk/.magisk:
+total 4
+drwx--x--x 6 root    root    160 2026-07-06 17:04 .
+drwx--x--x 3 root    root    160 2026-07-06 16:58 ..
+---------- 1 root    root    121 2026-07-06 16:58 config
+drwx--x--x 2 root    root     80 2026-07-06 16:58 device
+drwxr-xr-x 2 root    root      0 2026-07-06 16:58 pts
+drwx--x--x 2 root    root     40 2026-07-06 16:58 selinux
+prw------- 1 u0_a131 u0_a131   0 2026-07-06 17:04 su_request_4941
+drwxr-xr-x 2 root    root     40 2026-07-06 16:58 worker
+
+/dev/block/by-name:
+total 0
+drwxr-xr-x 2 root root 1000 2026-07-06 16:58 .
+drwxr-xr-x 6 root root 1860 2026-07-06 16:58 ..
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 boot_a -> /dev/block/mmcblk0p21
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 boot_b -> /dev/block/mmcblk0p33
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 boot_para -> /dev/block/mmcblk0p1
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 dtbo_a -> /dev/block/mmcblk0p23
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 dtbo_b -> /dev/block/mmcblk0p35
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 expdb -> /dev/block/mmcblk0p3
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 flashinfo -> /dev/block/mmcblk0p43
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 frp -> /dev/block/mmcblk0p4
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 gz_a -> /dev/block/mmcblk0p19
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 gz_b -> /dev/block/mmcblk0p31
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 lk_a -> /dev/block/mmcblk0p20
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 lk_b -> /dev/block/mmcblk0p32
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 logo -> /dev/block/mmcblk0p15
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 md1img_a -> /dev/block/mmcblk0p16
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 md1img_b -> /dev/block/mmcblk0p28
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 md_udc -> /dev/block/mmcblk0p7
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 metadata -> /dev/block/mmcblk0p8
+lrwxrwxrwx 1 root root   18 2026-07-06 16:58 mmcblk0 -> /dev/block/mmcblk0
+lrwxrwxrwx 1 root root   23 2026-07-06 16:58 mmcblk0boot0 -> /dev/block/mmcblk0boot0
+lrwxrwxrwx 1 root root   23 2026-07-06 16:58 mmcblk0boot1 -> /dev/block/mmcblk0boot1
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 nvcfg -> /dev/block/mmcblk0p5
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 nvdata -> /dev/block/mmcblk0p6
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 nvram -> /dev/block/mmcblk0p14
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 otp -> /dev/block/mmcblk0p42
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 para -> /dev/block/mmcblk0p2
+lrwxrwxrwx 1 root root   15 2026-07-06 16:58 preloader_raw_a -> /dev/block/dm-4
+lrwxrwxrwx 1 root root   15 2026-07-06 16:58 preloader_raw_b -> /dev/block/dm-6
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 proinfo -> /dev/block/mmcblk0p13
+lrwxrwxrwx 1 root root   20 2026-07-06 16:58 protect1 -> /dev/block/mmcblk0p9
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 protect2 -> /dev/block/mmcblk0p10
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 sec1 -> /dev/block/mmcblk0p12
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 seccfg -> /dev/block/mmcblk0p11
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 spmfw_a -> /dev/block/mmcblk0p17
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 spmfw_b -> /dev/block/mmcblk0p29
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 sspm_a -> /dev/block/mmcblk0p18
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 sspm_b -> /dev/block/mmcblk0p30
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 super -> /dev/block/mmcblk0p37
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 tee_a -> /dev/block/mmcblk0p24
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 tee_b -> /dev/block/mmcblk0p36
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 userdata -> /dev/block/mmcblk0p41
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_a -> /dev/block/mmcblk0p25
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_b -> /dev/block/mmcblk0p38
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_system_a -> /dev/block/mmcblk0p26
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_system_b -> /dev/block/mmcblk0p39
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_vendor_a -> /dev/block/mmcblk0p27
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vbmeta_vendor_b -> /dev/block/mmcblk0p40
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vendor_boot_a -> /dev/block/mmcblk0p22
+lrwxrwxrwx 1 root root   21 2026-07-06 16:58 vendor_boot_b -> /dev/block/mmcblk0p34

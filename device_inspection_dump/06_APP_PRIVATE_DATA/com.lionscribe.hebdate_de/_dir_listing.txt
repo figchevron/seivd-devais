@@ -1,0 +1,18 @@
+/data/user_de/0/com.lionscribe.hebdate:
+total 44
+drwx------   4 u0_a140 u0_a140        4096 2026-07-23 00:19 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a140 u0_a140_cache  4096 2026-07-23 00:19 cache
+drwxrws--x   2 u0_a140 u0_a140_cache  4096 2026-11-10 02:55 code_cache
+
+/data/user_de/0/com.lionscribe.hebdate/cache:
+total 16
+drwxrws--x 2 u0_a140 u0_a140_cache 4096 2026-07-23 00:19 .
+drwx------ 4 u0_a140 u0_a140       4096 2026-07-23 00:19 ..
+
+/data/user_de/0/com.lionscribe.hebdate/code_cache:
+total 600
+drwxrws--x 2 u0_a140 u0_a140_cache   4096 2026-11-10 02:55 .
+drwx------ 4 u0_a140 u0_a140         4096 2026-07-23 00:19 ..
+-r-------- 1 u0_a140 u0_a140_cache 111972 2026-11-10 02:55 com.android.opengl.shaders_cache
+-r-------- 1 u0_a140 u0_a140_cache 471752 2026-11-10 02:55 com.android.skia.shaders_cache

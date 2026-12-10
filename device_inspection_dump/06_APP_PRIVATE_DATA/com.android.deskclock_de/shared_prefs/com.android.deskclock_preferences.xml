@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="auto_silence">5</string>
+    <string name="timer_crescendo_duration">0</string>
+    <int name="selected_tab" value="0" />
+    <string name="default_alarm_ringtone_uri">content://media/internal/audio/media/114?title=Osmium&amp;canonical=1</string>
+    <string name="home_time_zone">Asia/Jerusalem</string>
+    <boolean name="display_clock_seconds" value="true" />
+    <int name="intent.extra.alarm.global.id" value="180" />
+    <int name="number_of_cities" value="3" />
+    <string name="city_id_2">C137</string>
+    <string name="city_id_1">C200</string>
+    <string name="week_start">1</string>
+    <string name="city_id_0">C78</string>
+    <string name="clock_style">digital</string>
+    <boolean name="timer_vibrate" value="true" />
+    <int name="sort_preference" value="1" />
+    <string name="volume_button_setting">1</string>
+    <string name="snooze_duration">5</string>
+    <string name="alarm_crescendo_duration">0</string>
+    <boolean name="automatic_home_clock" value="true" />
+</map>

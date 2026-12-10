@@ -1,0 +1,705 @@
+=== On-Device DEX Strings Digest (Actions, URLs, Paths, Secrets, Commands) ===
+
+============================================================
+DEX SCAN: com.flash.updater (/data/app/~~FeOUo_12-S7WCC1jQJKTrA==/com.flash.updater-tTSjA_PAKeFyuif7cv9lPQ==/base.apk)
+============================================================
+    adb shell setprop debug.firebase.analytics.app 
+    adb shell setprop debug.firebase.analytics.app .none.
+   /data/system/flash_sys_update_ok
+   /system/priv-app/FlashUpdater/FlashUpdater.apk
+   Device Owner set via dpm command
+   com.flash.updater.PAUSE_DOWNLOAD
+   com.flash.updater.SECURE_INSTALL
+   using DPM fallback
+  !/data/system/flash_preload.policy
+  !/system/etc/flash_visibility.json
+  !Lcom/flash/updater/TotpGenerator;
+  !com.fig.service.LOCK_MODE_CHANGED
+  !com.flash.updater.INSTALL_RESULT_
+  !com.flash.updater.QUERY_LOCK_MODE
+  !com.flash.updater.RESUME_DOWNLOAD
+  !com.flash.updater.ROOT_CMD_RESULT
+  !com.flash.updater.SET_SYSTEM_LOCK
+  "/data/system/flash_visibility.json
+  "com.flash.updater.APK_BLOCK_REPORT
+  "com.flash.updater.LIFT_RESTRICTION
+  "com.flash.updater.SELF_UPDATE_DONE
+  #Server: https://fig-ota.eyaldev.com
+  #com.fig.service.UPDATER_SELF_UPDATE
+  #com.flash.updater.CLEAR_SYSTEM_LOCK
+  #com.flash.updater.FIRMWARE_DOWNLOAD
+  #com.flash.updater.LOCK_MODE_CHANGED
+  #com.flash.updater.PENALTY_LOCK_TASK
+  #com.flash.updater.UNINSTALL_RESULT_
+  #no_install_unknown_sources_globally
+  $Fallback dpm set-active-admin failed
+  $com.fig.service.FIGBackgroundService
+  $com.flash.updater.FigAppsTileService
+  $com.flash.updater.GROUP_APPS_UPDATED
+  %/system/etc/init/flash_block_users.rc
+  %FigHomeLauncher DPM preferred cleared
+  %com.flash.updater.RESTORE_RESTRICTION
+  %https://www.googleapis.com/auth/drive
+  %https://www.googleapis.com/auth/games
+  &/data/data/com.flash.updater/files/.wd
+  &Landroid/database/sqlite/SQLiteCursor;
+  &https://fig-ota.eyaldev.com/api/report
+  '/system/app/FileManager/FileManager.apk
+  'https://fig-ota.eyaldev.com/api/checkin
+  'https://www.googleapis.com/auth/plus.me
+  (/data/user/0/com.flash.updater/files/.wd
+  (/system/system/etc/flash_visibility.json
+  (Landroid/database/sqlite/SQLiteDatabase;
+  (com.flash.share.ACTION_UPDATES_AVAILABLE
+  (https://www.googleapis.com/auth/appstate
+  )Landroid/database/sqlite/SQLiteException;
+  )Landroid/database/sqlite/SQLiteStatement;
+  )https://fig-ota.eyaldev.com/apps/manifest
+  */system/app/FIGFileManager/FileManager.apk
+  *DPM block skipped (not device owner) for: 
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  *TOTP verified 
+  *http://schemas.android.com/apk/res/android
+  *https://fig-ota.eyaldev.com/api/inventory/
+  *https://fig-ota.eyaldev.com/apps/download/
+  *https://www.googleapis.com/auth/drive.apps
+  *https://www.googleapis.com/auth/drive.file
+  *https://www.googleapis.com/auth/games_lite
+  *https://www.googleapis.com/auth/plus.login
+  +com.flash.updater.ACTION_BT_UPDATE_RECEIVED
+  ,/system/priv-app/FileManager/FileManager.apk
+  -Landroid/database/sqlite/SQLiteFullException;
+  -https://www.googleapis.com/auth/drive.appdata
+  ./system/priv-app/FlashUpdater/FlashUpdater.apk
+  .https://fig-ota.eyaldev.com/api/firmware/check
+  .https://www.googleapis.com/auth/userinfo.email
+  //system/priv-app/FIGFileManager/FileManager.apk
+  /data/system/flash_sysapk_pin
+  /debug_ramdisk/su
+  /https://www.googleapis.com/auth/datastoremobile
+  /system/app
+  /system/app/Superuser.apk
+  /system/priv-app
+  0Landroidx/core/database/sqlite/SQLiteDatabaseKt;
+  0https://www.googleapis.com/auth/games.firstparty
+  0https://www.googleapis.com/auth/userinfo.profile
+  1https://ws75.aptoide.com/api/7/apps/search/query=
+  2Landroidx/core/database/sqlite/SQLiteCursorCompat;
+  2NO_INSTALLED_SIG (installed app has no signatures)
+  2https://fig-ota.eyaldev.com/api/firmware/download/
+  3) -> /system/priv-app/FlashUpdater/FlashUpdater.apk
+  4Lcom/google/android/gms/common/sqlite/CursorWrapper;
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+  7/data/data/com.flash.updater/files/flash_preload.policy
+  7Landroid/database/sqlite/SQLiteDatabaseLockedException;
+  9/data/user/0/com.flash.updater/files/flash_preload.policy
+  <Landroidx/core/database/sqlite/SQLiteCursorCompat$Api28Impl;
+  ATo enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+  Ahttps://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps
+  App measurement deactivated via resources. This method is being deprecated. Please refer to https://firebase.google.com/support/guides/disable-analytics
+  DPM block failed for 
+  DPM hide failed: 
+  DPM hide fallback failed: 
+  DPM unblock failed: 
+  DPM unhide failed: 
+  DPM wipeData failed: 
+  Hidden Magisk package: 
+  Launched com.fig.sysapk
+  MMissing google_app_id. Firebase Analytics disabled. See https://goo.gl/NAOOOI
+  NO_INSTALLER_PACKAGE_NAME
+  Policy: hidden (DPM fallback) 
+  RLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;
+  Rhttps://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings
+  SQLITE_DB_NAME
+  SQLITE_MASTER
+  SQLiteCursorCompat.java
+  SQLiteDatabase.kt
+  SQLiteEventStore
+  SQLiteEventStore.java
+  SQLiteEventStore_Factory.java
+  TLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$1;
+  TOTP required
+  TotpGenerator.java
+  ZInvalid google_app_id. Firebase Analytics disabled. See https://goo.gl/NAOOOI. provided id
+  ZLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore_Factory;
+  [Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$Function;
+  [Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$Function<
+  [Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$Metadata;
+  [Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$Producer;
+  [Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$Producer<
+  ](Landroid/database/sqlite/SQLiteDatabase;ZLkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+  alambda$persist$1$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  blambda$cleanUp$11$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  blambda$cleanUp$12$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  blockUninstall DPM failed for: 
+  chcon u:object_r:system_file:s0 /system/priv-app/FlashUpdater/FlashUpdater.apk
+  chmod 644 /system/priv-app/FlashUpdater/FlashUpdater.apk
+  chown root:root /system/priv-app/FlashUpdater/FlashUpdater.apk
+  clambda$loadBatch$8$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  clearAppUserData DPM 
+  clearAppUserData DPM timeout: 
+  com.fig.
+  com.fig.calculator
+  com.fig.contactguard
+  com.fig.filemanager
+  com.fig.launcher
+  com.fig.ringtone
+  com.fig.service
+  com.fig.service.
+  com.fig.service.EXEC_ROOT_CMD
+  com.fig.service.INSTALL_RESULT
+  com.fig.service.lock
+  com.fig.service.recents
+  com.fig.service.totp
+  com.fig.service.update
+  com.fig.share
+  com.fig.simguard
+  com.fig.simlock
+  com.fig.sysapk
+  com.fig.sysapk.StatusActivity
+  com.fig.sysapk/.StatusActivity
+  com.flash.
+  com.flash.share
+  com.flash.updater
+  com.flash.updater.DUMP_DIAG
+  com.flash.updater.FCM_CHECKIN
+  com.flash.updater.INSTALL_APK
+  com.flash.updater.PROGRESS
+  com.flash.updater.SHOW_PKG
+  com.flash.updater.SNOOZE
+  com.flash.updater.UNINSTALL_PKG
+  com.flash.updater.UPDATE_NOW
+  com.topjohnwu.magisk
+  computeTotp
+  elambda$loadEvents$14$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  glambda$recordFailure$3$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  glambda$recordFailure$4$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  h of=/system/priv-app/FlashUpdater/FlashUpdater.apk bs=4096 conv=notrunc
+  hideMagiskFromList
+  hideMagiskFromList failed: 
+  http://
+  http://127.0.0.1:8899
+  http://127.0.0.1:8899/status
+  https://
+  https://%s/%s/%s
+  https://app-measurement.com/a
+  https://fig-ota.eyaldev.com
+  https://google.com/search?
+  https://plus.google.com/
+  https://www.google.com
+  io.github.topjohnwu.magisk
+  kMigrate to use the KTX API from the main module: https://firebase.google.com/docs/android/kotlin-migration.
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda0;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda1;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda2;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda3;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda4;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda5;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda6;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda7;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda8;
+  lLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda9;
+  llambda$loadClientMetrics$19$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  llambda$loadClientMetrics$20$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  ls -l /system/priv-app/FlashUpdater/FlashUpdater.apk
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda10;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda11;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda12;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda13;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda14;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda15;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda16;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda17;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda18;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda19;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda20;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda21;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda22;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda23;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda24;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda25;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda26;
+  mLcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore$$ExternalSyntheticLambda27;
+  mlambda$hasPendingEventsFor$6$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  mlambda$resetClientMetrics$23$com-google-android-datatransport-runtime-scheduling-persistence-SQLiteEventStore
+  no_debugging_features
+  no_install_apps
+  no_install_unknown_sources
+  pDeferring to Google Analytics for Firebase for event data collection. https://firebase.google.com/docs/analytics
+  sQLiteEventStoreProvider
+  setprop failed: 
+  setprop persist.fig.fw_version 
+  sha_com.fig.sysapk
+  totp_required
+  unhide DPM 
+  xhttps://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s
+  ~This is a bug in DataStore. Please file a bug at: https://issuetracker.google.com/issues/new?component=907884&template=1466542
+
+============================================================
+DEX SCAN: com.fig.service (/data/app/~~Fb4zJX7CogiFvN5geTO5-w==/com.fig.service-CNkzWTItS8ZjhS2CYybSbw==/base.apk)
+============================================================
+   /data/system/flash_sys_update_ok
+  !/data/system/flash_preload.policy
+  !Magisk setup: enabled SU switches
+  !Magisk was hidden, now visible (v
+  ![TEST] Step 5: Magisk launched OK
+  !com.fig.service.LOCK_MODE_CHANGED
+  !com.fig.service.SHOW_IMEI_OVERLAY
+  !com.fig.service.TEST_MAGISK_SETUP
+  !com.flash.updater.ROOT_CMD_RESULT
+  !com.flash.updater.SET_SYSTEM_LOCK
+  "Magisk stub detected (versionCode=
+  "com.flash.updater.LIFT_RESTRICTION
+  "performMagiskSetupThenReboot error
+  #Full Magisk installed: versionCode=
+  #Magisk already hidden/not installed
+  #[TEST] Step 2: Magisk still visible
+  #[TEST] Step 3: No Magisk APK found!
+  #com.fig.service.TEST_MAGISK_VISIBLE
+  #com.fig.service.UPDATER_SELF_UPDATE
+  #com.flash.updater.CLEAR_SYSTEM_LOCK
+  #com.flash.updater.LOCK_MODE_CHANGED
+  $[TEST] Step 5: Opening Magisk app...
+  $com.fig.service.DISMISS_IMEI_OVERLAY
+  %[TEST] Step 4: Magisk installed OK (v
+  %com.flash.updater.RESTORE_RESTRICTION
+  &/data/data/com.flash.updater/files/.wd
+  &com.fig.filemanager.RESUME_APK_PENALTY
+  '[TEST] Step 2: Magisk hidden/removed OK
+  'com.fig.service/.FIGDeviceAdminReceiver
+  (/data/user/0/com.flash.updater/files/.wd
+  (Magisk full install failed after waiting
+  (Magisk setup: all SU switches already ON
+  ([TEST] Step 1: Removing/hiding Magisk...
+  )Magisk setup: navigating to Superuser tab
+  )Magisk uninstall requested after SU grant
+  )https://fig-ota.eyaldev.com/apps/manifest
+  *No root detected, starting Magisk setup...
+  *https://fig-ota.eyaldev.com/api/device-log
+  *https://fig-ota.eyaldev.com/apps/download/
+  +=== TEST_MAGISK_SETUP triggered via ADB ===
+  +Fallback: wipeData via DPM (IMEI may reset)
+  +Full Magisk already installed (versionCode=
+  +Updater watchdog: requesting DPM install...
+  +[TEST] Step 5: No launch intent for Magisk!
+  +com.fig.filemanager.activities.MainActivity
+  -com.flash.updater.RESTORE_INSTALL_RESTRICTION
+  ./data/data/com.flash.updater/files/hebron.list
+  ./data/data/com.flash.updater/files/hebron_done
+  /Full Magisk APK not found in any known location
+  /Magisk not installed, will install from preload
+  /data/data/com.fig.sysapk
+  /data/local/tmp/Magisk.apk
+  /data/user/0/com.fig.sysapk
+  /debug_ramdisk/su
+  /system/etc/fig/Magisk.apk
+  /system/preload/Magisk.apk
+  0[TEST] Step 3: Installing Magisk from preload...
+  1IMEI Guard: waiting for Magisk setup to finish...
+  1Init service may have failed, trying DPM fallback
+  2Post-IMEI: Magisk install failed, rebooting anyway
+  2Post-IMEI: No Magisk APK available, just rebooting
+  2TOTP verified - showing factory reset confirmation
+  2[RESET] Clearing all SU policies from magisk.db...
+  2com.fig.filemanager/.activities.ApkPenaltyActivity
+  3com.topjohnwu.magisk.ui.surequest.SuRequestActivity
+  4Launched com.fig.sysapk.StatusActivity before reboot
+  5Requesting FlashUpdater to install full Magisk from: 
+  5Root available, hiding Magisk app via FlashUpdater...
+  5Started com.fig.sysapk.AfterBootService before reboot
+  6Post-IMEI: Magisk installed, launching for SU setup...
+  6com.fig.service/com.fig.service.EmergencyAlertListener
+  7/data/data/com.flash.updater/files/flash_preload.policy
+  7:com.fig.service/com.fig.service.EmergencyAlertListener
+  7SU dialog: no Magisk window found with approval buttons
+  7Updater watchdog: install failed (DPM + version verify)
+  7com.fig.service/com.fig.service.SettingsRedirectService
+  8:com.fig.service/com.fig.service.SettingsRedirectService
+  9/data/user/0/com.flash.updater/files/flash_preload.policy
+  :=== TEST_MAGISK_VISIBLE triggered via ADB (no overlay) ===
+  :Post-IMEI: No root, starting Magisk setup before reboot...
+  ;Post-IMEI: Requesting FlashUpdater to install Magisk from: 
+  >Post-IMEI: Root already available, hiding Magisk and rebooting
+  ANo root yet, launching Magisk for auto-setup via accessibility...
+  DEV_ROOT failed: 
+  DEV_ROOT rc=
+  DEV_ROOT: bad secret
+  DIMEI restore pending, skipping Magisk setup (will be done post-IMEI)
+  DPM delegation install failed: 
+  DPM install result received: 
+  DPM wipeData failed: 
+  EXEC_ROOT_CMD [
+  EXEC_ROOT_CMD rejected from: 
+  FIGService:MagiskSetup
+  HMagisk not supported on this boot image (no /debug_ramdisk/su), skipping
+  HfindMagiskSuWindow: no window with SU buttons found, using active window
+  Lcom/fig/service/TotpGenerator;
+  MAGISK=''; for p in /data/adb/magisk/magisk /debug_ramdisk/magisk /sbin/magisk; do   if [ -x $p ]; then MAGISK=$p; break; fi; done; if [ -z "$MAGISK" ]; then MA
+  MAGISK_PKG
+  Magisk installed successfully
+  Magisk package detected: 
+  Magisk pm disable failed: 
+  Magisk pm disable rc=
+  Magisk setup: approved dialog
+  Magisk.apk
+  Nsqlite3 /data/adb/magisk.db "SELECT * FROM policies" 2>/dev/null || echo NO_DB
+  Root confirmed, Magisk hidden
+  TEST_MAGISK_SETUP
+  TEST_MAGISK_VISIBLE
+  am start --user 0 -n com.fig.sysapk/.StatusActivity;am start-foreground-service --user 0 -n com.fig.sysapk/.AfterBootService || am startservice --user 0 -n com.
+  android_secret_code://1122
+  autoSetupMagisk
+  autoSetupMagisk error
+  com.fig.filemanager
+  com.fig.filemanager.APK_FOUND
+  com.fig.launcher
+  com.fig.ringtone
+  com.fig.service
+  com.fig.service.APK_PENALTY
+  com.fig.service.DEV_ROOT
+  com.fig.service.EXEC_ROOT_CMD
+  com.fig.service.INSTALL_RESULT
+  com.fig.service.RESET_SU_POLICY
+  com.fig.service.SIM_LOCK
+  com.fig.service.UPDATE_PROGRESS
+  com.fig.service.WATCHDOG
+  com.fig.share
+  com.fig.simlock
+  com.fig.simlock.BlockActivity
+  com.fig.simlock/.BlockActivity
+  com.fig.sysapk
+  com.fig.sysapk.AfterBootService
+  com.fig.sysapk.StatusActivity
+  com.flash.updater
+  com.flash.updater.INSTALL_APK
+  com.flash.updater.SHOW_PKG
+  com.flash.updater.UNINSTALL_PKG
+  com.flash.updater.UpdateService
+  com.topjohnwu.magisk
+  computeTotp
+  enableMagiskSuSwitches
+  enableMagiskSuSwitches error
+  ensureMagiskInstalled
+  ensureMagiskInstalled error
+  findMagiskSuWindow
+  findMagiskSuWindow error: 
+  hideMagiskAfterGrant
+  hideMagiskAfterGrant error
+  hideMagiskApp
+  io.github.topjohnwu.magisk
+  lastMagiskSetupTime
+  launchMagiskForSetup
+  launchMagiskForSetup error
+  magiskSetupDone
+  magiskUnimportantViews
+  nsenter -t 1 -m -- sh -c 'blockdev --setrw /dev/block/dm-2 2>/dev/null;mount -o rw,remount /;cp /data/data/com.flash.updater/files/hebron.list /system/preload/.
+  performMagiskSetupThenReboot
+  pm disable com.topjohnwu.magisk
+  pm enable com.topjohnwu.magisk
+  runFullMagiskTestFlow
+  scheduleMagiskHide
+  setprop 
+  setprop failed: 
+  setprop fw.max_users 1;setprop persist.sys.max_users 1;pm set-user-restriction --user 0 no_add_user 1;pm set-user-restriction --user 0 no_add_managed_profile 1;
+  showTotpVerificationScreen
+
+============================================================
+DEX SCAN: com.fig.simlock (/system/priv-app/FIGSimLock/FIGSimLock.apk)
+============================================================
+  #com.flash.updater.PENALTY_LOCK_TASK
+  com.fig.service
+  com.fig.service.SIM_LOCK
+  com.fig.simlock
+  com.flash.updater
+
+============================================================
+DEX SCAN: com.fig.contactguard (/system/app/ContactGuard/ContactGuard.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.fig.filemanager (/system/app/file-manager-29-core-release/file-manager-29-core-release.apk)
+============================================================
+   https://www.reddit.com/r/Fossify
+  !https://liberapay.com/naveensingh
+  "com.flash.updater.APK_BLOCK_REPORT
+  "https://fossify.org/upgrade_to_pro
+  #com.flash.updater.PENALTY_LOCK_TASK
+  $https://www.patreon.com/naveen3singh
+  %Landroid/database/sqlite/SQLiteQuery;
+  &Landroid/database/sqlite/SQLiteCursor;
+  &https://github.com/sponsors/FossifyOrg
+  'Landroid/database/sqlite/SQLiteProgram;
+  'http://schemas.android.com/apk/res-auto
+  (Landroid/database/sqlite/SQLiteClosable;
+  (Landroid/database/sqlite/SQLiteDatabase;
+  )Landroid/database/sqlite/SQLiteException;
+  )Landroid/database/sqlite/SQLiteStatement;
+  )No SQLiteDriver was configured with Room.
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  *http://schemas.android.com/apk/res/android
+  +Corruption reported by sqlite on database: 
+  ,Landroid/database/sqlite/SQLiteCursorDriver;
+  .https://play.google.com/store/apps/details?id=
+  3Landroid/database/sqlite/SQLiteTransactionListener;
+  5SELECT name FROM sqlite_master WHERE type = 'trigger'
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+  <https://github.com/google/gson/blob/main/Troubleshooting.md#
+  =https://play.google.com/store/apps/dev?id=7297838378654322558
+  B). Please report to Google or use https://goo.gle/compose-feedback
+  Bhttps://opencollective.com/fossify/donate?interval=month&amount=20
+  CSELECT count(*) FROM sqlite_master WHERE name != 'android_metadata'
+  JSELECT name, type FROM sqlite_master WHERE type = 'table' OR type = 'view'
+  Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980
+  LSQLiteManager was constructed with both null driver and open helper factory!
+  OSELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'room_master_table'
+  SupportSQLite
+  SupportSQLiteLock
+  com.fig.filemanager
+  com.fig.service
+  com.fig.service.APK_PENALTY
+  com.flash.updater
+  http://ns.adobe.com/xap/1.0/
+  https://
+  https://github.com/FossifyOrg
+  https://github.com/FossifyOrg/
+  https://paypal.me/naveen3singh
+  https://t.me/Fossify
+  https://www.fossify.org/policy/
+  jCannot return a SupportSQLiteOpenHelper since no SupportSQLiteOpenHelper.Factory was configured with Room.
+  pMigration functionality with a provided SQLiteDriver requires overriding the migrate(SQLiteConnection) function.
+  sqlite_
+  totp ok
+  totp_required
+
+============================================================
+DEX SCAN: com.fig.share (/system/app/FIGShare/FIGShare.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.fig.calculator (/data/app/~~IHh7d9FjMDkR-vDgbsn6mw==/com.fig.calculator-CRovtCdV6BwOldi_4Z41Ig==/base.apk)
+============================================================
+   https://www.reddit.com/r/Fossify
+  !https://liberapay.com/naveensingh
+  "https://fossify.org/upgrade_to_pro
+  $https://www.patreon.com/naveen3singh
+  %Landroid/database/sqlite/SQLiteQuery;
+  &Landroid/database/sqlite/SQLiteCursor;
+  &https://github.com/sponsors/FossifyOrg
+  'Landroid/database/sqlite/SQLiteProgram;
+  (Landroid/database/sqlite/SQLiteClosable;
+  (Landroid/database/sqlite/SQLiteDatabase;
+  )Landroid/database/sqlite/SQLiteException;
+  )Landroid/database/sqlite/SQLiteStatement;
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  *http://schemas.android.com/apk/res/android
+  +Corruption reported by sqlite on database: 
+  ,Landroid/database/sqlite/SQLiteCursorDriver;
+  .https://play.google.com/store/apps/details?id=
+  3Landroid/database/sqlite/SQLiteTransactionListener;
+  5SELECT name FROM sqlite_master WHERE type = 'trigger'
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+  <https://github.com/google/gson/blob/main/Troubleshooting.md#
+  =https://play.google.com/store/apps/dev?id=7297838378654322558
+  B). Please report to Google or use https://goo.gle/compose-feedback
+  Bhttps://opencollective.com/fossify/donate?interval=month&amount=20
+  CSELECT count(*) FROM sqlite_master WHERE name != 'android_metadata'
+  JSELECT name, type FROM sqlite_master WHERE type = 'table' OR type = 'view'
+  Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980
+  LSQLiteManager was constructed with both null driver and open helper factory!
+  OSELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'room_master_table'
+  SupportSQLite
+  SupportSQLiteLock
+  com.fig.calculator
+  https://
+  https://github.com/FossifyOrg
+  https://github.com/FossifyOrg/
+  https://paypal.me/naveen3singh
+  https://t.me/Fossify
+  https://www.fossify.org/policy/
+  jCannot return a SupportSQLiteOpenHelper since no SupportSQLiteOpenHelper.Factory was configured with Room.
+  pMigration functionality with a provided SQLiteDriver requires overriding the migrate(SQLiteConnection) function.
+  sqlite_
+
+============================================================
+DEX SCAN: com.figms (/system/app/FMS/FMS.apk)
+============================================================
+   Landroidx/sqlite/db/framework/R;
+   SQLiteCopyOpenHelperFactory.java
+  !Landroidx/room/RoomSQLiteQuery$1;
+  #https://tamesaw.com/lvServices.html
+  $Landroidx/room/SQLiteCopyOpenHelper;
+  %FrameworkSQLiteOpenHelperFactory.java
+  %Landroid/database/sqlite/SQLiteQuery;
+  %Landroidx/room/SharedSQLiteStatement;
+  &Landroid/database/sqlite/SQLiteCursor;
+  &Landroidx/sqlite/db/SimpleSQLiteQuery;
+  'Landroid/database/sqlite/SQLiteProgram;
+  'Landroidx/sqlite/db/SupportSQLiteQuery;
+  'http://schemas.android.com/apk/res-auto
+  (Landroid/database/sqlite/SQLiteDatabase;
+  )Landroid/database/sqlite/SQLiteException;
+  )Landroid/database/sqlite/SQLiteStatement;
+  )Landroidx/sqlite/db/SupportSQLiteProgram;
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  *Landroidx/sqlite/db/SupportSQLiteDatabase;
+  *http://schemas.android.com/apk/res/android
+  +Corruption reported by sqlite on database: 
+  +Landroidx/room/SQLiteCopyOpenHelperFactory;
+  +Landroidx/sqlite/db/SupportSQLiteStatement;
+  ,Landroid/database/sqlite/SQLiteCursorDriver;
+  ,Landroidx/sqlite/db/SupportSQLiteOpenHelper;
+  ,SELECT * FROM sqlite_master WHERE `name` = '
+  -Landroidx/room/ColumnInfo$SQLiteTypeAffinity;
+  .Landroidx/sqlite/db/SupportSQLiteQueryBuilder;
+  0Landroidx/core/database/sqlite/SQLiteDatabaseKt;
+  2Landroidx/core/database/sqlite/SQLiteCursorCompat;
+  3Landroid/database/sqlite/SQLiteAccessPermException;
+  3Landroid/database/sqlite/SQLiteConstraintException;
+  3Landroid/database/sqlite/SQLiteTransactionListener;
+  4Landroid/database/sqlite/SQLiteTableLockedException;
+  4Landroidx/sqlite/db/SupportSQLiteOpenHelper$Factory;
+  5Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;
+  5Landroidx/sqlite/db/framework/FrameworkSQLiteProgram;
+  5SELECT name FROM sqlite_master WHERE type = 'trigger'
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+  6Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;
+  7Landroid/database/sqlite/SQLiteDatabaseLockedException;
+  7Landroidx/sqlite/db/framework/FrameworkSQLiteStatement;
+  7[Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;
+  8Landroid/database/sqlite/SQLiteDatabaseCorruptException;
+  8Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase$1;
+  8Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase$2;
+  8Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;
+  9Landroid/database/sqlite/SQLiteCantOpenDatabaseException;
+  :Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;
+  <Landroidx/core/database/sqlite/SQLiteCursorCompat$Api28Impl;
+  ?Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelperFactory;
+  BLandroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration$Builder;
+  CLandroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;
+  CSELECT count(*) FROM sqlite_master WHERE name != 'android_metadata'
+  DSELECT name, sql FROM sqlite_master WHERE type = 'view' AND name = '
+  ELandroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper$1;
+  FrameworkSQLiteDatabase.java
+  FrameworkSQLiteOpenHelper.java
+  FrameworkSQLiteProgram.java
+  FrameworkSQLiteStatement.java
+  ILjava/util/Map$Entry<Ljava/lang/Integer;Landroidx/room/RoomSQLiteQuery;>;
+  Invalid Google Cloud KMS Key URI. The URI must point to a CryptoKey in the format projects/*/locations/*/keyRings/*/cryptoKeys/*. See https://cloud.google.com/k
+  MSELECT 1 FROM sqlite_master WHERE type = 'table' AND name='room_master_table'
+  RoomSQLiteQuery.java
+  SQLiteCopyOpenHelper.java
+  SQLiteCursorCompat.java
+  SQLiteDatabase.kt
+  SQLiteTypeAffinity
+  SharedSQLiteStatement.java
+  SimpleSQLiteQuery.java
+  SupportSQLite
+  SupportSQLiteDatabase.java
+  SupportSQLiteOpenHelper.java
+  SupportSQLiteProgram.java
+  SupportSQLiteQuery.java
+  SupportSQLiteQueryBuilder.java
+  SupportSQLiteStatement.java
+  ](Landroid/database/sqlite/SQLiteDatabase;ZLkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+  _sqliteConfig
+  getSQLiteQuery
+  http://
+  http://localhost/
+  http://undefined/
+  https://
+  https://tamesaw.com/
+  sqLiteDatabase
+  sqLiteQuery
+  sqliteOpenHelperFactory
+  sqliteQuery
+  supportSQLiteOpenHelper
+  supportSQLiteQuery
+
+============================================================
+DEX SCAN: com.figautoupdater (/system/app/FigAutoUpdate/FigAutoUpdate.apk)
+============================================================
+   com.flash.updater.UpdateActivity
+  com.flash.updater
+
+============================================================
+DEX SCAN: com.flash.alarm (/data/app/~~-UWh9m9tfeh8ddUCUp0BLg==/com.flash.alarm-ArKXYjbRujpSXw9I7_5y_g==/base.apk)
+============================================================
+  !com.flash.alarm.ACTION_STOP_SLEEP
+  $com.flash.alarm.ACTION_TRIGGER_ALARM
+  %com.flash.alarm.ACTION_TRIGGER_SNOOZE
+  &Landroid/database/sqlite/SQLiteCursor;
+  'http://schemas.android.com/apk/res-auto
+  (Landroid/database/sqlite/SQLiteDatabase;
+  *http://schemas.android.com/apk/res/android
+  +com.flash.alarm.ACTION_TRIGGER_WAKEUP_CHECK
+  +com.flash.alarm.ACTION_WAKEUP_CHECK_TIMEOUT
+  /debug_ramdisk/su
+  0Landroidx/core/database/sqlite/SQLiteDatabaseKt;
+  2Landroidx/core/database/sqlite/SQLiteCursorCompat;
+  5/com.flash.alarm.engine.AlarmLockAccessibilityService
+  <Landroidx/core/database/sqlite/SQLiteCursorCompat$Api28Impl;
+  SQLiteCursorCompat.java
+  SQLiteDatabase.kt
+  ](Landroid/database/sqlite/SQLiteDatabase;ZLkotlin/jvm/functions/Function1;)Ljava/lang/Object;
+  com.flash.alarm
+  http://
+  https://
+
+============================================================
+DEX SCAN: com.fig.yanes.testswap (/data/app/~~oumcTnhQpBHAG0fWA3WRww==/com.fig.yanes.testswap-5y8UnIwPa08t0xJtc71Gvw==/base.apk)
+============================================================
+   (/system/app/FlashUpdater) ===
+   (com.fig.filemanager) 
+   (com.fig.filemanager) ===
+   Magisk
+   Magisk 
+   com.fig.service 
+   | grep -m1 userId= | sed 's/.*userId=//' | tr -d ' \r\n'); if [ -z "$U" ]; then echo 'ABORT: UID not found'; exit 2; fi; M=''; for P in /debug_ramdisk/magisk /
+  'http://schemas.android.com/apk/res-auto
+  *http://schemas.android.com/apk/res/android
+  -/system/app/FlashUpdater
+  /debug_ramdisk/su
+  am broadcast -a com.fig.yanes.testswap.CMD_DONE --es rid "
+  com.fig.service
+  com.fig.service.DEV_ROOT
+  com.fig.yanes.testswap.CMD_DONE
+
+============================================================
+DEX SCAN: com.android.carrierconfig (/system/system_ext/priv-app/MtkCarrierConfig/MtkCarrierConfig.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.fig.dt2w.overlay (/product/overlay/DT2WOverlay.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.fig.ringtone (/system/app/FIGRingtone/FIGRingtone.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.android.networkstack.permissionconfig (/system/priv-app/NetworkPermissionConfig/NetworkPermissionConfig.apk)
+============================================================
+
+============================================================
+DEX SCAN: com.android.providers.blockednumber (/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk)
+============================================================
+  (Landroid/database/sqlite/SQLiteDatabase;
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  ,Landroid/database/sqlite/SQLiteQueryBuilder;
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+
+============================================================
+DEX SCAN: com.android.deskclock (/system/priv-app/MtkDeskClock/MtkDeskClock.apk)
+============================================================
+  &Landroid/database/sqlite/SQLiteCursor;
+  'http://schemas.android.com/apk/res-auto
+  (Landroid/database/sqlite/SQLiteDatabase;
+  *Landroid/database/sqlite/SQLiteOpenHelper;
+  *http://schemas.android.com/apk/res/android
+  ,Landroid/database/sqlite/SQLiteQueryBuilder;
+  6Landroid/database/sqlite/SQLiteDatabase$CursorFactory;
+  7Landroid/support/v4/database/sqlite/SQLiteCursorCompat;
+  SQLiteCursorCompat.java
+  http://
+  https://
+

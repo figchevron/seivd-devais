@@ -1,0 +1,4 @@
+/data/data/com.fig.filemanager:
+total 32
+drwx------   2 u0_a100 u0_a100  4096 2026-07-06 16:59 .
+drwxrwx--x 196 system  system  20480 2026-07-06 17:04 ..

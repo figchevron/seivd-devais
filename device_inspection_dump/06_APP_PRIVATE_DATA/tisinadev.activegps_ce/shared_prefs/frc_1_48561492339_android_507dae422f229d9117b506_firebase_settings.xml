@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="fetch_timeout_in_seconds" value="60" />
+    <int name="last_fetch_status" value="1" />
+    <long name="minimum_fetch_interval_in_seconds" value="3600" />
+</map>

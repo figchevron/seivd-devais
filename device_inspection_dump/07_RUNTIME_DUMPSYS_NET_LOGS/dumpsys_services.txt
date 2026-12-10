@@ -1,0 +1,1338 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{59705d2 u0 com.flash.updater/com.google.firebase.sessions.SessionLifecycleService}
+    intent={act=2081 cmp=com.flash.updater/com.google.firebase.sessions.SessionLifecycleService}
+    packageName=com.flash.updater
+    processName=com.flash.updater
+    baseDir=/data/app/~~FeOUo_12-S7WCC1jQJKTrA==/com.flash.updater-tTSjA_PAKeFyuif7cv9lPQ==/base.apk
+    dataDir=/data/user/0/com.flash.updater
+    app=ProcessRecord{103ebd 2081:com.flash.updater/u0a66}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.flash.updater
+    createTime=-7m56s159ms startingBgTimeout=--
+    lastActivity=-7m56s159ms restartTime=-7m56s159ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{32aa18a CREATE}:
+      intent={act=2081 cmp=com.flash.updater/com.google.firebase.sessions.SessionLifecycleService}
+      binder=android.os.BinderProxy@11b03fb
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{2d95c18 ProcessRecord{103ebd 2081:com.flash.updater/u0a66}}
+        Per-process Connections:
+          ConnectionRecord{426b85d u0 CR IMP com.flash.updater/com.google.firebase.sessions.SessionLifecycleService:@c30c234}
+    All Connections:
+      ConnectionRecord{426b85d u0 CR IMP com.flash.updater/com.google.firebase.sessions.SessionLifecycleService:@c30c234}
+
+  * ServiceRecord{2711cab u0 com.fig.service/.SettingsRedirectService}
+    intent={cmp=com.fig.service/.SettingsRedirectService}
+    packageName=com.fig.service
+    processName=com.fig.service
+    permission=android.permission.BIND_ACCESSIBILITY_SERVICE
+    baseDir=/data/app/~~Fb4zJX7CogiFvN5geTO5-w==/com.fig.service-CNkzWTItS8ZjhS2CYybSbw==/base.apk
+    dataDir=/data/user/0/com.fig.service
+    app=ProcessRecord{a7c46ac 2329:com.fig.service/u0a52}
+    hasBindingWhitelistingBgActivityStarts=true
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-7m55s766ms startingBgTimeout=--
+    lastActivity=-7m55s765ms restartTime=-7m55s765ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{32bb671 CREATE}:
+      intent={cmp=com.fig.service/.SettingsRedirectService}
+      binder=android.os.BinderProxy@7994c56
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{20be4d7 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{9fbeefa u0 CR FGSA CAPS com.fig.service/.SettingsRedirectService:@fe66d25}
+    All Connections:
+      ConnectionRecord{9fbeefa u0 CR FGSA CAPS com.fig.service/.SettingsRedirectService:@fe66d25}
+
+  * ServiceRecord{107040e u0 com.flash.updater/.PushKeepAliveService}
+    intent={cmp=com.flash.updater/.PushKeepAliveService}
+    packageName=com.flash.updater
+    processName=com.flash.updater
+    baseDir=/data/app/~~FeOUo_12-S7WCC1jQJKTrA==/com.flash.updater-tTSjA_PAKeFyuif7cv9lPQ==/base.apk
+    dataDir=/data/user/0/com.flash.updater
+    app=ProcessRecord{103ebd 2081:com.flash.updater/u0a66}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=1
+    recentCallingPackage=com.flash.updater
+    isForeground=true foregroundId=9001 foregroundNoti=Notification(channel=flash_fg_silent_v3 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x16a color=0x00000000 category=service vis=SECRET)
+    createTime=-7m57s73ms startingBgTimeout=--
+    lastActivity=-4m53s455ms restartTime=-7m57s70ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=7
+
+  * ServiceRecord{3cba852 u0 com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+    intent={cmp=com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+    packageName=com.android.providers.media.module
+    processName=com.android.providers.media.module
+    permission=android.permission.BIND_EXTERNAL_STORAGE_SERVICE
+    baseDir=/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk
+    dataDir=/data/user/0/com.android.providers.media.module
+    app=ProcessRecord{9f56c2e 2223:com.android.providers.media.module/u0a130}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-7m56s779ms startingBgTimeout=--
+    lastActivity=-7m56s477ms restartTime=-7m56s477ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{41421c4 CREATE}:
+      intent={cmp=com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+      binder=android.os.BinderProxy@7448ad
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{275d7e2 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{5d78ea9 u0 CR IMP com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl:@991230}
+    All Connections:
+      ConnectionRecord{5d78ea9 u0 CR IMP com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl:@991230}
+
+  * ServiceRecord{cd086d5 u0 android.ext.services/.notification.Assistant}
+    intent={act=android.service.notification.NotificationAssistantService cmp=android.ext.services/.notification.Assistant}
+    packageName=android.ext.services
+    processName=android.ext.services
+    permission=android.permission.BIND_NOTIFICATION_ASSISTANT_SERVICE
+    baseDir=/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk
+    dataDir=/data/user_de/0/android.ext.services
+    app=ProcessRecord{28318c0 1600:android.ext.services/u0a129}
+    whitelistManager=true
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-7m54s868ms startingBgTimeout=--
+    lastActivity=-7m54s862ms restartTime=-7m54s862ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{ebff773 CREATE}:
+      intent={act=android.service.notification.NotificationAssistantService cmp=android.ext.services/.notification.Assistant}
+      binder=android.os.BinderProxy@b139630
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{839c2a9 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{c6f5f8c u0 CR FGS android.ext.services/.notification.Assistant:@549dcbf}
+    All Connections:
+      ConnectionRecord{c6f5f8c u0 CR FGS android.ext.services/.notification.Assistant:@549dcbf}
+
+  * ServiceRecord{1b1a172 u0 com.mediatek.location.mtknlp/.NlpLocationService}
+    intent={act=com.android.location.service.v3.NetworkLocationProvider cmp=com.mediatek.location.mtknlp/.NlpLocationService}
+    packageName=com.mediatek.location.mtknlp
+    processName=system
+    permission=android.permission.WRITE_SECURE_SETTINGS
+    baseDir=/system/app/MtkNlp/MtkNlp.apk
+    dataDir=/data/user/0/com.mediatek.location.mtknlp
+    app=ProcessRecord{ce4a8d7 1031:system/1000}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-7m55s358ms startingBgTimeout=--
+    lastActivity=-7m55s334ms restartTime=-7m55s357ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{19d902e CREATE}:
+      intent={act=com.android.location.service.v3.NetworkLocationProvider cmp=com.mediatek.location.mtknlp/.NlpLocationService}
+      binder=com.android.location.provider.LocationProviderBase$Service@39897cf
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{f53e55c ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{e21fe7d u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@2d2ccd4}
+    * IntentBindRecord{7c2e065 CREATE}:
+      intent={act=com.android.location.service.GeocodeProvider cmp=com.mediatek.location.mtknlp/.NlpLocationService}
+      binder=com.android.location.provider.GeocodeProvider$1@176813a
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{7b0e1eb ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{4a80b96 u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@8cceab1}
+    All Connections:
+      ConnectionRecord{e21fe7d u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@2d2ccd4}
+      ConnectionRecord{4a80b96 u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@8cceab1}
+
+  * ServiceRecord{369838b u0 com.mediatek.location.lppe.main/.LPPeServiceWrapper}
+    intent={cmp=com.mediatek.location.lppe.main/.LPPeServiceWrapper}
+    packageName=com.mediatek.location.lppe.main
+    processName=system
+    baseDir=/system/priv-app/LPPeService/LPPeService.apk
+    dataDir=/data/user/0/com.mediatek.location.lppe.main
+    app=ProcessRecord{ce4a8d7 1031:system/1000}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.mediatek.location.lppe.main
+    createTime=-7m47s747ms startingBgTimeout=--
+    lastActivity=-7m47s745ms restartTime=-7m47s745ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{738c34 u0 com.android.systemui/.keyguard.KeyguardService}
+    intent={cmp=com.android.systemui/.keyguard.KeyguardService}
+    packageName=com.android.systemui
+    processName=com.android.systemui
+    baseDir=/system/system_ext/priv-app/MtkSystemUI/MtkSystemUI.apk
+    dataDir=/data/user_de/0/com.android.systemui
+    app=ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s380ms startingBgTimeout=--
+    lastActivity=-8m3s380ms restartTime=-8m3s380ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{1e7fb48 CREATE}:
+      intent={flg=0x100 cmp=com.android.systemui/.keyguard.KeyguardService}
+      binder=android.os.BinderProxy@61de1
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{cbb7706 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{555b307 u0 CR com.android.systemui/.keyguard.KeyguardService:@4adb546}
+    All Connections:
+      ConnectionRecord{555b307 u0 CR com.android.systemui/.keyguard.KeyguardService:@4adb546}
+
+  * ServiceRecord{d6def2f u0 com.android.bluetooth/.btservice.AdapterService}
+    intent={act=android.bluetooth.IBluetooth cmp=com.android.bluetooth/.btservice.AdapterService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s688ms startingBgTimeout=--
+    lastActivity=-8m3s443ms restartTime=-8m3s443ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{eb9b1c7 CREATE}:
+      intent={act=android.bluetooth.IBluetooth cmp=com.android.bluetooth/.btservice.AdapterService}
+      binder=android.os.BinderProxy@2583f4
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{e5b71d ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{f112fc6 u0 CR IMP com.android.bluetooth/.btservice.AdapterService:@f3041a1}
+    All Connections:
+      ConnectionRecord{f112fc6 u0 CR IMP com.android.bluetooth/.btservice.AdapterService:@f3041a1}
+
+  * ServiceRecord{74aa22 u0 com.android.systemui/.ImageWallpaper}
+    intent={act=android.service.wallpaper.WallpaperService cmp=com.android.systemui/.ImageWallpaper}
+    packageName=com.android.systemui
+    processName=com.android.systemui
+    permission=android.permission.BIND_WALLPAPER
+    baseDir=/system/system_ext/priv-app/MtkSystemUI/MtkSystemUI.apk
+    dataDir=/data/user_de/0/com.android.systemui
+    app=ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s548ms startingBgTimeout=--
+    lastActivity=-8m3s139ms restartTime=-8m3s390ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{d07fd92 CREATE}:
+      intent={act=android.service.wallpaper.WallpaperService cmp=com.android.systemui/.ImageWallpaper}
+      binder=android.os.BinderProxy@c95a363
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{510eb60 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{4addbb3 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@c17a522}
+          ConnectionRecord{6710944 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@4b5ba57}
+    All Connections:
+      ConnectionRecord{6710944 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@4b5ba57}
+      ConnectionRecord{4addbb3 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@c17a522}
+
+  * ServiceRecord{aa7b699 u0 com.fig.contactguard/.ContactGuardService}
+    intent={cmp=com.fig.contactguard/.ContactGuardService}
+    packageName=com.fig.contactguard
+    processName=com.fig.contactguard
+    baseDir=/system/app/ContactGuard/ContactGuard.apk
+    dataDir=/data/user/0/com.fig.contactguard
+    app=ProcessRecord{7921f3 3637:com.fig.contactguard/u0a91}
+    allowWhileInUsePermissionInFgs=false
+    startForegroundCount=1
+    recentCallingPackage=com.fig.contactguard
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=contact_guard shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x40 color=0x00000000 vis=PRIVATE)
+    createTime=-7m7s885ms startingBgTimeout=--
+    lastActivity=-7m7s884ms restartTime=-7m7s884ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{64f0479 u0 com.android.phone/com.mediatek.internal.telephony.dataconnection.MtkQualifiedNetworksService}
+    intent={act=android.telephony.data.QualifiedNetworksService pkg=com.android.phone}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.BIND_TELEPHONY_QUALIFIED_NETWORKS_SERVICE
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s377ms startingBgTimeout=--
+    lastActivity=-8m0s377ms restartTime=-8m0s377ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{c2ba819 CREATE}:
+      intent={act=android.telephony.data.QualifiedNetworksService pkg=com.android.phone}
+      binder=android.os.BinderProxy@82460de
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{6b512bf ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{c307d40 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.MtkQualifiedNetworksService:@1d2d0c3}
+    All Connections:
+      ConnectionRecord{c307d40 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.MtkQualifiedNetworksService:@1d2d0c3}
+
+  * ServiceRecord{3402d6c u0 com.android.phone/com.android.internal.telephony.CellularNetworkService}
+    intent={act=android.telephony.NetworkService pkg=com.android.phone}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.BIND_TELEPHONY_NETWORK_SERVICE
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s364ms startingBgTimeout=--
+    lastActivity=-8m0s364ms restartTime=-8m0s364ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{5895d8c CREATE}:
+      intent={act=android.telephony.NetworkService pkg=com.android.phone}
+      binder=android.os.BinderProxy@c45acd5
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{611acea ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{987b61f u0 CR com.android.phone/com.android.internal.telephony.CellularNetworkService:@197f5be}
+    All Connections:
+      ConnectionRecord{987b61f u0 CR com.android.phone/com.android.internal.telephony.CellularNetworkService:@197f5be}
+
+  * ServiceRecord{c1ac77a u0 com.android.bluetooth/.gatt.GattService}
+    intent={cmp=com.android.bluetooth/.gatt.GattService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.bluetooth
+    createTime=-8m1s420ms startingBgTimeout=--
+    lastActivity=-8m1s95ms restartTime=-8m1s420ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{f321bdb CREATE}:
+      intent={act=android.bluetooth.IBluetoothGatt cmp=com.android.bluetooth/.gatt.GattService}
+      binder=android.os.BinderProxy@334c678
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{ac14151 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{fdf97cd u0 CR IMP com.android.bluetooth/.gatt.GattService:@f3041a1}
+    All Connections:
+      ConnectionRecord{fdf97cd u0 CR IMP com.android.bluetooth/.gatt.GattService:@f3041a1}
+
+  * ServiceRecord{2134e77 u0 com.android.bluetooth/.sap.SapService}
+    intent={act=android.bluetooth.IBluetoothSap cmp=com.android.bluetooth/.sap.SapService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s231ms startingBgTimeout=--
+    lastActivity=-8m0s977ms restartTime=-8m0s977ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{bd5adb6}:
+      intent={act=android.bluetooth.IBluetoothSap cmp=com.android.bluetooth/.sap.SapService}
+      binder=android.os.BinderProxy@5ac9ab7
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{22bd224 ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{afecd8c u0 com.android.bluetooth/.sap.SapService:@bda42bf}
+      * Client AppBindRecord{287a18d ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{c05c005 u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+          ConnectionRecord{ee428ab u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+    All Connections:
+      ConnectionRecord{c05c005 u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+      ConnectionRecord{ee428ab u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+      ConnectionRecord{afecd8c u0 com.android.bluetooth/.sap.SapService:@bda42bf}
+
+  * ServiceRecord{ae25a6b u0 com.mediatek.smartratswitch.service/.SmartRatSwitchService}
+    intent={cmp=com.mediatek.smartratswitch.service/.SmartRatSwitchService}
+    packageName=com.mediatek.smartratswitch.service
+    processName=com.mediatek.smartratswitch
+    baseDir=/system/priv-app/SmartRatSwitch/SmartRatSwitch.apk
+    dataDir=/data/user/0/com.mediatek.smartratswitch.service
+    app=ProcessRecord{1cef064 1409:com.mediatek.smartratswitch/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.mediatek.smartratswitch.service
+    createTime=-7m7s398ms startingBgTimeout=--
+    lastActivity=-7m7s397ms restartTime=-7m7s397ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{419535a u0 com.android.bluetooth/.pbap.BluetoothPbapService}
+    intent={act=android.bluetooth.IBluetoothPbap cmp=com.android.bluetooth/.pbap.BluetoothPbapService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    permission=android.permission.BLUETOOTH_PRIVILEGED
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s239ms startingBgTimeout=--
+    lastActivity=-8m0s968ms restartTime=-8m0s968ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{706ef42}:
+      intent={act=android.bluetooth.IBluetoothPbap cmp=com.android.bluetooth/.pbap.BluetoothPbapService}
+      binder=android.os.BinderProxy@9e62b53
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{d65ec90 ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{da15819 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@10f5b60}
+      * Client AppBindRecord{9d9c989 ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{322554e u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+          ConnectionRecord{79704d9 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+    All Connections:
+      ConnectionRecord{da15819 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@10f5b60}
+      ConnectionRecord{322554e u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+      ConnectionRecord{79704d9 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+
+  * ServiceRecord{1c6cd2b u0 com.android.networkstack/com.android.server.NetworkStackService}
+    intent={act=android.net.INetworkStackConnector cmp=com.android.networkstack/com.android.server.NetworkStackService}
+    packageName=com.android.networkstack
+    processName=com.android.networkstack.process
+    permission=android.permission.MAINLINE_NETWORK_STACK
+    baseDir=/system/priv-app/NetworkStack/NetworkStack.apk
+    dataDir=/data/user_de/0/com.android.networkstack
+    app=ProcessRecord{28e369d 1345:com.android.networkstack.process/1073}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s10ms startingBgTimeout=--
+    lastActivity=-8m2s943ms restartTime=-8m2s943ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{618bd8e CREATE}:
+      intent={act=android.net.INetworkStackConnector cmp=com.android.networkstack/com.android.server.NetworkStackService}
+      binder=android.os.BinderProxy@c1e29af
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{5e541bc ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{82a5174 u0 CR IMP com.android.networkstack/com.android.server.NetworkStackService:@2c34547}
+    All Connections:
+      ConnectionRecord{82a5174 u0 CR IMP com.android.networkstack/com.android.server.NetworkStackService:@2c34547}
+
+  * ServiceRecord{105ddcf u0 com.flash.updater/.UpdateService}
+    intent={cmp=com.flash.updater/.UpdateService}
+    packageName=com.flash.updater
+    processName=com.flash.updater
+    baseDir=/data/app/~~FeOUo_12-S7WCC1jQJKTrA==/com.flash.updater-tTSjA_PAKeFyuif7cv9lPQ==/base.apk
+    dataDir=/data/user/0/com.flash.updater
+    app=ProcessRecord{103ebd 2081:com.flash.updater/u0a66}
+    allowWhileInUsePermissionInFgs=false
+    startForegroundCount=1
+    recentCallingPackage=com.fig.service
+    isForeground=true foregroundId=9001 foregroundNoti=Notification(channel=flash_fg_silent_v3 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x16a color=0x00000000 category=service vis=SECRET)
+    createTime=-4m53s480ms startingBgTimeout=--
+    lastActivity=-1m53s472ms restartTime=-4m53s479ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=2
+
+  * ServiceRecord{79a4ffa u0 com.android.bluetooth/.a2dp.A2dpService}
+    intent={act=android.bluetooth.IBluetoothA2dp cmp=com.android.bluetooth/.a2dp.A2dpService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s683ms startingBgTimeout=--
+    lastActivity=-8m1s10ms restartTime=-8m1s10ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{c7545}:
+      intent={act=android.bluetooth.IBluetoothA2dp cmp=com.android.bluetooth/.a2dp.A2dpService}
+      binder=android.os.BinderProxy@967249a
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{72db1cb ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{be2f8ad u0 com.android.bluetooth/.a2dp.A2dpService:@24f91c4}
+      * Client AppBindRecord{8a2bda8 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{43fbc4c u0 com.android.bluetooth/.a2dp.A2dpService:@662b47f}
+          ConnectionRecord{656d684 u0 com.android.bluetooth/.a2dp.A2dpService:@1097497}
+          ConnectionRecord{df3896c u0 com.android.bluetooth/.a2dp.A2dpService:@3bf021f}
+      * Client AppBindRecord{b0420c1 ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{2035fb4 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+          ConnectionRecord{b112952 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+    All Connections:
+      ConnectionRecord{656d684 u0 com.android.bluetooth/.a2dp.A2dpService:@1097497}
+      ConnectionRecord{be2f8ad u0 com.android.bluetooth/.a2dp.A2dpService:@24f91c4}
+      ConnectionRecord{b112952 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+      ConnectionRecord{2035fb4 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+      ConnectionRecord{df3896c u0 com.android.bluetooth/.a2dp.A2dpService:@3bf021f}
+      ConnectionRecord{43fbc4c u0 com.android.bluetooth/.a2dp.A2dpService:@662b47f}
+
+  * ServiceRecord{1ae86d2 u0 com.android.cellbroadcastservice/.DefaultCellBroadcastService}
+    intent={act=android.telephony.CellBroadcastService pkg=com.android.cellbroadcastservice}
+    packageName=com.android.cellbroadcastservice
+    processName=com.android.networkstack.process
+    permission=android.permission.BIND_CELL_BROADCAST_SERVICE
+    baseDir=/apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule/CellBroadcastServiceModule.apk
+    dataDir=/data/user_de/0/com.android.cellbroadcastservice
+    app=ProcessRecord{28e369d 1345:com.android.networkstack.process/1073}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m1s116ms startingBgTimeout=--
+    lastActivity=-8m1s104ms restartTime=-8m1s116ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{902f066 CREATE}:
+      intent={act=android.telephony.CellBroadcastService pkg=com.android.cellbroadcastservice}
+      binder=android.os.BinderProxy@639fa7
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{73a0c54 ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{5d79d5d u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+          ConnectionRecord{631d41b u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+    All Connections:
+      ConnectionRecord{5d79d5d u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+      ConnectionRecord{631d41b u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+
+  * ServiceRecord{f925270 u0 com.android.systemui/.SystemUIService}
+    intent={cmp=com.android.systemui/.SystemUIService}
+    packageName=com.android.systemui
+    processName=com.android.systemui
+    baseDir=/system/system_ext/priv-app/MtkSystemUI/MtkSystemUI.apk
+    dataDir=/data/user_de/0/com.android.systemui
+    app=ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s388ms startingBgTimeout=--
+    lastActivity=-8m3s387ms restartTime=-8m3s387ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{db4aa0e u0 com.android.se/.SecureElementService}
+    intent={cmp=com.android.se/.SecureElementService}
+    packageName=com.android.se
+    processName=com.android.se
+    baseDir=/system/app/SecureElement/SecureElement.apk
+    dataDir=/data/user/0/com.android.se
+    app=ProcessRecord{8bcaed0 1467:com.android.se/1068}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.se
+    createTime=-8m1s705ms startingBgTimeout=--
+    lastActivity=-7m55s364ms restartTime=-8m1s704ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{7107fd CREATE}:
+      intent={act=android.se.omapi.ISecureElementService cmp=com.android.se/.SecureElementService}
+      binder=android.os.BinderProxy@b3dacf2
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{9208f43 ProcessRecord{4637311 2296:com.android.nfc/1027}}
+        Per-process Connections:
+          ConnectionRecord{8dd1227 u0 CR com.android.se/.SecureElementService:@b889ce6}
+    All Connections:
+      ConnectionRecord{8dd1227 u0 CR com.android.se/.SecureElementService:@b889ce6}
+
+  * ServiceRecord{5f28f9a u0 com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=com.ichi2.ankiFree
+    processName=com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/product/app/webview/webview.apk
+    dataDir=/data/user/0/com.android.webview
+    app=ProcessRecord{f78b6cf 4047:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a151i0}
+    isolatedProc=ProcessRecord{f78b6cf 4047:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a151i0}
+    allowWhileInUsePermissionInFgs=false
+    startForegroundCount=0
+    recentCallingPackage=com.ichi2.ankiFree
+    createTime=-6m28s851ms startingBgTimeout=--
+    lastActivity=-6m28s749ms restartTime=-6m28s749ms createdFromFg=false
+    Bindings:
+    * IntentBindRecord{f5599c0 CREATE}:
+      intent={cmp=com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@6cb26f9
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{7f5a63e ProcessRecord{e6617d4 3987:com.ichi2.ankiFree/u0a151}}
+        Per-process Connections:
+          ConnectionRecord{47ecb2e u0 CR com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@f3f09a9}
+          ConnectionRecord{7559765 u0 CR WPRI com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@133185c}
+    All Connections:
+      ConnectionRecord{7559765 u0 CR WPRI com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@133185c}
+      ConnectionRecord{47ecb2e u0 CR com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@f3f09a9}
+
+  * ServiceRecord{b5e40aa u0 com.baidu.map.location/.BaiduNetworkLocationService}
+    intent={act=com.android.location.service.v3.NetworkLocationProvider cmp=com.baidu.map.location/.BaiduNetworkLocationService}
+    packageName=com.baidu.map.location
+    processName=com.baidu.map.location
+    baseDir=/system/priv-app/Baidu_Location/Baidu_Location.apk
+    dataDir=/data/user/0/com.baidu.map.location
+    app=ProcessRecord{92c428d 2738:com.baidu.map.location/u0a61}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.mediatek.location.mtknlp
+    createTime=-7m54s203ms startingBgTimeout=--
+    lastActivity=-7m53s988ms restartTime=-7m53s988ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{e32dc9f CREATE}:
+      intent={act=com.android.location.service.GeocodeProvider cmp=com.baidu.map.location/.BaiduNetworkLocationService}
+      binder=android.os.BinderProxy@cda91ec
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{a0e39b5 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{465dacb u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@f32519a}
+    * IntentBindRecord{4a1e84a CREATE}:
+      intent={act=com.android.location.service.v3.NetworkLocationProvider cmp=com.baidu.map.location/.BaiduNetworkLocationService}
+      binder=android.os.BinderProxy@f2a3bb
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{2d4e0d8 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{9ea5724 u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@4ee13b7}
+    All Connections:
+      ConnectionRecord{9ea5724 u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@4ee13b7}
+      ConnectionRecord{465dacb u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@f32519a}
+
+  * ServiceRecord{2cc150 u0 com.android.bluetooth/.hid.HidDeviceService}
+    intent={act=android.bluetooth.IBluetoothHidDevice cmp=com.android.bluetooth/.hid.HidDeviceService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s252ms startingBgTimeout=--
+    lastActivity=-8m0s974ms restartTime=-8m0s974ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{35bc31}:
+      intent={act=android.bluetooth.IBluetoothHidDevice cmp=com.android.bluetooth/.hid.HidDeviceService}
+      binder=android.os.BinderProxy@51e3f16
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{61dc097 ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{135cde1 u0 com.android.bluetooth/.hid.HidDeviceService:@486b48}
+      * Client AppBindRecord{7233284 ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{1baa487 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+          ConnectionRecord{b754811 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+    All Connections:
+      ConnectionRecord{135cde1 u0 com.android.bluetooth/.hid.HidDeviceService:@486b48}
+      ConnectionRecord{b754811 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+      ConnectionRecord{1baa487 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+
+  * ServiceRecord{62bea55 u0 com.android.server.telecom/.components.BluetoothPhoneService}
+    intent={cmp=com.android.server.telecom/.components.BluetoothPhoneService}
+    packageName=com.android.server.telecom
+    processName=system
+    baseDir=/system/priv-app/MtkTelecom/MtkTelecom.apk
+    dataDir=/data/user_de/0/com.android.server.telecom
+    app=ProcessRecord{ce4a8d7 1031:system/1000}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.server.telecom
+    createTime=-8m1s513ms startingBgTimeout=--
+    lastActivity=-8m1s512ms restartTime=-8m1s512ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{978ea6d}:
+      intent={act=android.bluetooth.IBluetoothHeadsetPhone cmp=com.android.server.telecom/.components.BluetoothPhoneService}
+      binder=com.android.server.telecom.BluetoothPhoneServiceImpl$1@d3736a2
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{673cf33 ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}}
+        Per-process Connections:
+          ConnectionRecord{e27f587 u0 com.android.server.telecom/.components.BluetoothPhoneService:@12d71c6}
+    All Connections:
+      ConnectionRecord{e27f587 u0 com.android.server.telecom/.components.BluetoothPhoneService:@12d71c6}
+
+  * ServiceRecord{1bc31ad u0 com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService}
+    intent={act=android.telephony.data.DataService cmp=com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.BIND_TELEPHONY_DATA_SERVICE
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s47ms startingBgTimeout=--
+    lastActivity=-8m0s46ms restartTime=-8m0s46ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{ce2f2f0 CREATE}:
+      intent={act=android.telephony.data.DataService cmp=com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService}
+      binder=android.os.BinderProxy@846c069
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{ef61aee ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{9560ec4 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService:@e9d65d7}
+    All Connections:
+      ConnectionRecord{9560ec4 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService:@e9d65d7}
+
+  * ServiceRecord{46eaa7d u0 com.android.systemui/.dump.SystemUIAuxiliaryDumpService}
+    intent={cmp=com.android.systemui/.dump.SystemUIAuxiliaryDumpService}
+    packageName=com.android.systemui
+    processName=com.android.systemui
+    permission=com.android.systemui.permission.SELF
+    baseDir=/system/system_ext/priv-app/MtkSystemUI/MtkSystemUI.apk
+    dataDir=/data/user_de/0/com.android.systemui
+    app=ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m0s690ms startingBgTimeout=--
+    lastActivity=-8m0s689ms restartTime=-8m0s689ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{e6aa588 u0 com.android.networkstack.tethering/.TetheringService}
+    intent={act=android.net.ITetheringConnector cmp=com.android.networkstack.tethering/.TetheringService}
+    packageName=com.android.networkstack.tethering
+    processName=com.android.networkstack.process
+    permission=android.permission.MAINLINE_NETWORK_STACK
+    baseDir=/apex/com.android.tethering/priv-app/Tethering/Tethering.apk
+    dataDir=/data/user_de/0/com.android.networkstack.tethering
+    app=ProcessRecord{28e369d 1345:com.android.networkstack.process/1073}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m2s997ms startingBgTimeout=--
+    lastActivity=-8m2s941ms restartTime=-8m2s941ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{d122b8f CREATE}:
+      intent={act=android.net.ITetheringConnector cmp=com.android.networkstack.tethering/.TetheringService}
+      binder=android.os.BinderProxy@99c4e1c
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{d01fa25 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{3281bf8 u0 CR IMP com.android.networkstack.tethering/.TetheringService:@32f575b}
+    All Connections:
+      ConnectionRecord{3281bf8 u0 CR IMP com.android.networkstack.tethering/.TetheringService:@32f575b}
+
+  * ServiceRecord{781030d u0 com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+    intent={act=android.view.InputMethod cmp=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+    packageName=com.google.android.inputmethod.latin
+    processName=com.google.android.inputmethod.latin
+    permission=android.permission.BIND_INPUT_METHOD
+    baseDir=/system/app/Gboard/Gboard.apk
+    dataDir=/data/user/0/com.google.android.inputmethod.latin
+    app=ProcessRecord{e333235 2134:com.google.android.inputmethod.latin/u0a101}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-2m20s134ms startingBgTimeout=--
+    lastActivity=-2m20s134ms restartTime=-2m20s134ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{1acf7fa CREATE}:
+      intent={act=android.view.InputMethod cmp=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+      binder=android.os.BinderProxy@f8ff1ab
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{12e3008 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{a8fc9a4 u0 CR !FG IMPB !VIS com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:@4cfc037}
+    All Connections:
+      ConnectionRecord{a8fc9a4 u0 CR !FG IMPB !VIS com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:@4cfc037}
+
+  * ServiceRecord{8e648cd u0 com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService}
+    intent={act=android.telephony.data.DataService pkg=com.android.phone}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.BIND_TELEPHONY_DATA_SERVICE
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s161ms startingBgTimeout=--
+    lastActivity=-8m0s161ms restartTime=-8m0s161ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{17d13a1 CREATE}:
+      intent={act=android.telephony.data.DataService pkg=com.android.phone}
+      binder=android.os.BinderProxy@dc299c6
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{bd9fd87 ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{64b8e64 u0 CR com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService:@2409ff7}
+    All Connections:
+      ConnectionRecord{64b8e64 u0 CR com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService:@2409ff7}
+
+  * ServiceRecord{17bf8b7 u0 com.android.server.telecom/.components.TelecomService}
+    intent={act=com.android.ITelecomService cmp=com.android.server.telecom/.components.TelecomService}
+    packageName=com.android.server.telecom
+    processName=system
+    baseDir=/system/priv-app/MtkTelecom/MtkTelecom.apk
+    dataDir=/data/user_de/0/com.android.server.telecom
+    app=ProcessRecord{ce4a8d7 1031:system/1000}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s717ms startingBgTimeout=--
+    lastActivity=-8m3s716ms restartTime=-8m3s716ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{47a44b4 CREATE}:
+      intent={act=com.android.ITelecomService cmp=com.android.server.telecom/.components.TelecomService}
+      binder=com.android.server.telecom.TelecomServiceImpl$1@3648dd
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{93e8c52 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{defc3b6 u0 CR IMP FGS com.android.server.telecom/.components.TelecomService:@73def51}
+    All Connections:
+      ConnectionRecord{defc3b6 u0 CR IMP FGS com.android.server.telecom/.components.TelecomService:@73def51}
+
+  * ServiceRecord{7ceeb23 u0 com.oceanwing.soundcore/.music.service.MusicService}
+    intent={act=android.media.browse.MediaBrowserService cmp=com.oceanwing.soundcore/.music.service.MusicService}
+    packageName=com.oceanwing.soundcore
+    processName=com.oceanwing.soundcore
+    baseDir=/data/app/~~tZl86RYyDuxA8CKRMq-hVQ==/com.oceanwing.soundcore-JKsG3zoRCglhVcovHS5exA==/base.apk
+    dataDir=/data/user/0/com.oceanwing.soundcore
+    app=null
+    allowWhileInUsePermissionInFgs=false
+    startForegroundCount=0
+    recentCallingPackage=com.android.bluetooth
+    createTime=-7m56s65ms startingBgTimeout=--
+    lastActivity=-7m56s65ms restartTime=-- createdFromFg=true
+
+  * ServiceRecord{97d63ea u0 com.fig.service/.FIGBackgroundService}
+    intent={cmp=com.fig.service/.FIGBackgroundService}
+    packageName=com.fig.service
+    processName=com.fig.service
+    baseDir=/data/app/~~Fb4zJX7CogiFvN5geTO5-w==/com.fig.service-CNkzWTItS8ZjhS2CYybSbw==/base.apk
+    dataDir=/data/user/0/com.fig.service
+    app=ProcessRecord{a7c46ac 2329:com.fig.service/u0a52}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=1
+    recentCallingPackage=com.fig.service
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=fig_silent_v3 shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x16a color=0x00000000 category=service vis=SECRET)
+    createTime=-7m55s962ms startingBgTimeout=--
+    lastActivity=-6m30s994ms restartTime=-7m55s959ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=3
+
+  * ServiceRecord{609404a u0 com.android.bluetooth/.hfp.HeadsetService}
+    intent={cmp=com.android.bluetooth/.hfp.HeadsetService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.bluetooth
+    createTime=-8m1s22ms startingBgTimeout=--
+    lastActivity=-8m1s21ms restartTime=-8m1s21ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{ed0f820}:
+      intent={act=android.bluetooth.IBluetoothHeadset cmp=com.android.bluetooth/.hfp.HeadsetService}
+      binder=android.os.BinderProxy@35395d9
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{1151b9e ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{c979dee u0 com.android.bluetooth/.hfp.HeadsetService:@7406f69}
+    All Connections:
+      ConnectionRecord{c979dee u0 com.android.bluetooth/.hfp.HeadsetService:@7406f69}
+
+  * ServiceRecord{5f81f41 u0 com.mediatek.capctrl.service/.MtkCapCtrlService}
+    intent={cmp=com.mediatek.capctrl.service/.MtkCapCtrlService}
+    packageName=com.mediatek.capctrl.service
+    processName=com.android.phone
+    baseDir=/system/priv-app/MtkCapCtrl/MtkCapCtrl.apk
+    dataDir=/data/user/0/com.mediatek.capctrl.service
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.mediatek.capctrl.service
+    createTime=-7m7s792ms startingBgTimeout=--
+    lastActivity=-7m7s792ms restartTime=-7m7s792ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{6ac7a0d u0 com.android.location.fused/.FusedLocationService}
+    intent={act=com.android.location.service.FusedLocationProvider cmp=com.android.location.fused/.FusedLocationService}
+    packageName=com.android.location.fused
+    processName=system
+    permission=android.permission.WRITE_SECURE_SETTINGS
+    baseDir=/system/priv-app/FusedLocation/FusedLocation.apk
+    dataDir=/data/user_de/0/com.android.location.fused
+    app=ProcessRecord{ce4a8d7 1031:system/1000}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m3s163ms startingBgTimeout=--
+    lastActivity=-8m3s163ms restartTime=-8m3s163ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{e9b167f CREATE}:
+      intent={act=com.android.location.service.FusedLocationProvider cmp=com.android.location.fused/.FusedLocationService}
+      binder=com.android.location.provider.LocationProviderBase$Service@e1d764c
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{75eb695 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{bf2bca4 u0 CR !FG !VIS com.android.location.fused/.FusedLocationService:@ea9f37}
+    All Connections:
+      ConnectionRecord{bf2bca4 u0 CR !FG !VIS com.android.location.fused/.FusedLocationService:@ea9f37}
+
+  * ServiceRecord{8419eab u0 com.android.ons/.OpportunisticNetworkService}
+    intent={cmp=com.android.ons/.OpportunisticNetworkService}
+    packageName=com.android.ons
+    processName=com.android.phone
+    baseDir=/system/priv-app/ONS/ONS.apk
+    dataDir=/data/user/0/com.android.ons
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.ons
+    createTime=-7m57s778ms startingBgTimeout=--
+    lastActivity=-7m57s778ms restartTime=-7m57s778ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{326abaa u0 com.android.bluetooth/.map.BluetoothMapService}
+    intent={act=android.bluetooth.IBluetoothMap cmp=com.android.bluetooth/.map.BluetoothMapService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s271ms startingBgTimeout=--
+    lastActivity=-8m0s988ms restartTime=-8m0s988ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{b3353aa}:
+      intent={act=android.bluetooth.IBluetoothMap cmp=com.android.bluetooth/.map.BluetoothMapService}
+      binder=android.os.BinderProxy@7d49b9b
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{1d1ab38 ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{11c7cf u0 com.android.bluetooth/.map.BluetoothMapService:@c7d802e}
+      * Client AppBindRecord{dc12711 ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{8930223 u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+          ConnectionRecord{9f4889e u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+    All Connections:
+      ConnectionRecord{9f4889e u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+      ConnectionRecord{8930223 u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+      ConnectionRecord{11c7cf u0 com.android.bluetooth/.map.BluetoothMapService:@c7d802e}
+
+  * ServiceRecord{ebb3b1b u0 com.android.phone/com.android.services.telephony.sip.components.TelephonySipService}
+    intent={act=android.net.sip.action.START_SIP pkg=com.android.phone}
+    packageName=com.android.phone
+    processName=com.android.phone
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-7m27s902ms startingBgTimeout=--
+    lastActivity=-7m27s901ms restartTime=-7m27s901ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{9c64488 u0 com.android.phone/.TelephonyDebugService}
+    intent={cmp=com.android.phone/.TelephonyDebugService}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.DUMP
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s670ms startingBgTimeout=--
+    lastActivity=-8m0s669ms restartTime=-8m0s669ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{47ee452 u0 com.android.bluetooth/.hid.HidHostService}
+    intent={act=android.bluetooth.IBluetoothHidHost cmp=com.android.bluetooth/.hid.HidHostService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s259ms startingBgTimeout=--
+    lastActivity=-8m1s0ms restartTime=-8m1s0ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{d4b0076}:
+      intent={act=android.bluetooth.IBluetoothHidHost cmp=com.android.bluetooth/.hid.HidHostService}
+      binder=android.os.BinderProxy@4575677
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{c9242e4 ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{265713a u0 com.android.bluetooth/.hid.HidHostService:@c579065}
+      * Client AppBindRecord{b00234d ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{71c90aa u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+          ConnectionRecord{7b17cc6 u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+    All Connections:
+      ConnectionRecord{71c90aa u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+      ConnectionRecord{7b17cc6 u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+      ConnectionRecord{265713a u0 com.android.bluetooth/.hid.HidHostService:@c579065}
+
+  * ServiceRecord{d514910 u0 com.mediatek.ims/.MtkDynamicImsService}
+    intent={act=android.telephony.ims.ImsService cmp=com.mediatek.ims/.MtkDynamicImsService}
+    packageName=com.mediatek.ims
+    processName=com.mediatek.ims
+    permission=android.permission.BIND_IMS_SERVICE
+    baseDir=/system/priv-app/ImsService/ImsService.apk
+    dataDir=/data/user/0/com.mediatek.ims
+    app=ProcessRecord{7280e36 1804:com.mediatek.ims/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-7m59s692ms startingBgTimeout=--
+    lastActivity=-7m59s635ms restartTime=-7m59s635ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{45eae02 CREATE}:
+      intent={act=android.telephony.ims.ImsService cmp=com.mediatek.ims/.MtkDynamicImsService}
+      binder=android.os.BinderProxy@ce0e313
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{4a2a950 ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{d56d3d1 u0 CR IMP FGS com.mediatek.ims/.MtkDynamicImsService:@43312f8}
+    All Connections:
+      ConnectionRecord{d56d3d1 u0 CR IMP FGS com.mediatek.ims/.MtkDynamicImsService:@43312f8}
+
+  * ServiceRecord{27b953b u0 com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService}
+    intent={act=android.telephony.NetworkService cmp=com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService}
+    packageName=com.android.phone
+    processName=com.android.phone
+    permission=android.permission.BIND_TELEPHONY_NETWORK_SERVICE
+    baseDir=/system/priv-app/MtkTeleService/MtkTeleService.apk
+    dataDir=/data/user_de/0/com.android.phone
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.phone
+    createTime=-8m0s358ms startingBgTimeout=--
+    lastActivity=-8m0s357ms restartTime=-8m0s357ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{cb8a749 CREATE}:
+      intent={act=android.telephony.NetworkService cmp=com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService}
+      binder=android.os.BinderProxy@90da84e
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{e6c9d6f ProcessRecord{a79fec9 1475:com.android.phone/1001}}
+        Per-process Connections:
+          ConnectionRecord{ad9afca u0 CR com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService:@db26f35}
+    All Connections:
+      ConnectionRecord{ad9afca u0 CR com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService:@db26f35}
+
+  * ServiceRecord{524a27c u0 com.android.bluetooth/.opp.BluetoothOppService}
+    intent={cmp=com.android.bluetooth/.opp.BluetoothOppService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    permission=android.permission.ACCESS_BLUETOOTH_SHARE
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.bluetooth
+    createTime=-8m0s974ms startingBgTimeout=--
+    lastActivity=-8m0s972ms restartTime=-8m0s972ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+
+  * ServiceRecord{d046323 u0 com.android.bluetooth/.pan.PanService}
+    intent={act=android.bluetooth.IBluetoothPan cmp=com.android.bluetooth/.pan.PanService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.systemui
+    createTime=-8m1s246ms startingBgTimeout=--
+    lastActivity=-8m0s990ms restartTime=-8m0s990ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{f110a7c}:
+      intent={act=android.bluetooth.IBluetoothPan cmp=com.android.bluetooth/.pan.PanService}
+      binder=android.os.BinderProxy@35b6f05
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{c9ffb5a ProcessRecord{1c45635 4460:com.android.settings/1000}}
+        Per-process Connections:
+          ConnectionRecord{ee4ed92 u0 com.android.bluetooth/.pan.PanService:@d60671d}
+      * Client AppBindRecord{4fa18b ProcessRecord{d8bda2d 1221:com.android.systemui/u0a124}}
+        Per-process Connections:
+          ConnectionRecord{22997e4 u0 com.android.bluetooth/.pan.PanService:@112df77}
+          ConnectionRecord{b50c320 u0 com.android.bluetooth/.pan.PanService:@112df77}
+    All Connections:
+      ConnectionRecord{22997e4 u0 com.android.bluetooth/.pan.PanService:@112df77}
+      ConnectionRecord{b50c320 u0 com.android.bluetooth/.pan.PanService:@112df77}
+      ConnectionRecord{ee4ed92 u0 com.android.bluetooth/.pan.PanService:@d60671d}
+
+  * ServiceRecord{e5aa0ee u0 com.mediatek.telephony/.MtkTelephonyAssistService}
+    intent={cmp=com.mediatek.telephony/.MtkTelephonyAssistService}
+    packageName=com.mediatek.telephony
+    processName=com.android.phone
+    baseDir=/system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+    dataDir=/data/user/0/com.mediatek.telephony
+    app=ProcessRecord{a79fec9 1475:com.android.phone/1001}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.mediatek.telephony
+    createTime=-7m58s891ms startingBgTimeout=--
+    lastActivity=-7m7s382ms restartTime=-7m58s891ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=3
+
+  * ServiceRecord{d1bd876 u0 com.android.bluetooth/.avrcp.AvrcpTargetService}
+    intent={cmp=com.android.bluetooth/.avrcp.AvrcpTargetService}
+    packageName=com.android.bluetooth
+    processName=com.android.bluetooth
+    baseDir=/system/app/MtkBluetooth/MtkBluetooth.apk
+    dataDir=/data/user_de/0/com.android.bluetooth
+    app=ProcessRecord{7b8a923 1203:com.android.bluetooth/1002}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=com.android.bluetooth
+    createTime=-8m0s986ms startingBgTimeout=--
+    lastActivity=-8m0s986ms restartTime=-8m0s986ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+
+  * ServiceRecord{4f79809 u0 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl}
+    intent={act=android.service.autofill.InlineSuggestionRenderService cmp=android.ext.services/.autofill.InlineSuggestionRenderServiceImpl}
+    packageName=android.ext.services
+    processName=android.ext.services
+    permission=android.permission.BIND_INLINE_SUGGESTION_RENDER_SERVICE
+    baseDir=/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk
+    dataDir=/data/user_de/0/android.ext.services
+    app=ProcessRecord{28318c0 1600:android.ext.services/u0a129}
+    allowWhileInUsePermissionInFgs=true
+    startForegroundCount=0
+    recentCallingPackage=android
+    createTime=-8m2s607ms startingBgTimeout=--
+    lastActivity=-6m11s110ms restartTime=-8m1s714ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{1a25268 CREATE}:
+      intent={act=android.service.autofill.InlineSuggestionRenderService cmp=android.ext.services/.autofill.InlineSuggestionRenderServiceImpl}
+      binder=android.os.BinderProxy@ba8f681
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{ad27326 ProcessRecord{ce4a8d7 1031:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{2ca4dc5 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@5092c3c}
+          ConnectionRecord{4a8aa43 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@bb953f2}
+          ConnectionRecord{7399779 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@8ad7c40}
+          ConnectionRecord{b42c672 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@e5c977d}
+          ConnectionRecord{b478fcf u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@f4d682e}
+          ConnectionRecord{cc1a94b u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@c7a4a1a}
+          ConnectionRecord{cc8d33a u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@2833a65}
+          ConnectionRecord{de2ede6 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@697a441}
+          ConnectionRecord{f7217e1 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@fff9d48}
+    All Connections:
+      ConnectionRecord{cc8d33a u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@2833a65}
+      ConnectionRecord{2ca4dc5 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@5092c3c}
+      ConnectionRecord{de2ede6 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@697a441}
+      ConnectionRecord{7399779 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@8ad7c40}
+      ConnectionRecord{4a8aa43 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@bb953f2}
+      ConnectionRecord{cc1a94b u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@c7a4a1a}
+      ConnectionRecord{b42c672 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@e5c977d}
+      ConnectionRecord{b478fcf u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@f4d682e}
+      ConnectionRecord{f7217e1 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@fff9d48}
+
+  Connection bindings to services:
+  * ConnectionRecord{135cde1 u0 com.android.bluetooth/.hid.HidDeviceService:@486b48}
+    binding=AppBindRecord{61dc097 com.android.bluetooth/.hid.HidDeviceService:com.android.settings}
+    conn=android.os.BinderProxy@486b48 flags=0x0
+  * ConnectionRecord{5d78ea9 u0 CR IMP com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl:@991230}
+    binding=AppBindRecord{275d7e2 com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@991230 flags=0x41
+  * ConnectionRecord{bf2bca4 u0 CR !FG !VIS com.android.location.fused/.FusedLocationService:@ea9f37}
+    binding=AppBindRecord{75eb695 com.android.location.fused/.FusedLocationService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@ea9f37 flags=0x40000005
+  * ConnectionRecord{656d684 u0 com.android.bluetooth/.a2dp.A2dpService:@1097497}
+    binding=AppBindRecord{8a2bda8 com.android.bluetooth/.a2dp.A2dpService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@1097497 flags=0x0
+  * ConnectionRecord{da15819 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@10f5b60}
+    binding=AppBindRecord{d65ec90 com.android.bluetooth/.pbap.BluetoothPbapService:com.android.settings}
+    conn=android.os.BinderProxy@10f5b60 flags=0x0
+  * ConnectionRecord{22997e4 u0 com.android.bluetooth/.pan.PanService:@112df77}
+    binding=AppBindRecord{4fa18b com.android.bluetooth/.pan.PanService:com.android.systemui}
+    conn=android.os.BinderProxy@112df77 flags=0x0
+  * ConnectionRecord{b50c320 u0 com.android.bluetooth/.pan.PanService:@112df77}
+    binding=AppBindRecord{4fa18b com.android.bluetooth/.pan.PanService:com.android.systemui}
+    conn=android.os.BinderProxy@112df77 flags=0x0
+  * ConnectionRecord{e27f587 u0 com.android.server.telecom/.components.BluetoothPhoneService:@12d71c6}
+    binding=AppBindRecord{673cf33 com.android.server.telecom/.components.BluetoothPhoneService:com.android.bluetooth}
+    conn=android.os.BinderProxy@12d71c6 flags=0x0
+  * ConnectionRecord{7559765 u0 CR WPRI com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@133185c}
+    binding=AppBindRecord{7f5a63e com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:com.ichi2.ankiFree}
+    conn=android.os.BinderProxy@133185c flags=0x80000021
+  * ConnectionRecord{9f4889e u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+    binding=AppBindRecord{dc12711 com.android.bluetooth/.map.BluetoothMapService:com.android.systemui}
+    conn=android.os.BinderProxy@18896d9 flags=0x0
+  * ConnectionRecord{8930223 u0 com.android.bluetooth/.map.BluetoothMapService:@18896d9}
+    binding=AppBindRecord{dc12711 com.android.bluetooth/.map.BluetoothMapService:com.android.systemui}
+    conn=android.os.BinderProxy@18896d9 flags=0x0
+  * ConnectionRecord{987b61f u0 CR com.android.phone/com.android.internal.telephony.CellularNetworkService:@197f5be}
+    binding=AppBindRecord{611acea com.android.phone/com.android.internal.telephony.CellularNetworkService:com.android.phone}
+    conn=android.os.BinderProxy@197f5be flags=0x1
+  * ConnectionRecord{c307d40 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.MtkQualifiedNetworksService:@1d2d0c3}
+    binding=AppBindRecord{6b512bf com.android.phone/com.mediatek.internal.telephony.dataconnection.MtkQualifiedNetworksService:com.android.phone}
+    conn=android.os.BinderProxy@1d2d0c3 flags=0x1
+  * ConnectionRecord{64b8e64 u0 CR com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService:@2409ff7}
+    binding=AppBindRecord{bd9fd87 com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService:com.android.phone}
+    conn=android.os.BinderProxy@2409ff7 flags=0x1
+  * ConnectionRecord{be2f8ad u0 com.android.bluetooth/.a2dp.A2dpService:@24f91c4}
+    binding=AppBindRecord{72db1cb com.android.bluetooth/.a2dp.A2dpService:com.android.settings}
+    conn=android.os.BinderProxy@24f91c4 flags=0x0
+  * ConnectionRecord{cc8d33a u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@2833a65}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2833a65 flags=0x4000001
+  * ConnectionRecord{82a5174 u0 CR IMP com.android.networkstack/com.android.server.NetworkStackService:@2c34547}
+    binding=AppBindRecord{5e541bc com.android.networkstack/com.android.server.NetworkStackService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2c34547 flags=0x41
+  * ConnectionRecord{e21fe7d u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@2d2ccd4}
+    binding=AppBindRecord{f53e55c com.mediatek.location.mtknlp/.NlpLocationService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2d2ccd4 flags=0x40000005
+  * ConnectionRecord{3281bf8 u0 CR IMP com.android.networkstack.tethering/.TetheringService:@32f575b}
+    binding=AppBindRecord{d01fa25 com.android.networkstack.tethering/.TetheringService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@32f575b flags=0x41
+  * ConnectionRecord{b112952 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+    binding=AppBindRecord{b0420c1 com.android.bluetooth/.a2dp.A2dpService:com.android.systemui}
+    conn=android.os.BinderProxy@36d39dd flags=0x0
+  * ConnectionRecord{2035fb4 u0 com.android.bluetooth/.a2dp.A2dpService:@36d39dd}
+    binding=AppBindRecord{b0420c1 com.android.bluetooth/.a2dp.A2dpService:com.android.systemui}
+    conn=android.os.BinderProxy@36d39dd flags=0x0
+  * ConnectionRecord{df3896c u0 com.android.bluetooth/.a2dp.A2dpService:@3bf021f}
+    binding=AppBindRecord{8a2bda8 com.android.bluetooth/.a2dp.A2dpService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@3bf021f flags=0x0
+  * ConnectionRecord{d56d3d1 u0 CR IMP FGS com.mediatek.ims/.MtkDynamicImsService:@43312f8}
+    binding=AppBindRecord{4a2a950 com.mediatek.ims/.MtkDynamicImsService:com.android.phone}
+    conn=android.os.BinderProxy@43312f8 flags=0x4000041
+  * ConnectionRecord{555b307 u0 CR com.android.systemui/.keyguard.KeyguardService:@4adb546}
+    binding=AppBindRecord{cbb7706 com.android.systemui/.keyguard.KeyguardService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@4adb546 flags=0x1
+  * ConnectionRecord{6710944 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@4b5ba57}
+    binding=AppBindRecord{510eb60 com.android.systemui/.ImageWallpaper:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@4b5ba57 flags=0x22001001
+  * ConnectionRecord{a8fc9a4 u0 CR !FG IMPB !VIS com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:@4cfc037}
+    binding=AppBindRecord{12e3008 com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@4cfc037 flags=0x40800005
+  * ConnectionRecord{9ea5724 u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@4ee13b7}
+    binding=AppBindRecord{2d4e0d8 com.baidu.map.location/.BaiduNetworkLocationService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@4ee13b7 flags=0x40000005
+  * ConnectionRecord{2ca4dc5 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@5092c3c}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@5092c3c flags=0x4000001
+  * ConnectionRecord{c6f5f8c u0 CR FGS android.ext.services/.notification.Assistant:@549dcbf}
+    binding=AppBindRecord{839c2a9 android.ext.services/.notification.Assistant:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@549dcbf flags=0x5000001
+  * ConnectionRecord{5d79d5d u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+    binding=AppBindRecord{73a0c54 com.android.cellbroadcastservice/.DefaultCellBroadcastService:com.android.phone}
+    conn=android.os.BinderProxy@6321b34 flags=0x1
+  * ConnectionRecord{631d41b u0 CR com.android.cellbroadcastservice/.DefaultCellBroadcastService:@6321b34}
+    binding=AppBindRecord{73a0c54 com.android.cellbroadcastservice/.DefaultCellBroadcastService:com.android.phone}
+    conn=android.os.BinderProxy@6321b34 flags=0x1
+  * ConnectionRecord{43fbc4c u0 com.android.bluetooth/.a2dp.A2dpService:@662b47f}
+    binding=AppBindRecord{8a2bda8 com.android.bluetooth/.a2dp.A2dpService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@662b47f flags=0x0
+  * ConnectionRecord{de2ede6 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@697a441}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@697a441 flags=0x4000001
+  * ConnectionRecord{322554e u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+    binding=AppBindRecord{9d9c989 com.android.bluetooth/.pbap.BluetoothPbapService:com.android.systemui}
+    conn=android.os.BinderProxy@6afe849 flags=0x0
+  * ConnectionRecord{79704d9 u0 com.android.bluetooth/.pbap.BluetoothPbapService:@6afe849}
+    binding=AppBindRecord{9d9c989 com.android.bluetooth/.pbap.BluetoothPbapService:com.android.systemui}
+    conn=android.os.BinderProxy@6afe849 flags=0x0
+  * ConnectionRecord{defc3b6 u0 CR IMP FGS com.android.server.telecom/.components.TelecomService:@73def51}
+    binding=AppBindRecord{93e8c52 com.android.server.telecom/.components.TelecomService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@73def51 flags=0x4000041
+  * ConnectionRecord{c979dee u0 com.android.bluetooth/.hfp.HeadsetService:@7406f69}
+    binding=AppBindRecord{1151b9e com.android.bluetooth/.hfp.HeadsetService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@7406f69 flags=0x0
+  * ConnectionRecord{7399779 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@8ad7c40}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@8ad7c40 flags=0x4000001
+  * ConnectionRecord{4a80b96 u0 CR !FG !VIS com.mediatek.location.mtknlp/.NlpLocationService:@8cceab1}
+    binding=AppBindRecord{7b0e1eb com.mediatek.location.mtknlp/.NlpLocationService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@8cceab1 flags=0x40000005
+  * ConnectionRecord{71c90aa u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+    binding=AppBindRecord{b00234d com.android.bluetooth/.hid.HidHostService:com.android.systemui}
+    conn=android.os.BinderProxy@a62c795 flags=0x0
+  * ConnectionRecord{7b17cc6 u0 com.android.bluetooth/.hid.HidHostService:@a62c795}
+    binding=AppBindRecord{b00234d com.android.bluetooth/.hid.HidHostService:com.android.systemui}
+    conn=android.os.BinderProxy@a62c795 flags=0x0
+  * ConnectionRecord{8dd1227 u0 CR com.android.se/.SecureElementService:@b889ce6}
+    binding=AppBindRecord{9208f43 com.android.se/.SecureElementService:com.android.nfc}
+    conn=android.os.BinderProxy@b889ce6 flags=0x1
+  * ConnectionRecord{c05c005 u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+    binding=AppBindRecord{287a18d com.android.bluetooth/.sap.SapService:com.android.systemui}
+    conn=android.os.BinderProxy@b9dff7c flags=0x0
+  * ConnectionRecord{ee428ab u0 com.android.bluetooth/.sap.SapService:@b9dff7c}
+    binding=AppBindRecord{287a18d com.android.bluetooth/.sap.SapService:com.android.systemui}
+    conn=android.os.BinderProxy@b9dff7c flags=0x0
+  * ConnectionRecord{4a8aa43 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@bb953f2}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@bb953f2 flags=0x4000001
+  * ConnectionRecord{afecd8c u0 com.android.bluetooth/.sap.SapService:@bda42bf}
+    binding=AppBindRecord{22bd224 com.android.bluetooth/.sap.SapService:com.android.settings}
+    conn=android.os.BinderProxy@bda42bf flags=0x0
+  * ConnectionRecord{4addbb3 u0 CR FGSA UI CAPS com.android.systemui/.ImageWallpaper:@c17a522}
+    binding=AppBindRecord{510eb60 com.android.systemui/.ImageWallpaper:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@c17a522 flags=0x22001001
+  * ConnectionRecord{426b85d u0 CR IMP com.flash.updater/com.google.firebase.sessions.SessionLifecycleService:@c30c234}
+    binding=AppBindRecord{2d95c18 com.flash.updater/com.google.firebase.sessions.SessionLifecycleService:com.flash.updater}
+    conn=android.os.BinderProxy@c30c234 flags=0x41
+  * ConnectionRecord{265713a u0 com.android.bluetooth/.hid.HidHostService:@c579065}
+    binding=AppBindRecord{c9242e4 com.android.bluetooth/.hid.HidHostService:com.android.settings}
+    conn=android.os.BinderProxy@c579065 flags=0x0
+  * ConnectionRecord{cc1a94b u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@c7a4a1a}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@c7a4a1a flags=0x4000001
+  * ConnectionRecord{11c7cf u0 com.android.bluetooth/.map.BluetoothMapService:@c7d802e}
+    binding=AppBindRecord{1d1ab38 com.android.bluetooth/.map.BluetoothMapService:com.android.settings}
+    conn=android.os.BinderProxy@c7d802e flags=0x0
+  * ConnectionRecord{b754811 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+    binding=AppBindRecord{7233284 com.android.bluetooth/.hid.HidDeviceService:com.android.systemui}
+    conn=android.os.BinderProxy@d2db038 flags=0x0
+  * ConnectionRecord{1baa487 u0 com.android.bluetooth/.hid.HidDeviceService:@d2db038}
+    binding=AppBindRecord{7233284 com.android.bluetooth/.hid.HidDeviceService:com.android.systemui}
+    conn=android.os.BinderProxy@d2db038 flags=0x0
+  * ConnectionRecord{ee4ed92 u0 com.android.bluetooth/.pan.PanService:@d60671d}
+    binding=AppBindRecord{c9ffb5a com.android.bluetooth/.pan.PanService:com.android.settings}
+    conn=android.os.BinderProxy@d60671d flags=0x0
+  * ConnectionRecord{ad9afca u0 CR com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService:@db26f35}
+    binding=AppBindRecord{e6c9d6f com.android.phone/com.mediatek.internal.telephony.IWlanNetworkService:com.android.phone}
+    conn=android.os.BinderProxy@db26f35 flags=0x1
+  * ConnectionRecord{b42c672 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@e5c977d}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@e5c977d flags=0x4000001
+  * ConnectionRecord{9560ec4 u0 CR com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService:@e9d65d7}
+    binding=AppBindRecord{ef61aee com.android.phone/com.mediatek.internal.telephony.dataconnection.IwlanDataService:com.android.phone}
+    conn=android.os.BinderProxy@e9d65d7 flags=0x1
+  * ConnectionRecord{f112fc6 u0 CR IMP com.android.bluetooth/.btservice.AdapterService:@f3041a1}
+    binding=AppBindRecord{e5b71d com.android.bluetooth/.btservice.AdapterService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@f3041a1 flags=0x41
+  * ConnectionRecord{fdf97cd u0 CR IMP com.android.bluetooth/.gatt.GattService:@f3041a1}
+    binding=AppBindRecord{ac14151 com.android.bluetooth/.gatt.GattService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@f3041a1 flags=0x41
+  * ConnectionRecord{465dacb u0 CR !FG !VIS com.baidu.map.location/.BaiduNetworkLocationService:@f32519a}
+    binding=AppBindRecord{a0e39b5 com.baidu.map.location/.BaiduNetworkLocationService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@f32519a flags=0x40000005
+  * ConnectionRecord{47ecb2e u0 CR com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:@f3f09a9}
+    binding=AppBindRecord{7f5a63e com.ichi2.ankiFree/org.chromium.content.app.SandboxedProcessService0:0:com.ichi2.ankiFree}
+    conn=android.os.BinderProxy@f3f09a9 flags=0x80000001
+  * ConnectionRecord{b478fcf u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@f4d682e}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@f4d682e flags=0x4000001
+  * ConnectionRecord{9fbeefa u0 CR FGSA CAPS com.fig.service/.SettingsRedirectService:@fe66d25}
+    binding=AppBindRecord{20be4d7 com.fig.service/.SettingsRedirectService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@fe66d25 flags=0x2101001
+  * ConnectionRecord{f7217e1 u0 CR FGS android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:@fff9d48}
+    binding=AppBindRecord{ad27326 android.ext.services/.autofill.InlineSuggestionRenderServiceImpl:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@fff9d48 flags=0x4000001
+
+Active foreground apps - user 0:
+  #2: com.flash.updater
+    mNumActive=2 mAppOnTop=false mShownWhileTop=true mShownWhileScreenOn=true
+    mStartTime=-7m56s927ms mStartVisibleTime=-7m56s927ms
+  #1: com.fig.service
+    mNumActive=1 mAppOnTop=false mShownWhileTop=false mShownWhileScreenOn=true
+    mStartTime=-7m55s824ms mStartVisibleTime=-7m55s824ms
+  #0: com.fig.contactguard
+    mNumActive=1 mAppOnTop=false mShownWhileTop=false mShownWhileScreenOn=true
+    mStartTime=-7m7s878ms mStartVisibleTime=-7m7s878ms

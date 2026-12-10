@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="fire-core/20.1.1 kotlin/1.6.21 fire-auth/21.0.6 fire-analytics-ktx/21.1.0 fire-core-ktx/20.1.1 fire-analytics/21.1.0 android-min-sdk/23 flutter-fire-core/1.20.0 device-name/FIG-H52 device-model/FIG-H52 flutter-fire-analytics/9.3.0 fire-installations/17.0.1 fire-android/30 android-installer/com.flash.updater android-platform/ fire-cls/18.2.11 flutter-fire-cls/2.8.6 device-brand/fig flutter-fire-auth/3.6.2 android-target-sdk/33">
+        <string>2026-07-06</string>
+    </set>
+    <set name="fire-core/20.1.1 kotlin/1.6.21 fire-auth/21.0.6 fire-core-ktx/20.1.1 fire-analytics-ktx/21.1.0 fire-analytics/21.1.0 android-min-sdk/23 flutter-fire-core/1.20.0 device-name/FIG-H52 device-model/FIG-H52 flutter-fire-analytics/9.3.0 fire-installations/17.0.1 fire-android/30 android-installer/com.flash.updater android-platform/ fire-cls/18.2.11 flutter-fire-cls/2.8.6 device-brand/fig flutter-fire-auth/3.6.2 android-target-sdk/33">
+        <string>2026-07-07</string>
+    </set>
+    <string name="last-used-date">2026-07-06</string>
+    <long name="fire-count" value="3" />
+    <long name="fire-global" value="1796647093303" />
+</map>

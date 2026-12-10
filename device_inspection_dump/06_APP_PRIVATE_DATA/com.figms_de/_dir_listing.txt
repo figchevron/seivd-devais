@@ -1,0 +1,18 @@
+/data/user_de/0/com.figms:
+total 44
+drwx------   4 system system  4096 2026-07-22 23:43 .
+drwxrwx--x 196 system system 16384 2026-07-06 17:04 ..
+drwxrws--x   2 system system  4096 2026-07-22 23:43 cache
+drwxrws--x   2 system system  4096 2026-10-08 23:53 code_cache
+
+/data/user_de/0/com.figms/cache:
+total 16
+drwxrws--x 2 system system 4096 2026-07-22 23:43 .
+drwx------ 4 system system 4096 2026-07-22 23:43 ..
+
+/data/user_de/0/com.figms/code_cache:
+total 104
+drwxrws--x 2 system system  4096 2026-10-08 23:53 .
+drwx------ 4 system system  4096 2026-07-22 23:43 ..
+-r-------- 1 system system 17372 2026-10-08 23:53 com.android.opengl.shaders_cache
+-r-------- 1 system system 60564 2026-08-18 19:00 com.android.skia.shaders_cache

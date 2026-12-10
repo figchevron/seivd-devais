@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="internal_storage_path">/storage/emulated/0</string>
+    <string name="converter_last_units.MassConverter">Tonne,Kilogram</string>
+    <boolean name="is_global_theme_enabled" value="false" />
+    <string name="sd_card_path_2"></string>
+    <string name="converter_last_units.PressureConverter">Atmosphere,Psi</string>
+    <boolean name="was_orange_icon_checked" value="true" />
+    <int name="app_sideloading_status" value="2" />
+    <boolean name="show_checkmarks_on_switches" value="false" />
+    <int name="app_run_count" value="8" />
+    <string name="converter_last_units.SpeedConverter">SpeedOfLight,KilometerPerHour</string>
+    <string name="app_id">com.fig.calculator</string>
+</map>

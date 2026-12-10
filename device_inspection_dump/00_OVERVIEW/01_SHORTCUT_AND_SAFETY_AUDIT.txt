@@ -1,0 +1,337 @@
+============================================================
+  DEEP PROVISIONING, AVB/BOOT SAFETY & IPC AUDIT (READ-ONLY)
+============================================================
+
+=== [1] Verified Boot (AVB / vbmeta / verity) & Debug Props ===
+  ro.boot.verifiedbootstate = orange
+  ro.boot.flash.locked = 0
+  ro.boot.veritymode = 
+  ro.boot.vbmeta.device_state = 
+  ro.boot.vbmeta.avb_version = 
+  ro.boot.vbmeta.hash_alg = 
+  ro.boot.vbmeta.size = 
+  ro.boot.vbmeta.digest = 
+  ro.boot.slot_suffix = _a
+  ro.build.ab_update = true
+  ro.build.type = userdebug
+  ro.build.tags = release-keys
+  ro.debuggable = 0
+  ro.secure = 1
+  ro.adb.secure = 1
+  service.adb.root = 
+  init.svc.adbd = stopped
+  persist.fig.adb.disabled = 1
+  sys.flash.adb_open = 
+  persist.sys.usb.config = mtp,adb
+  sys.usb.config = mtp
+  sys.usb.state = mtp
+  flash.restrictions.cleaned = 
+  flash.user_restrictions.applied = 1
+
+=== [2] Magisk Daemon vs Manager APK Version Audit ===
+--- path: /system/xbin/magisk ---
+-rwxr-xr-x 1 root root 507232 2026-07-06 16:32 /system/xbin/magisk
+Accessed denied
+[core/daemon.rs:436] Broken pipe (os error 32)
+Accessed denied
+--- path: /system/xbin/su ---
+ls: /system/xbin/su: Permission denied
+sh: /system/xbin/su: inaccessible or not found
+sh: /system/xbin/su: inaccessible or not found
+--- path: /debug_ramdisk/magisk ---
+-rwxr-xr-x 1 root root 507232 2026-07-06 16:58 /debug_ramdisk/magisk
+30.7:MAGISK:D
+30700
+--- path: /debug_ramdisk/su ---
+lrwxrwxrwx 1 root root 8 2026-07-06 16:58 /debug_ramdisk/su -> ./magisk
+30.7:MAGISKSU
+30700
+--- path: /sbin/magisk ---
+ls: /sbin/magisk: No such file or directory
+sh: /sbin/magisk: inaccessible or not found
+sh: /sbin/magisk: inaccessible or not found
+  Installed com.topjohnwu.magisk: verName=1.0 verCode=1 enabled=true enabledSetting=0 src=/data/app/~~qvjzcWSS-qW6X4uZU3cC5A==/com.topjohnwu.magisk-AIj55hXswriB_h_j3mRDZA==/base.apk certSha256=b4cb83b4dad99f997dbe872f013aa16c14eec41d167021f371f7e1330f273ee6
+  ROM /system/etc/fig/Magisk.apk: verName=30.7 verCode=30700 bytes=23685152
+  /system/etc/init/fig_magisk_setup.sh exists=true len=4672
+
+=== [3] Package Installation & Developer Gates State ===
+  pm.canRequestPackageInstalls() =   Global.adb_enabled = 0
+  Global.development_settings_enabled = 0
+  Global.package_verifier_enable = 0
+  Global.verifier_verify_adb_installs = 1
+  Global.upload_apk_enable = 0
+  Global.fig_imei_auth_until = null
+  Global.fig_imei_updated = 1
+  Global.fig_imei_restore_target = null
+  Secure.install_non_market_apps = 1
+  Secure.DCAEnable = null
+  Secure.DCA = null
+  Secure.DCAP = null
+  Secure.DCAInstall = null
+  Secure.DCAUninstall = null
+
+=== [4] Custom Permissions, Meta-Data & Open Exported Components ===
+--- Package: com.flash.updater (v6.37) ---
+  [meta-data] flash.updater.server_url = https://fig-ota.eyaldev.com
+  [meta-data] com.google.android.gms.version = 12451000
+  [declares-perm] com.flash.updater.permission.MANAGE_RESTRICTIONS protectionLevel=0x2
+  [declares-perm] com.flash.updater.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.flash.updater.BootReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.SelfUpdateReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.RestrictionReceiver (guardPerm=com.flash.updater.permission.MANAGE_RESTRICTIONS, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.InstallWatchReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.FlashDeviceAdminReceiver (guardPerm=android.permission.BIND_DEVICE_ADMIN, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.SecretCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.SerialCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.LogCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.ResetCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.ApkBlockReportReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.updater.LockSyncReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.firebase.iid.FirebaseInstanceIdReceiver (guardPerm=com.google.android.c2dm.permission.SEND, enabled=true)
+  [EXPORTED SERVICE ] com.flash.updater.UpdateService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.flash.updater.FigAppsTileService (guardPerm=android.permission.BIND_QUICK_SETTINGS_TILE, enabled=false)
+--- Package: com.fig.service (v1.2.29) ---
+  [EXPORTED RECEIVER] com.fig.service.BootReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.fig.service.FIGDeviceAdminReceiver (guardPerm=android.permission.BIND_DEVICE_ADMIN, enabled=true)
+  [EXPORTED RECEIVER] com.fig.service.ApkPenaltyReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.fig.service.SecretCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.fig.service.DtmfCodeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.fig.service.EmergencyAlertListener (guardPerm=android.permission.BIND_NOTIFICATION_LISTENER_SERVICE, enabled=true)
+--- Package: com.fig.simlock (v1.0.4) ---
+  [EXPORTED RECEIVER] com.fig.simlock.SimCheckReceiver (guardPerm=NONE_OPEN!, enabled=true)
+--- Package: com.fig.contactguard (vnull) ---
+  [EXPORTED RECEIVER] com.fig.contactguard.BootReceiver (guardPerm=NONE_OPEN!, enabled=true)
+--- Package: com.fig.filemanager (v1.6.22) ---
+  [declares-perm] com.fig.filemanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.fig.filemanager.PenaltyBootReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.fig.filemanager.ApkFoundReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.fig.filemanager.ResumeApkPenaltyReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] org.fossify.commons.receivers.FossifyBroadcastReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+--- Package: com.fig.share (v1.1) ---
+--- Package: com.fig.calculator (v1.4.0) ---
+  [declares-perm] com.fig.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] org.fossify.math.helpers.MyWidgetProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] org.fossify.math.receivers.LocaleChangeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] org.fossify.commons.receivers.FossifyBroadcastReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+--- Package: com.figms (vFIG0.1) ---
+  [EXPORTED RECEIVER] com.figms.DeviceAdminEnabler (guardPerm=android.permission.BIND_DEVICE_ADMIN, enabled=false)
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] com.figms.FigTileService (guardPerm=android.permission.BIND_QUICK_SETTINGS_TILE, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED PROVIDER] com.figms.Provider.LimitProvider auth=limit (readPerm=null, writePerm=null)
+--- Package: com.figautoupdater (vnull) ---
+--- Package: com.topjohnwu.magisk (v1.0) ---
+--- Package: com.along.factorytest (v11) ---
+  [EXPORTED RECEIVER] com.along.factorytest.FactoryModeReceiver (guardPerm=NONE_OPEN!, enabled=true)
+--- Package: com.flash.alarm (v2.9.0) ---
+  [declares-perm] com.flash.alarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.flash.alarm.engine.AlarmTriggerReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.flash.alarm.engine.AlarmDeviceAdminReceiver (guardPerm=android.permission.BIND_DEVICE_ADMIN, enabled=true)
+  [EXPORTED RECEIVER] com.flash.alarm.ui.AlarmHomeWidgetProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] com.flash.alarm.engine.AlarmLockAccessibilityService (guardPerm=android.permission.BIND_ACCESSIBILITY_SERVICE, enabled=true)
+--- Package: tisinadev.activegps (v2.0.178) ---
+  [meta-data] preloaded_fonts = 2130903043
+  [meta-data] ANAGOG_FOREGROUND_MESSAGE = ActiveGPS warming up your GPS
+  [meta-data] ANAGOG_FOREGROUND_TITLE = ActiveGPS
+  [meta-data] google_analytics_adid_collection_enabled = false
+  [meta-data] com.google.android.gms.version = 12451000
+  [meta-data] ANAGOG_API_KEY = c8c17717145d7da9cc2f12c905f8efc0
+  [declares-perm] tisinadev.activegps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+--- Package: com.lionscribe.hebdate (v7.06) ---
+  [meta-data] android.support.VERSION = 26.1.0
+  [meta-data] io.fabric.ApiKey = fb46c5d09be4e20ea338c2acda433783b8998d60
+  [meta-data] android.arch.lifecycle.VERSION = 27.0.0-SNAPSHOT
+  [meta-data] android.app.default_searchable = com.lionscribe.hebdate.SearchActivity
+  [meta-data] com.google.android.geo.API_KEY = AIzaSyCjNG56RbFiHq0vf3UVhrZW7eS-tFopg8U
+  [meta-data] com.google.android.gms.version = 12451000
+  [declares-perm] com.lionscribe.hebdate.permission.API protectionLevel=0x2
+  [EXPORTED RECEIVER] com.lionscribe.hebdate.HebDateAPIProvider (guardPerm=com.lionscribe.hebdate.permission.API, enabled=true)
+  [EXPORTED RECEIVER] com.lionscribe.hebdate.TodaysDateSmallProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.lionscribe.hebdate.TodaysDateProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.lionscribe.hebdate.appwidget.MonthWidgetProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.lionscribe.adclient.BootCompletedIntentReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.firebase.iid.FirebaseInstanceIdReceiver (guardPerm=com.google.android.c2dm.permission.SEND, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver (guardPerm=android.permission.INSTALL_PACKAGES, enabled=true)
+  [EXPORTED SERVICE ] com.lionscribe.adclient.UpdateAdsJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.lionscribe.adclient.SetTokensJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.lionscribe.adclient.ShowPendingNotificationsJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.lionscribe.adclient.OpenUDID_service (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.lionscribe.adclient.AdClientFirebaseMessagingService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.google.firebase.iid.FirebaseInstanceIdService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.firebase.jobdispatcher.GooglePlayReceiver (guardPerm=com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE, enabled=true)
+--- Package: in.krosbits.musicolet (v6.9 build445) ---
+  [meta-data] com.google.android.play.billingclient.version = 6.0.1
+  [meta-data] com.android.dynamic.apk.fused.modules = base
+  [meta-data] com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME = com.google.sample.cast.refplayer.CastOptionsProvider
+  [meta-data] android.app.searchable = 2132082691
+  [meta-data] com.android.stamp.source = https://play.google.com/store
+  [meta-data] android.app.default_searchable = in.krosbits.musicolet.MusicActivity
+  [meta-data] com.google.android.gms.version = 12451000
+  [meta-data] com.android.vending.splits = 2132082697
+  [meta-data] com.google.android.gms.car.application = 2132082688
+  [meta-data] com.android.stamp.type = STAMP_TYPE_STANDALONE_APK
+  [EXPORTED RECEIVER] in.krosbits.musicolet.RemoteMediaControlReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.MyReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.IndieReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.BluetoothUsbReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.MediaMountedReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.Widget4X1 (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.Widget4X1Adv (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] in.krosbits.musicolet.Widget4X3 (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.mediarouter.media.MediaTransferReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] in.krosbits.musicolet.WidgetService (guardPerm=android.permission.BIND_REMOTEVIEWS, enabled=true)
+  [EXPORTED SERVICE ] in.krosbits.musicolet.MediaBrowserServiceImpl (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] in.krosbits.musicolet.QsService (guardPerm=android.permission.BIND_QUICK_SETTINGS_TILE, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.google.android.play.core.assetpacks.AssetPackExtractionService (guardPerm=NONE_OPEN!, enabled=false)
+  [EXPORTED PROVIDER] in.krosbits.musicolet.providers.AAProvider auth=in.krosbits.musicolet.providers.AAProvider (readPerm=null, writePerm=null)
+--- Package: com.oceanwing.soundcore (v3.8.2) ---
+  [meta-data] com.google.firebase.messaging.default_notification_channel_id = fcm_default_channel
+  [meta-data] com.android.dynamic.apk.fused.modules = base
+  [meta-data] com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME = com.oceanwing.soundcore.activity.z6111.provider.CastOptionsProvider
+  [meta-data] android.max_aspect = 2.3
+  [meta-data] com.google.firebase.messaging.default_notification_icon = 2131235300
+  [meta-data] com.android.vending.derived.apk.id = 3
+  [meta-data] io.sentry.auto-init = false
+  [meta-data] com.android.stamp.source = https://play.google.com/store
+  [meta-data] flutterProjectType = module
+  [meta-data] flutterEmbedding = 2
+  [meta-data] firebase_messaging_auto_init_enabled = false
+  [meta-data] com.google.android.gms.version = 12451000
+  [meta-data] com.google.firebase.messaging.default_notification_color = 2131100079
+  [meta-data] com.android.vending.splits = 2132148236
+  [meta-data] com.android.stamp.type = STAMP_TYPE_DISTRIBUTION_APK
+  [meta-data] firebase_analytics_collection_enabled = false
+  [meta-data] android.notch_support = true
+  [declares-perm] com.oceanwing.soundcore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.google.firebase.iid.FirebaseInstanceIdReceiver (guardPerm=com.google.android.c2dm.permission.SEND, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+--- Package: com.fig.yanes.testswap (v0.1.0-test) ---
+  [declares-perm] com.fig.yanes.testswap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+--- Package: com.binghuo.audioeditor.mp3editor.musiceditor (v5.3.6) ---
+  [meta-data] com.google.android.gms.ads.APPLICATION_ID = ca-app-pub-8334353967662764~6294729621
+  [meta-data] com.android.vending.derived.apk.id = 1
+  [meta-data] com.google.android.gms.version = 12451000
+--- Package: oyw.tnc (v32.0) ---
+  [meta-data] com.android.vending.derived.apk.id = 8
+  [meta-data] com.android.vending.splits.required = true
+  [meta-data] com.android.vending.splits = 2131689473
+--- Package: com.android.carrierconfig (v1.0.0) ---
+  [EXPORTED SERVICE ] com.android.carrierconfig.DefaultCarrierConfigService (guardPerm=android.permission.BIND_CARRIER_SERVICES, enabled=true)
+--- Package: com.fig.dt2w.overlay (vnull) ---
+--- Package: com.socialnmobile.dictapps.notepad.color.note (v4.8.4) ---
+  [meta-data] com.google.android.play.billingclient.version = 7.1.1
+  [meta-data] com.facebook.sdk.ApplicationId = 119344318128492
+  [meta-data] com.sec.android.support.multiwindow = true
+  [meta-data] com.google.android.backup.api_key = AEdPqrEAAAAIO673fQ6R3jVgPtleZsBfdAPiTLTlaKTQfL36Aw
+  [meta-data] android.max_aspect = 2.4
+  [meta-data] com.facebook.sdk.AutoInitEnabled = false
+  [meta-data] android.app.default_searchable = com.socialnmobile.colornote.activity.Search
+  [meta-data] com.sec.android.multiwindow.DEFAULT_SIZE_H = 2131165272
+  [meta-data] com.sec.android.multiwindow.DEFAULT_SIZE_W = 2131165273
+  [meta-data] com.google.android.gms.version = 12451000
+  [meta-data] com.facebook.sdk.ClientToken = 550b8029088421a81472f9340e57f52d
+  [meta-data] com.facebook.sdk.AutoLogAppEventsEnabled = false
+  [meta-data] firebase_analytics_collection_enabled = false
+  [meta-data] com.google.android.actions = 2132082688
+  [declares-perm] com.socialnmobile.dictapps.notepad.color.note.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.TimeChangedReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.PowerConnectedReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.BuildWidgetReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.NoteWidget (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.NoteWidget2x2 (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.socialnmobile.colornote.receiver.TodayWidget2x2 (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] com.socialnmobile.colornote.service.BootJobIntentService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.socialnmobile.colornote.service.RenewJobIntentService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.socialnmobile.colornote.service.DailySyncJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED SERVICE ] com.socialnmobile.colornote.oauth.KeepAliveService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED PROVIDER] com.socialnmobile.colornote.data.NoteProvider auth=note.socialnmobile.provider.colornote (readPerm=null, writePerm=null)
+--- Package: com.fig.ringtone (v1.0.0) ---
+--- Package: com.mosko.ravkav (v2.0.10) ---
+  [meta-data] android.nfc.disable_beam_default = true
+--- Package: ari.moovidos.com (v1.0.150) ---
+  [declares-perm] ari.moovidos.com.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] ari.moovidos.com.RoutingReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] ari.moovidos.com.utils.DownloadReceiver (guardPerm=NONE_OPEN!, enabled=true)
+--- Package: com.google.android.apps.translate (v9.10.70.766168802.3-release) ---
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.gms.auth_account_client = 2132213767
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.gms.clearcut_client = 2132213768
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.gms.icing.mdd = 2132213769
+  [meta-data] com.google.android.backup.api_key = AEdPqrEAAAAICyB4vp_AvCcGfr-AWm44pvEvMBOmKD4qCEAhsw
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.surveys = 2132213775
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.performance.primes = 2132213774
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.onegoogle = 2132213773
+  [meta-data] com.google.android.gms.version = 252225000
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.notifications.platform = 2132213772
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.mdi.sync = 2132213771
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.apps.translate = 2132213765
+  [meta-data] com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.consentverifier = 2132213770
+  [declares-perm] com.google.android.apps.translate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.google.android.apps.translate.TranslateAPIReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.apps.translate.RebootReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.apps.translate.phenotype.PhenotypeBroadcastReceiver (guardPerm=com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.apps.translate.bisto.BistoBroadcastReceiver (guardPerm=NONE_OPEN!, enabled=false)
+  [EXPORTED RECEIVER] com.google.android.apps.translate.bisto.BistoBackgroundSessionReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.libraries.appdoctor.AppDoctorReceiver (guardPerm=com.google.android.gms.permission.INTERNAL_BROADCAST, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.libraries.internal.growth.growthkit.internal.debug.TestingToolsBroadcastReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver (guardPerm=com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST, enabled=true)
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] com.google.android.apps.translate.bisto.BistoAudioInputService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.google.android.apps.translate.inputs.BistoSessionService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+--- Package: com.android.networkstack.permissionconfig (v2019-09) ---
+  [declares-perm] android.permission.MAINLINE_NETWORK_STACK protectionLevel=0x2
+--- Package: com.android.providers.blockednumber (v11) ---
+  [meta-data] com.google.android.backup.api_key = AEdPqrEAAAAIRdCykcev-SjrWshQG1Fq5-ZbktewFXgOnb3U5g
+  [EXPORTED PROVIDER] com.android.providers.blockednumber.BlockedNumberProvider auth=com.android.blockednumber (readPerm=null, writePerm=null)
+--- Package: com.android.deskclock (v11) ---
+  [EXPORTED RECEIVER] com.android.deskclock.AlarmInitReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.android.alarmclock.AnalogAppWidgetProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.android.alarmclock.DigitalAppWidgetProvider (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.android.deskclock.alarms.AlarmService (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.android.deskclock.Screensaver (guardPerm=android.permission.BIND_DREAM_SERVICE, enabled=true)
+--- Package: com.thewisejewish (v2.1.13) ---
+  [meta-data] io.flutter.embedded_views_preview = true
+  [meta-data] com.google.android.play.billingclient.version = 5.0.0
+  [meta-data] com.android.dynamic.apk.fused.modules = base
+  [meta-data] com.android.vending.derived.apk.id = 1
+  [meta-data] com.android.stamp.source = https://play.google.com/store
+  [meta-data] com.google.android.geo.API_KEY = AIzaSyCSaUCY2sjqU2cfV3axAEuNSx0s7a30znw
+  [meta-data] com.google.android.gms.version = 12451000
+  [meta-data] com.android.vending.splits = 2131951630
+  [meta-data] com.android.stamp.type = STAMP_TYPE_STANDALONE_APK
+  [EXPORTED RECEIVER] com.thewisejewish.AutoStart (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.thewisejewish.widget.DayTimeWidget (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.thewisejewish.widget.DayEventWidget (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.thewisejewish.widget.MeatMilkTimeWidget (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED SERVICE ] com.google.android.gms.auth.api.signin.RevocationBoundService (guardPerm=com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION, enabled=true)
+  [EXPORTED SERVICE ] com.google.android.play.core.assetpacks.AssetPackExtractionService (guardPerm=NONE_OPEN!, enabled=false)
+--- Package: com.ichi2.ankiFree (v2.23.Anki4Tora-1.7) ---
+  [meta-data] com.sec.minimode.icon.portrait.normal = 2131231044
+  [meta-data] com.sec.android.support.multiwindow = true
+  [meta-data] com.sec.minimode.icon.landscape.normal = 2131231044
+  [meta-data] android.webkit.WebView.MetricsOptOut = true
+  [declares-perm] com.ichi2.ankiFree.permission.READ_WRITE_DATABASE protectionLevel=0x1
+  [declares-perm] com.ichi2.ankiFree.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION protectionLevel=0x2
+  [EXPORTED RECEIVER] com.ichi2.widget.AnkiDroidWidgetSmall (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.ichi2.widget.AddNoteWidget (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] com.ichi2.anki.receiver.SdCardReceiver (guardPerm=NONE_OPEN!, enabled=true)
+  [EXPORTED RECEIVER] androidx.work.impl.diagnostics.DiagnosticsReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED RECEIVER] androidx.profileinstaller.ProfileInstallReceiver (guardPerm=android.permission.DUMP, enabled=true)
+  [EXPORTED SERVICE ] androidx.work.impl.background.systemjob.SystemJobService (guardPerm=android.permission.BIND_JOB_SERVICE, enabled=true)
+  [EXPORTED PROVIDER] com.ichi2.anki.provider.CardContentProvider auth=com.ichi2.ankiFree.flashcards (readPerm=null, writePerm=null)
+--- Package: tfilon.tfilon (v3.1.11) ---

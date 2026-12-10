@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<settings version="190">
+  <setting id="98171" name="volume_ring_earpiece" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="61833" name="volume_music_earpiece" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="152" name="proximity_state" value="0" package="com.along.sublcm" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="116166" name="volume_bluetooth_sco_bt_sco" value="9" package="android" defaultValue="9" defaultSysSet="true" />
+  <setting id="115576" name="volume_music_speaker" value="15" package="android" defaultValue="15" defaultSysSet="true" />
+  <setting id="19" name="notification_light_pulse" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="69720" name="notification_sound" value="content://media/internal/audio/media/33?title=Pollux&amp;canonical=1" package="com.android.settings" defaultValue="content://media/internal/audio/media/33?title=Pollux&amp;canonical=1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="107" name="com.baidu.deviceid.v2" valueBase64="ADgAcgA0AGsAdABSAHIAVwB2AFEAaABUAHEAbgBLAE8AKwAyAGUAWAAyAE4ARwBHAEcASwBUAHUAdABjAHAAVQBFAFkAVwBXAFQARgBlADQALwBZAG0ARwBXAHoAVwA0AG8AeQBtAHkAdQBnAHgAaABtAHkASwBOAEcATgBSAE0AdwBpAEIAWAAzAEcARwArAFgARABaADQACgBMAFUANQBzAHoAdQBCAGIATwAwADIARQB5AHAAWABIADQATwBYADUAYgBzAGoAeABQAEsAUwBwAFUAYgB3AD0=" package="com.baidu.map.location" />
+  <setting id="61" name="dtmf_tone_type_when_dialing" value="1" package="root" preserve_in_restore="true" />
+  <setting id="119916" name="next_alarm_formatted" value="יום ג׳ 0:30" package="android" defaultValue="יום ג׳ 0:30" defaultSysSet="true" />
+  <setting id="4" name="volume_alarm" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="0" name="volume_music" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="3" name="volume_voice" value="5" package="android" defaultValue="5" defaultSysSet="true" />
+  <setting id="111712" name="ringtone" value="content://0@media/external/audio/media/5496?title=01%20%D7%9C%D7%91%20%D7%91%D7%94%D7%99%D7%A8%201%D7%92%D7%A2%202&amp;canonical=1" package="com.android.settings" defaultValue="content://0@media/external/audio/media/5496?title=01%20%D7%9C%D7%91%20%D7%91%D7%94%D7%99%D7%A8%201%D7%92%D7%A2%202&amp;canonical=1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="27" name="background_power_saving_enable" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="37579" name="haptic_feedback_intensity" value="2" package="com.android.settings" defaultValue="2" defaultSysSet="true" />
+  <setting id="83845" name="volume_ring_bt_a2dp" value="14" package="android" defaultValue="14" defaultSysSet="true" />
+  <setting id="12" name="hearing_aid" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="18381" name="lock_to_app_enabled" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" />
+  <setting id="77010" name="volume_bluetooth_sco_speaker" value="10" package="android" defaultValue="10" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="1" name="volume_ring" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="461" name="volume_alarm_earpiece" value="7" package="android" defaultValue="7" defaultSysSet="true" />
+  <setting id="28" name="voice_wakeup_mode" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="116910" name="screen_auto_brightness_adj" value="0.0" package="android" defaultValue="0.0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="33" name="radio.data.stall.recovery.action" value="0" package="com.android.phone" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="10563" name="screen_brightness_mode" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="50" name="alarm_alert_set" value="1" package="com.android.providers.media.module" />
+  <setting id="8" name="mute_streams_affected" value="111" package="android" defaultValue="111" defaultSysSet="true" />
+  <setting id="13" name="tty_mode" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="15" name="screen_brightness_for_vr" value="86" package="android" defaultValue="86" defaultSysSet="true" />
+  <setting id="46" name="ringtone_set" value="1" package="com.android.providers.media.module" />
+  <setting id="108" name="com.baidu.deviceid" value="89DAA8B8542FE8382CAD672F01A41BD7" package="com.baidu.map.location" />
+  <setting id="99472" name="font_scale" value="0.85" package="android" defaultValue="0.85" defaultSysSet="true" />
+  <setting id="9" name="dim_screen" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="31036" name="charge_status_lamp" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="29" name="end_button_behavior" value="2" package="android" defaultValue="2" defaultSysSet="true" />
+  <setting id="5723" name="volume_voice_bt_a2dp" value="5" package="android" defaultValue="5" defaultSysSet="true" />
+  <setting id="67404" name="volume_voice_bt_sco" value="1" package="android" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="4086" name="volume_voice_usb_headset" value="5" package="android" defaultValue="5" defaultSysSet="true" />
+  <setting id="48" name="notification_sound_set" value="1" package="com.android.providers.media.module" />
+  <setting id="6" name="volume_bluetooth_sco" value="7" package="android" defaultValue="7" defaultSysSet="true" />
+  <setting id="119956" name="screen_brightness_float" value="0.5064591" package="android" defaultValue="0.5064591" defaultSysSet="true" />
+  <setting id="22" name="lockscreen_sounds_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="17864" name="user_rotation" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="119960" name="import_remove_running" value="false" package="com.mediatek.simprocessor" defaultValue="false" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="119810" name="volume_voice_earpiece" value="2" package="android" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="112968" name="accelerometer_rotation" value="0" package="android" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="10123" name="volume_ring_bt_sco_hs" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="10" name="screen_off_timeout" value="30000" package="android" defaultValue="30000" defaultSysSet="true" />
+  <setting id="109425" name="volume_alarm_speaker" value="15" package="android" defaultValue="15" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="30" name="vibrate_when_ringing" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="17889" name="hide_rotation_lock_toggle_for_accessibility" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="95729" name="alarm_alert" value="content://media/internal/audio/media/119?title=Cesium&amp;canonical=1" package="com.android.settings" defaultValue="content://media/internal/audio/media/119?title=Cesium&amp;canonical=1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="23" name="pointer_speed" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="109" name="bd_setting_i" value="" package="com.baidu.map.location" />
+  <setting id="117840" name="volume_music_bt_a2dp" value="9" package="android" defaultValue="9" defaultSysSet="true" />
+  <setting id="42580" name="mode_ringer_streams_affected" value="422" package="android" defaultValue="422" defaultSysSet="true" />
+  <setting id="117838" name="volume_bluetooth_sco_earpiece" value="9" package="android" defaultValue="9" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="5" name="volume_notification" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="19679" name="missed_call_status_lamp" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="85336" name="setting.duraspeed.enabled" value="1" package="com.mediatek.duraspeed" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="43" name="dtmf_tone_type" value="1" package="root" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="31038" name="unread_sms_status_lamp" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="99481" name="egg_mode_r" value="0" package="android" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="20" name="dtmf_tone" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="117614" name="volume_ring_speaker" value="12" package="android" defaultValue="12" defaultSysSet="true" />
+  <setting id="87277" name="time_12_24" value="24" package="com.android.settings" defaultValue="24" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="39787" name="volume_ring_bt_sco" value="15" package="android" defaultValue="15" defaultSysSet="true" />
+  <setting id="11532" name="system_locales" value="he-IL" package="android" defaultValue="he-IL" defaultSysSet="true" />
+  <setting id="2" name="volume_system" value="13" package="android" defaultValue="13" defaultSysSet="true" />
+  <setting id="49665" name="volume_bluetooth_sco_bt_sco_hs" value="15" package="android" defaultValue="15" defaultSysSet="true" />
+  <setting id="117861" name="volume_bluetooth_sco_bt_a2dp" value="9" package="android" defaultValue="9" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="99474" name="master_mono" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="31040" name="status_bar_show_battery_percent" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="21" name="sound_effects_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="99421" name="master_balance" value="0.0" package="com.android.settings" defaultValue="0.0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="39" name="copy_pics" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" />
+  <setting id="4085" name="volume_music_usb_headset" value="9" package="android" defaultValue="9" defaultSysSet="true" />
+  <setting id="119954" name="screen_brightness" value="130" package="android" defaultValue="130" defaultSysSet="true" />
+  <setting id="60" name="show_ime_with_hard_keyboard" value="1" package="root" preserve_in_restore="true" />
+  <setting id="117624" name="volume_voice_speaker" value="7" package="android" defaultValue="7" defaultSysSet="true" />
+  <setting id="37580" name="haptic_feedback_enabled" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+</settings>
+<namespaceHashes />

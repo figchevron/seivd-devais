@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="version_code" value="536" />
+    <int name="request_in_session_count" value="7" />
+    <long name="first_ad_req_time_ms" value="1796645121505" />
+    <long name="app_last_background_time_ms" value="1796645122570" />
+</map>

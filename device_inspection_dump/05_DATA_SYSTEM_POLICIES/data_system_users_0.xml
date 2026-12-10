@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<user id="0" serialNumber="0" flags="3091" type="android.os.usertype.full.SYSTEM" created="0" lastLoggedIn="1783346348439" lastLoggedInFingerprint="fig/FIG-H52/FIG-H52:11/RP1A.200720.011/H52E01V113:userdebug/release-keys" icon="/data/system/users/0/photo.png" profileBadge="0">
+    <name>אוהב השם</name>
+    <restrictions no_add_user="true" no_control_apps="true" no_add_managed_profile="true" no_user_switch="true" />
+    <device_policy_local_restrictions>
+        <restrictions_user user_id="0">
+            <restrictions no_control_apps="true" />
+        </restrictions_user>
+    </device_policy_local_restrictions>
+</user>

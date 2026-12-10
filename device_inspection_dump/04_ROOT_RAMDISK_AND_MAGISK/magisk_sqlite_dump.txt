@@ -1,0 +1,12 @@
+magisk_bin=/debug_ramdisk/magisk
+30.7:MAGISK:D
+30700
+=== policies ===
+uid=10052|policy=2|until=0|logging=1|notification=0
+uid=10066|policy=2|until=0|logging=1|notification=0
+uid=2000|policy=1|until=0|logging=1|notification=0
+uid=10132|policy=2|until=0|logging=0|notification=0
+=== settings ===
+key=bootloop|value=0
+=== strings ===
+=== denylist ===

@@ -1,0 +1,191 @@
+/data/data/tisinadev.activegps:
+total 80
+drwx------   8 u0_a141 u0_a141        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrws--x   3 u0_a141 u0_a141_cache  4096 2026-11-08 01:23 cache
+drwxrws--x   2 u0_a141 u0_a141_cache  4096 2026-11-17 16:24 code_cache
+drwxrwx--x   2 u0_a141 u0_a141        4096 2026-11-08 01:23 databases
+drwxrwx--x   5 u0_a141 u0_a141        4096 2026-11-08 01:23 files
+drwxrwx--x   2 u0_a141 u0_a141        4096 2026-11-08 01:23 no_backup
+drwxrwx--x   2 u0_a141 u0_a141        4096 2026-07-06 17:00 shared_prefs
+
+/data/data/tisinadev.activegps/cache:
+total 24
+drwxrws--x 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwx------ 8 u0_a141 u0_a141       4096 2026-11-17 16:24 ..
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 data
+
+/data/data/tisinadev.activegps/cache/data:
+total 24
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwxrws--x 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 ..
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 user
+
+/data/data/tisinadev.activegps/cache/data/user:
+total 24
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 ..
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 0
+
+/data/data/tisinadev.activegps/cache/data/user/0:
+total 24
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 ..
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 tisinadev.activegps
+
+/data/data/tisinadev.activegps/cache/data/user/0/tisinadev.activegps:
+total 24
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 ..
+drwx--S--- 2 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 no_backup
+
+/data/data/tisinadev.activegps/cache/data/user/0/tisinadev.activegps/no_backup:
+total 20
+drwx--S--- 2 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 .
+drwx--S--- 3 u0_a141 u0_a141_cache 4096 2026-11-08 01:23 ..
+-rw------- 1 u0_a141 u0_a141_cache    0 2026-07-06 17:00 androidx.work.workdb.lck
+
+/data/data/tisinadev.activegps/code_cache:
+total 16
+drwxrws--x 2 u0_a141 u0_a141_cache 4096 2026-11-17 16:24 .
+drwx------ 8 u0_a141 u0_a141       4096 2026-11-17 16:24 ..
+
+/data/data/tisinadev.activegps/databases:
+total 856
+drwxrwx--x 2 u0_a141 u0_a141   4096 2026-11-08 01:23 .
+drwx------ 8 u0_a141 u0_a141   4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a141 u0_a141  20480 2026-07-06 17:00 an_core.db
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-07-06 17:00 an_core.db-journal
+-rw-rw---- 1 u0_a141 u0_a141  65536 2026-07-07 06:21 com.google.android.datatransport.events
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-07-07 06:21 com.google.android.datatransport.events-journal
+-rw-rw---- 1 u0_a141 u0_a141 151552 2026-07-06 17:00 google_app_measurement.db
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-07-06 17:00 google_app_measurement.db-journal
+-rw-rw---- 1 u0_a141 u0_a141  16384 2026-07-06 17:00 google_app_measurement_local.db
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-07-06 17:00 google_app_measurement_local.db-journal
+-rw-rw---- 1 u0_a141 u0_a141 397312 2026-12-07 11:25 jedai.db
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-12-07 11:25 jedai.db-journal
+-rw-rw---- 1 u0_a141 u0_a141 155648 2026-07-06 17:00 jemma_ext.db
+-rw-rw---- 1 u0_a141 u0_a141      0 2026-07-06 17:00 jemma_ext.db-journal
+
+/data/data/tisinadev.activegps/files:
+total 84
+drwxrwx--x 5 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwx------ 8 u0_a141 u0_a141 4096 2026-11-17 16:24 ..
+drwx------ 3 u0_a141 u0_a141 4096 2026-11-08 01:23 .crashlytics.v3
+-rw------- 1 u0_a141 u0_a141   90 2026-11-08 01:23 PersistedInstallation.W0RFRkFVTFRd+MTo0ODU2MTQ5MjMzOTphbmRyb2lkOjUwN2RhZTQyMmYyMjlkOTExN2I1MDY.json
+drwx------ 3 u0_a141 u0_a141 4096 2026-11-08 01:23 anagog
+drwx------ 3 u0_a141 u0_a141 4096 2026-07-06 17:00 datastore
+-rw-rw---- 1 u0_a141 u0_a141  218 2026-11-20 03:29 frc_1:48561492339:android:507dae422f229d9117b506_firebase_defaults.json
+-rw------- 1 u0_a141 u0_a141    0 2026-11-08 01:23 generatefid.lock
+-rw------- 1 u0_a141 u0_a141    4 2026-11-08 01:23 google_app_measurement.db
+-rw------- 1 u0_a141 u0_a141 1146 2026-07-06 17:00 integration.log
+-rw------- 1 u0_a141 u0_a141    8 2026-11-08 01:23 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3:
+total 24
+drwx------ 3 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwxrwx--x 5 u0_a141 u0_a141 4096 2026-11-08 01:23 ..
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 tisinadev.activegps
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps:
+total 48
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 .
+drwx------ 3 u0_a141 u0_a141 4096 2026-11-08 01:23 ..
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 native-reports
+drwx------ 4 u0_a141 u0_a141 4096 2026-07-06 17:00 open-sessions
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 priority-reports
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 reports
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/native-reports:
+total 16
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/open-sessions:
+total 32
+drwx------ 4 u0_a141 u0_a141 4096 2026-07-06 17:00 .
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+drwx------ 2 u0_a141 u0_a141 4096 2026-07-06 17:00 6A4BB51602E00001103B8E9E01DF0F42
+drwx------ 2 u0_a141 u0_a141 4096 2026-12-07 14:34 6B16A7DA02B90001105BB23D707B126A
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/open-sessions/6A4BB51602E00001103B8E9E01DF0F42:
+total 28
+drwx------ 2 u0_a141 u0_a141 4096 2026-07-06 17:00 .
+drwx------ 4 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+-rw------- 1 u0_a141 u0_a141    0 2026-07-06 17:00 aqs.1d30fae39e864a3abaed1be83375f3ce
+-rw------- 1 u0_a141 u0_a141  207 2026-07-06 17:00 internal-keys
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/open-sessions/6B16A7DA02B90001105BB23D707B126A:
+total 40
+drwx------ 2 u0_a141 u0_a141 4096 2026-12-07 14:34 .
+drwx------ 4 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+-rw------- 1 u0_a141 u0_a141    0 2026-12-07 14:34 aqs.982d953e3d784145b1b19f979887b131
+-rw------- 1 u0_a141 u0_a141  207 2026-12-07 14:34 internal-keys
+-rw------- 1 u0_a141 u0_a141  804 2026-12-07 14:34 report
+-rw------- 1 u0_a141 u0_a141    0 2026-12-07 14:34 start-time
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/priority-reports:
+total 16
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+
+/data/data/tisinadev.activegps/files/.crashlytics.v3/tisinadev.activegps/reports:
+total 16
+drwx------ 2 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwx------ 6 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+
+/data/data/tisinadev.activegps/files/anagog:
+total 24
+drwx------ 3 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwxrwx--x 5 u0_a141 u0_a141 4096 2026-11-08 01:23 ..
+drwx------ 2 u0_a141 u0_a141 4096 2026-12-07 12:07 logs
+
+/data/data/tisinadev.activegps/files/anagog/logs:
+total 2352
+drwx------ 2 u0_a141 u0_a141    4096 2026-12-07 12:07 .
+drwx------ 3 u0_a141 u0_a141    4096 2026-11-08 01:23 ..
+-rw------- 1 u0_a141 u0_a141  828931 2026-12-07 12:07 main-261207-120730.969.log.gz
+-rw------- 1 u0_a141 u0_a141 1542123 2026-07-06 17:05 main.txt
+-rw------- 1 u0_a141 u0_a141       0 2026-07-06 17:00 main.txt.lck
+
+/data/data/tisinadev.activegps/files/datastore:
+total 32
+drwx------ 3 u0_a141 u0_a141 4096 2026-07-06 17:00 .
+drwxrwx--x 5 u0_a141 u0_a141 4096 2026-11-08 01:23 ..
+-rw------- 1 u0_a141 u0_a141  431 2026-07-06 17:00 FirebaseHeartBeatW0RFRkFVTFRd+MTo0ODU2MTQ5MjMzOTphbmRyb2lkOjUwN2RhZTQyMmYyMjlkOTExN2I1MDY.preferences_pb
+drwx------ 2 u0_a141 u0_a141 4096 2026-07-07 06:21 aqs
+
+/data/data/tisinadev.activegps/files/datastore/aqs:
+total 44
+drwx------ 2 u0_a141 u0_a141 4096 2026-07-07 06:21 .
+drwx------ 3 u0_a141 u0_a141 4096 2026-07-06 17:00 ..
+-rw------- 1 u0_a141 u0_a141    0 2026-07-06 17:00 sessionConfigsDataStore.data.lock
+-rw------- 1 u0_a141 u0_a141    4 2026-07-06 17:00 sessionConfigsDataStore.data.version
+-rw------- 1 u0_a141 u0_a141  317 2026-07-07 06:21 sessionDataStore.data
+-rw------- 1 u0_a141 u0_a141    0 2026-07-06 17:00 sessionDataStore.data.lock
+-rw------- 1 u0_a141 u0_a141    4 2026-07-06 17:00 sessionDataStore.data.version
+
+/data/data/tisinadev.activegps/no_backup:
+total 192
+drwxrwx--x 2 u0_a141 u0_a141   4096 2026-11-08 01:23 .
+drwx------ 8 u0_a141 u0_a141   4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a141 u0_a141   4096 2026-11-08 01:23 androidx.work.workdb
+-rw------- 1 u0_a141 u0_a141  32768 2026-07-06 17:00 androidx.work.workdb-shm
+-rw------- 1 u0_a141 u0_a141 127752 2026-11-08 01:23 androidx.work.workdb-wal
+
+/data/data/tisinadev.activegps/shared_prefs:
+total 112
+drwxrwx--x 2 u0_a141 u0_a141 4096 2026-07-06 17:00 .
+drwx------ 8 u0_a141 u0_a141 4096 2026-11-17 16:24 ..
+-rw-rw---- 1 u0_a141 u0_a141 1846 2026-11-08 01:28 ActiveGPSAppPrefs.xml
+-rw-rw---- 1 u0_a141 u0_a141  320 2026-07-06 17:00 JemaDeepMs.xml
+-rw-rw---- 1 u0_a141 u0_a141  238 2026-11-08 01:23 ReportIDs.xml
+-rw-rw---- 1 u0_a141 u0_a141 1143 2026-07-06 17:00 com.google.android.gms.measurement.prefs.xml
+-rw-rw---- 1 u0_a141 u0_a141  235 2026-11-08 01:23 com.google.firebase.crashlytics.xml
+-rw-rw---- 1 u0_a141 u0_a141  154 2026-07-06 17:00 debug.xml
+-rw-rw---- 1 u0_a141 u0_a141  237 2026-11-08 01:23 for_upgrade.xml
+-rw-rw---- 1 u0_a141 u0_a141  240 2026-11-08 01:23 frc_1:48561492339:android:507dae422f229d9117b506_firebase_settings.xml
+-rw-rw---- 1 u0_a141 u0_a141  117 2026-11-08 01:23 global-settings.xml
+-rw-rw---- 1 u0_a141 u0_a141  115 2026-11-08 01:23 onBoarding.xml
+-rw-rw---- 1 u0_a141 u0_a141  119 2026-11-08 01:23 perf_img_scale.xml
+-rw-rw---- 1 u0_a141 u0_a141  130 2026-11-08 01:23 reports-manager-impl-preferences.xml

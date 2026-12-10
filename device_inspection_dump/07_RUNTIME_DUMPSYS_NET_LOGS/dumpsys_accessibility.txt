@@ -1,0 +1,15 @@
+ACCESSIBILITY MANAGER (dumpsys accessibility)
+
+currentUserId=0
+User state[
+     attributes:{id=0, touchExplorationEnabled=false, serviceHandlesDoubleTap=false, requestMultiFingerGestures=false, displayMagnificationEnabled=false, autoclickEnabled=true, nonInteractiveUiTimeout=0, interactiveUiTimeout=0, installedServiceCount=2}
+     shortcut key:{}
+     button:{}
+     button target:{null}
+     Bound services:{Service[label=FIG Service, feedbackType[FEEDBACK_GENERIC], capabilities=137, eventTypes=[TYPE_VIEW_CLICKED, TYPE_VIEW_FOCUSED, TYPE_VIEW_TEXT_CHANGED, TYPE_WINDOW_STATE_CHANGED, TYPE_NOTIFICATION_STATE_CHANGED], notificationTimeout=0, requestA11yBtn=false]}
+     Enabled services:{{com.fig.service/com.fig.service.SettingsRedirectService}}
+     Binding services:{}
+     Crashed services:{}]
+Display[0] : 
+Window[AccessibilityWindowInfo[title=null, displayId=0, id=0, type=TYPE_SYSTEM, layer=1, region=SkRegion((0,0,640,41)), bounds=Rect(0, 0 - 640, 41), focused=false, active=false, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]],
+Window[AccessibilityWindowInfo[title=איסוף נתונים FIG, displayId=0, id=50, type=TYPE_APPLICATION, layer=0, region=SkRegion((0,0,640,960)), bounds=Rect(0, 0 - 640, 960), focused=true, active=true, pictureInPicture=false, hasParent=false, isAnchored=false, hasChildren=false]]

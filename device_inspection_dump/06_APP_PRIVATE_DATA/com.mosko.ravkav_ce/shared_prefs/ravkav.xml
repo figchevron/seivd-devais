@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="cards" />
+    <int name="build" value="61" />
+    <int name="versionCode" value="61" />
+</map>

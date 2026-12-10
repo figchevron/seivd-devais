@@ -1,0 +1,24 @@
+/data/user_de/0/tisinadev.activegps:
+total 52
+drwx------   5 u0_a141 u0_a141        4096 2026-11-17 16:24 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a141 u0_a141_cache  4096 2026-11-17 16:24 cache
+drwxrws--x   2 u0_a141 u0_a141_cache  4096 2026-11-08 01:24 code_cache
+drwxrwx--x   2 u0_a141 u0_a141        4096 2026-11-08 01:23 shared_prefs
+
+/data/user_de/0/tisinadev.activegps/cache:
+total 16
+drwxrws--x 2 u0_a141 u0_a141_cache 4096 2026-11-17 16:24 .
+drwx------ 5 u0_a141 u0_a141       4096 2026-11-17 16:24 ..
+
+/data/user_de/0/tisinadev.activegps/code_cache:
+total 244
+drwxrws--x 2 u0_a141 u0_a141_cache   4096 2026-11-08 01:24 .
+drwx------ 5 u0_a141 u0_a141         4096 2026-11-17 16:24 ..
+-r-------- 1 u0_a141 u0_a141_cache  45428 2026-11-08 01:24 com.android.opengl.shaders_cache
+-r-------- 1 u0_a141 u0_a141_cache 175416 2026-11-08 01:24 com.android.skia.shaders_cache
+
+/data/user_de/0/tisinadev.activegps/shared_prefs:
+total 16
+drwxrwx--x 2 u0_a141 u0_a141 4096 2026-11-08 01:23 .
+drwx------ 5 u0_a141 u0_a141 4096 2026-11-17 16:24 ..

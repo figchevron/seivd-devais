@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="fire-cls/18.6.0 android-min-sdk/26 kotlin/1.8.21 fire-fcm/23.4.0 fire-core-ktx/20.4.2 fire-analytics/21.5.0 fire-sessions/1.2.0 device-name/FIG-H52 device-model/FIG-H52 fire-core/20.4.2 fire-android/30 android-installer/com.flash.updater fire-installations/17.2.0 android-platform/ fire-transport/18.1.8 device-brand/fig android-target-sdk/33">
+        <string>2026-10-19</string>
+    </set>
+    <string name="last-used-date">2026-07-06</string>
+    <long name="fire-count" value="6" />
+    <long name="fire-global" value="1783344788992" />
+</map>

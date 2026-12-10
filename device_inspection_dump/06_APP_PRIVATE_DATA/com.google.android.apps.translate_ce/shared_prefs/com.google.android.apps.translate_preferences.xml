@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="key_offline_language_packages">
+        <string>yi</string>
+        <string>ar</string>
+        <string>iw</string>
+    </set>
+    <boolean name="key_copydrop_enable" value="false" />
+    <boolean name="key_t2t_auto_translate_copied_text" value="true" />
+    <boolean name="key_copydrop_show_icon" value="false" />
+    <string name="installation_id">bf6df78d-ed18-4657-b22d-6559a7a578ae</string>
+    <string name="en">en-US</string>
+    <boolean name="key_show_offline_v3_migration_error_card" value="false" />
+    <string name="key_tts_speed">normal</string>
+    <boolean name="SavedChineseSplitFlagState" value="true" />
+    <boolean name="key_disable_translation_cache" value="false" />
+    <string name="key_copydrop_overlay_setting_pending">FALSE</string>
+    <string name="key_recent_language_to">iw&#9;en&#9;yi&#9;ar&#9;fr&#9;hu&#9;de&#9;es&#9;la&#9;ru</string>
+    <boolean name="key_profanity_filter" value="false" />
+    <boolean name="key_prefer_network_tts" value="true" />
+    <string name="key_t2t_language_pair">en&#9;iw</string>
+    <int name="key_offline_download_network" value="1" />
+    <boolean name="key_disable_tts_cache" value="false" />
+    <string name="key_recent_language_from">en&#9;iw&#9;es&#9;yi&#9;fr&#9;ar&#9;la&#9;ru&#9;ht</string>
+    <int name="key_tooltip_shown_count_conv_tap_or_hold_lang1" value="0" />
+    <int name="key_tooltip_shown_count_conv_tap_or_hold_lang2" value="0" />
+    <string name="key_language_pair">en&#9;iw</string>
+    <string name="key_t2t_should_hide_icon">TRUE</string>
+</map>

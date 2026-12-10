@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="R_b_RPUMS" value="false" />
+    <boolean name="R_SM" value="false" />
+    <int name="RSM" value="2" />
+    <int name="RQM" value="1" />
+</map>

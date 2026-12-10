@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="lastVersion">2.23.Anki4Tora-1.7</string>
+    <int name="preferenceUpgradeVersion" value="25" />
+    <int name="backupPromptDismissedCount" value="1" />
+    <string name="language">heb</string>
+    <boolean name="acra.disable" value="false" />
+    <long name="timeToShowBackupDialog" value="1796813348104" />
+    <boolean name="widgetSmallEnabled" value="false" />
+    <boolean name="IntroductionSlidesShown" value="true" />
+</map>

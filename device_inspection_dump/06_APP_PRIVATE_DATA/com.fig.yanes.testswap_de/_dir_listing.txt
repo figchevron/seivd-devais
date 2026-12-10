@@ -1,0 +1,18 @@
+/data/user_de/0/com.fig.yanes.testswap:
+total 44
+drwx------   4 u0_a81 u0_a81        4096 2026-12-07 13:57 .
+drwxrwx--x 196 system system       16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a81 u0_a81_cache  4096 2026-12-07 13:57 cache
+drwxrws--x   2 u0_a81 u0_a81_cache  4096 2026-12-07 13:58 code_cache
+
+/data/user_de/0/com.fig.yanes.testswap/cache:
+total 16
+drwxrws--x 2 u0_a81 u0_a81_cache 4096 2026-12-07 13:57 .
+drwx------ 4 u0_a81 u0_a81       4096 2026-12-07 13:57 ..
+
+/data/user_de/0/com.fig.yanes.testswap/code_cache:
+total 160
+drwxrws--x 2 u0_a81 u0_a81_cache   4096 2026-12-07 13:58 .
+drwx------ 4 u0_a81 u0_a81         4096 2026-12-07 13:57 ..
+-r-------- 1 u0_a81 u0_a81_cache  30388 2026-12-07 13:58 com.android.opengl.shaders_cache
+-r-------- 1 u0_a81 u0_a81_cache 103732 2026-12-07 13:58 com.android.skia.shaders_cache

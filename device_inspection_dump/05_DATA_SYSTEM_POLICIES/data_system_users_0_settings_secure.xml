@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<settings version="190">
+  <setting id="594" name="lock_screen_show_notifications" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="49" name="aware_lock_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="33" name="unknown_sources_default_reversed" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="60707" name="low_power_warning_acknowledged" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="66" name="sysui_volume_up_silent" package="com.android.systemui" />
+  <setting id="1310" name="night_display_auto_mode" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="110492" name="media_button_receiver" value="ComponentInfo{in.krosbits.musicolet/in.krosbits.musicolet.RemoteMediaControlReceiver},0,1" package="android" defaultValue="ComponentInfo{in.krosbits.musicolet/in.krosbits.musicolet.RemoteMediaControlReceiver},0,1" defaultSysSet="true" />
+  <setting id="36768" name="display_density_forced" value="272" package="android" defaultValue="272" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="113887" name="incall_power_button_behavior" value="2" package="com.fig.service" preserve_in_restore="true" />
+  <setting id="19" name="immersive_mode_confirmations" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="106405" name="accessibility_shortcut_target_service" value="" package="com.android.settings" defaultValue="" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="42966" name="location_mode" value="3" package="android" defaultValue="3" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="114144" name="default_input_method" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" defaultSysSet="true" />
+  <setting id="134" name="show_zen_settings_suggestion" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="24" name="sleep_timeout" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="114126" name="zen_settings_updated" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="114118" name="location_providers_allowed" value="gps,network" package="android" defaultValue="gps,network" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="86193" name="lock_screen_allow_private_notifications" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="28" name="double_tap_to_wake" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="9" name="speak_password" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="35646" name="back_gesture_inset_scale_left" value="1.0" package="com.android.settings" defaultValue="1.0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="21" name="wake_gesture_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="13" name="screensaver_activate_on_sleep" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="35670" name="volume_hush_gesture" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="70" name="sysui_qs_fancy_anim" package="com.android.systemui" />
+  <setting id="50" name="adaptive_sleep" package="android" />
+  <setting id="1" name="backup_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="40133" name="location_changer" value="2" package="com.android.systemui" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="79" name="sysui_keyguard_right" package="com.android.systemui" />
+  <setting id="77" name="sysui_qs_move_whole_rows" package="com.android.systemui" />
+  <setting id="91" name="user_setup_complete" value="1" package="com.android.provision" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="78" name="sysui_volume_down_silent" package="com.android.systemui" />
+  <setting id="109132" name="incall_flip_end_call_behavior" value="0" package="com.fig.service" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="73" name="show_media_when_bypassing" package="com.android.systemui" />
+  <setting id="99906" name="manual_ringer_toggle_count" value="33" package="com.android.systemui" defaultValue="33" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="71" name="sysui_do_not_disturb" package="com.android.systemui" />
+  <setting id="107277" name="enabled_accessibility_services" value="com.fig.service/com.fig.service.SettingsRedirectService" package="root" defaultValue="" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="46" name="aware_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="65" name="trust_agents_initialized" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="68" name="notification_dismiss_rtl" package="com.android.systemui" />
+  <setting id="10" name="lockscreen.disabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="52" name="enabled_notification_assistant" value="android.ext.services/android.ext.services.notification.Assistant" package="android" defaultValue="android.ext.services/android.ext.services.notification.Assistant" defaultSysSet="true" />
+  <setting id="54" name="lock_screen_owner_info_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="36714" name="accessibility_shortcut_dialog_shown" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="44" name="charging_vibration_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="82884" name="accessibility_display_inversion_enabled" value="0" package="com.android.systemui" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="35651" name="back_gesture_inset_scale_right" value="1.0" package="com.android.settings" defaultValue="1.0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="86" name="selected_spell_checker_subtype" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="7" name="long_press_timeout" value="400" package="android" defaultValue="400" defaultSysSet="true" />
+  <setting id="55" name="sysui_tuner_version" value="4" package="com.android.systemui" defaultValue="4" defaultSysSet="true" />
+  <setting id="39" name="zen_duration" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="63" name="bluetooth_addr_valid" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="139" name="voice_recognition_service" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="83" name="high_priority" package="com.android.systemui" />
+  <setting id="95200" name="power_menu_locked_show_content" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="95189" name="incall_auto_record_behavior" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="20284" name="incall_power_behavior" value="2" package="com.android.settings" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="35" name="notification_badging" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="106404" name="accessibility_button_targets" value="" package="com.android.settings" defaultValue="" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="14" name="screensaver_components" value="com.google.android.deskclock/com.android.deskclock.Screensaver" package="android" defaultValue="com.google.android.deskclock/com.android.deskclock.Screensaver" defaultSysSet="true" />
+  <setting id="138" name="voice_interaction_service" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="36716" name="accessibility_display_magnification_scale" value="4.341949" package="android" defaultValue="4.341949" defaultSysSet="true" />
+  <setting id="43" name="charging_sounds_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="36835" name="qs_auto_tiles" value="inversion,night,saver" package="com.android.systemui" defaultValue="inversion,night,saver" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="1381" name="hush_gesture_used" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="12" name="screensaver_activate_on_dock" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="2" name="backup_transport" value="com.android.localtransport/.LocalTransport" package="android" defaultValue="com.android.localtransport/.LocalTransport" defaultSysSet="true" />
+  <setting id="114143" name="input_methods_subtype_history" value="io.github.sspanak.tt9/.ime.TraditionalT9;-1:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1891618174:helium314.keyboard/.latin.LatinIME;1879048207" package="android" defaultValue="io.github.sspanak.tt9/.ime.TraditionalT9;-1:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME;1891618174:helium314.keyboard/.latin.LatinIME;1879048207" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="0" name="mock_location" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="27757" name="bluetooth_name" valueBase64="AEYASQBHAC0ASAA1ADIF2QXVBeEF2dg93PE=" package="android" defaultValueBase64="AEYASQBHAC0ASAA1ADIF2QXVBeEF2dg93PE=" defaultSysSet="true" />
+  <setting id="35669" name="autofill_service" package="com.android.settings" preserve_in_restore="true" />
+  <setting id="80" name="sysui_keyguard_left" package="com.android.systemui" />
+  <setting id="20304" name="accessibility_captioning_font_scale" value="1.0" package="com.android.settings" defaultValue="1.0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="119" name="sync_parent_sounds" value="0" package="android" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="11" name="screensaver_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="113556" name="snoozed_schedule_condition_provider" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="3" name="mount_play_not_snd" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="76" name="doze_tap_gesture" package="com.android.systemui" />
+  <setting id="20308" name="accessibility_captioning_enabled" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="6" name="mount_ums_notify_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="95150" name="accessibility_shortcut_on_lock_screen" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="48" name="silence_gesture" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="95184" name="accessibility_large_pointer_icon" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="81" name="icon_blacklist" package="com.android.systemui" />
+  <setting id="27" name="android_id" value="c03e630066216e99" package="android" defaultValue="c03e630066216e99" defaultSysSet="true" />
+  <setting id="36857" name="incall_flip_auto_behavior" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="8" name="touch_exploration_enabled" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="113357" name="night_display_activated" value="0" package="android" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="95144" name="high_text_contrast_enabled" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="57506" name="sysui_qs_tiles" value="bt,vibrate,dnd,nfc,battery,cell,airplane,night,location,custom(com.github.axet.audiorecorder/.services.TileService),rotation,inversion,custom(com.figms/.FigTileService)" package="com.android.systemui" defaultValue="bt,vibrate,dnd,nfc,battery,cell,airplane,night,location,custom(com.github.axet.audiorecorder/.services.TileService),rotation,inversion,custom(com.figms/.FigTileService)" defaultSysSet="true" />
+  <setting id="101192" name="spell_checker_enabled" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="42" name="zen_settings_suggestion_viewed" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="75" name="sysui_qqs_count" package="com.android.systemui" />
+  <setting id="102" name="enabled_notification_listeners" value="com.fig.service/com.fig.service.EmergencyAlertListener" package="com.fig.service" />
+  <setting id="82" name="qs_show_brightness" package="com.android.systemui" />
+  <setting id="64" name="navigation_mode" value="2" package="com.android.systemui" defaultValue="2" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="84" name="doze_pulse_on_double_tap" package="com.android.systemui" />
+  <setting id="36467" name="enabled_notification_policy_access_packages" value="com.android.camera2:com.thewisejewish" package="android" defaultValue="com.android.camera2:com.thewisejewish" defaultSysSet="true" />
+  <setting id="111567" name="low_power_manual_activation_count" value="19" package="com.android.systemui" defaultValue="19" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="113915" name="selected_input_method_subtype" value="-1" package="android" defaultValue="-1" defaultSysSet="true" />
+  <setting id="47" name="skip_gesture" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="5" name="mount_ums_prompt" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="114146" name="reminder_exp_learning_time_elapsed" value="1827296668" package="com.android.systemui" defaultValue="1827296668" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="85166" name="notification_history_enabled" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="85" name="selected_spell_checker" value="com.google.android.inputmethod.latin/com.android.inputmethod.latin.spellcheck.AndroidSpellCheckerService" package="android" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.spellcheck.AndroidSpellCheckerService" defaultSysSet="true" />
+  <setting id="137" name="assistant" value="" package="android" defaultValue="" defaultSysSet="true" />
+  <setting id="15" name="screensaver_default_component" value="com.google.android.deskclock/com.android.deskclock.Screensaver" package="android" defaultValue="com.google.android.deskclock/com.android.deskclock.Screensaver" defaultSysSet="true" />
+  <setting id="4" name="mount_ums_autostart" value="0" package="android" defaultValue="0" defaultSysSet="true" />
+  <setting id="1311" name="night_display_custom_start_time" value="7200000" package="android" defaultValue="7200000" defaultSysSet="true" />
+  <setting id="95186" name="accessibility_autoclick_enabled" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="114123" name="install_non_market_apps" value="1" package="android" defaultValue="1" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="3609" name="suppress_auto_battery_saver_suggestion" value="1" package="com.android.settings" defaultValue="1" defaultSysSet="true" />
+  <setting id="62" name="bluetooth_address" value="F6:80:46:D7:CB:88" package="android" defaultValue="F6:80:46:D7:CB:88" defaultSysSet="true" />
+  <setting id="69" name="keyguard_slice_uri" package="com.android.systemui" />
+  <setting id="114142" name="show_ime_with_hard_keyboard" value="1" package="com.fig.service" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="114124" name="accessibility_enabled" value="1" package="android" defaultValue="1" defaultSysSet="true" />
+  <setting id="95187" name="accessibility_autoclick_delay" value="600" package="com.android.settings" defaultValue="600" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="30" name="multi_press_timeout" value="300" package="android" defaultValue="300" defaultSysSet="true" />
+  <setting id="36735" name="accessibility_display_magnification_enabled" value="0" package="com.android.settings" defaultValue="0" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="20307" name="accessibility_captioning_preset" value="4" package="com.android.settings" defaultValue="4" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="74" name="clock_seconds" package="com.android.systemui" />
+  <setting id="113356" name="night_display_last_activated_time" value="2026-07-07T06:00" package="android" defaultValue="2026-07-07T06:00" defaultSysSet="true" preserve_in_restore="true" />
+  <setting id="113896" name="enabled_input_methods" value="helium314.keyboard/.latin.LatinIME:io.github.sspanak.tt9/.ime.TraditionalT9:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" package="root" defaultValue="com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME" defaultSysSet="true" preserve_in_restore="true" />
+</settings>
+<namespaceHashes />

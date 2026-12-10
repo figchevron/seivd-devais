@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="APP_OPEN_COUNT" value="5" />
+    <boolean name="FIRST_PROCESS_FINISH" value="true" />
+    <long name="RATING_DIALOG_SHOW_TIME" value="1796645120928" />
+</map>

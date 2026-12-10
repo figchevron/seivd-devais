@@ -1,0 +1,225 @@
+/data/data/com.socialnmobile.dictapps.notepad.color.note:
+total 88
+drwx------   9 u0_a146 u0_a146        4096 2026-07-26 10:28 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x   2 u0_a146 u0_a146        4096 2026-07-26 10:28 app_textures
+drwx------   3 u0_a146 u0_a146        4096 2026-09-03 15:14 app_webview
+drwxrws--x   3 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 cache
+drwxrws--x   2 u0_a146 u0_a146_cache  4096 2026-07-23 00:31 code_cache
+drwxrwx--x   2 u0_a146 u0_a146        4096 2026-12-05 22:59 databases
+drwxrwx--x   3 u0_a146 u0_a146        4096 2026-07-28 11:08 files
+drwxrwx--x   2 u0_a146 u0_a146        4096 2026-07-06 16:59 shared_prefs
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_textures:
+total 16
+drwxrwx--x 2 u0_a146 u0_a146 4096 2026-07-26 10:28 .
+drwx------ 9 u0_a146 u0_a146 4096 2026-07-26 10:28 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview:
+total 48
+drwx------ 3 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 9 u0_a146 u0_a146 4096 2026-07-26 10:28 ..
+drwx------ 5 u0_a146 u0_a146 4096 2026-09-03 15:14 Default
+-rw------- 1 u0_a146 u0_a146  152 2026-09-03 15:14 pref_store
+-rw------- 1 u0_a146 u0_a146    0 2026-07-26 10:28 variations_seed_new
+-rw------- 1 u0_a146 u0_a146    0 2026-10-19 09:38 variations_stamp
+-rw------- 1 u0_a146 u0_a146   51 2026-09-03 15:14 webview_data.lock
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default:
+total 140
+drwx------ 5 u0_a146 u0_a146  4096 2026-09-03 15:14 .
+drwx------ 3 u0_a146 u0_a146  4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146 24576 2026-07-26 10:28 Cookies
+-rw------- 1 u0_a146 u0_a146     0 2026-07-26 10:28 Cookies-journal
+drwx------ 3 u0_a146 u0_a146  4096 2026-09-03 15:14 GPUCache
+drwx------ 2 u0_a146 u0_a146  4096 2026-09-03 15:14 Session Storage
+-rw------- 1 u0_a146 u0_a146 61440 2026-09-03 15:14 Web Data
+-rw------- 1 u0_a146 u0_a146     0 2026-09-03 15:14 Web Data-journal
+drwx------ 3 u0_a146 u0_a146  4096 2026-09-03 15:14 blob_storage
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 5 u0_a146 u0_a146 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146   24 2026-09-03 15:14 index
+drwx------ 2 u0_a146 u0_a146 4096 2026-09-03 15:14 index-dir
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 3 u0_a146 u0_a146 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146   48 2026-09-03 15:14 the-real-index
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 5 u0_a146 u0_a146 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146   61 2026-09-03 15:14 000003.log
+-rw------- 1 u0_a146 u0_a146   16 2026-09-03 15:14 CURRENT
+-rw------- 1 u0_a146 u0_a146    0 2026-09-03 15:14 LOCK
+-rw------- 1 u0_a146 u0_a146  157 2026-09-03 15:14 LOG
+-rw------- 1 u0_a146 u0_a146   41 2026-09-03 15:14 MANIFEST-000001
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 5 u0_a146 u0_a146 4096 2026-09-03 15:14 ..
+drwx------ 2 u0_a146 u0_a146 4096 2026-09-03 15:14 4e8a433c-854b-4a06-a61d-48282719cab8
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/app_webview/Default/blob_storage/4e8a433c-854b-4a06-a61d-48282719cab8:
+total 16
+drwx------ 2 u0_a146 u0_a146 4096 2026-09-03 15:14 .
+drwx------ 3 u0_a146 u0_a146 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache:
+total 24
+drwxrws--x 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx------ 9 u0_a146 u0_a146       4096 2026-07-26 10:28 ..
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 WebView
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView:
+total 84
+drwx--S--- 6 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 .
+drwxrws--x 3 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 ..
+drwx--S--- 2 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 Crash Reports
+drwx--S--- 6 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 Crashpad
+drwx--S--- 3 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 Default
+drwx--S--- 2 u0_a146 u0_a146_cache  4096 2026-09-03 15:14 SafeBrowsing
+-rw------- 1 u0_a146 u0_a146_cache 29628 2026-09-03 15:14 font_unique_name_table.pb
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 attachments
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 completed
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 new
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 pending
+-rw------- 1 u0_a146 u0_a146_cache   40 2026-09-03 15:14 settings.dat
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 HTTP Cache
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+drwx--S--- 4 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 Code Cache
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 js
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 wasm
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 4 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146_cache   24 2026-09-03 15:14 index
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 index-dir
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146_cache   48 2026-09-03 15:14 the-real-index
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 4 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146_cache   24 2026-09-03 15:14 index
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 index-dir
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 3 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+-rw------- 1 u0_a146 u0_a146_cache   48 2026-09-03 15:14 the-real-index
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 .
+drwx--S--- 6 u0_a146 u0_a146_cache 4096 2026-09-03 15:14 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/code_cache:
+total 16
+drwxrws--x 2 u0_a146 u0_a146_cache 4096 2026-07-23 00:31 .
+drwx------ 9 u0_a146 u0_a146       4096 2026-07-26 10:28 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/databases:
+total 1036
+drwxrwx--x 2 u0_a146 u0_a146   4096 2026-12-05 22:59 .
+drwx------ 9 u0_a146 u0_a146   4096 2026-07-26 10:28 ..
+-rw-rw---- 1 u0_a146 u0_a146  57344 2026-12-06 16:30 colornote.db
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-12-06 16:30 colornote.db-journal
+-rw-rw---- 1 u0_a146 u0_a146  57344 2026-12-05 22:59 colornote_temp.db
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-12-05 22:59 colornote_temp.db-journal
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-12-04 11:14 colornote_temp.db-journal-tempj
+-rw-rw---- 1 u0_a146 u0_a146  57344 2026-12-04 11:14 colornote_temp.db-temp
+-rw-rw---- 1 u0_a146 u0_a146  57344 2026-12-02 17:13 com.google.android.datatransport.events
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-12-02 17:13 com.google.android.datatransport.events-journal
+-rw-rw---- 1 u0_a146 u0_a146 716800 2026-07-06 16:59 google_app_measurement.db
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-07-06 16:59 google_app_measurement.db-journal
+-rw-rw---- 1 u0_a146 u0_a146  16384 2026-07-06 16:59 google_app_measurement_local.db
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-07-06 16:59 google_app_measurement_local.db-journal
+-rw-rw---- 1 u0_a146 u0_a146  16384 2026-07-26 10:28 internal.db
+-rw-rw---- 1 u0_a146 u0_a146      0 2026-07-26 10:28 internal.db-journal
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/files:
+total 60
+drwxrwx--x 3 u0_a146 u0_a146 4096 2026-07-28 11:08 .
+drwx------ 9 u0_a146 u0_a146 4096 2026-07-26 10:28 ..
+-rw------- 1 u0_a146 u0_a146   36 2026-07-23 01:35 DEVICE
+-rw------- 1 u0_a146 u0_a146   90 2026-07-23 01:35 PersistedInstallation.W0RFRkFVTFRd+MTo0NjEwNTc3MzI0MTk6YW5kcm9pZDoyODUwNzJkYzYwYzFkN2ZiZjg4OWY2.json
+-rw------- 1 u0_a146 u0_a146    0 2026-07-23 01:35 generatefid.lock
+-rw------- 1 u0_a146 u0_a146    4 2026-07-23 01:35 google_app_measurement.db
+-rw------- 1 u0_a146 u0_a146    8 2026-09-10 00:07 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------ 2 u0_a146 u0_a146 4096 2026-12-05 22:59 temp
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/files/temp:
+total 16
+drwx------ 2 u0_a146 u0_a146 4096 2026-12-05 22:59 .
+drwxrwx--x 3 u0_a146 u0_a146 4096 2026-07-28 11:08 ..
+
+/data/data/com.socialnmobile.dictapps.notepad.color.note/shared_prefs:
+total 72
+drwxrwx--x 2 u0_a146 u0_a146 4096 2026-07-06 16:59 .
+drwx------ 9 u0_a146 u0_a146 4096 2026-07-26 10:28 ..
+-rw-rw---- 1 u0_a146 u0_a146  582 2026-07-06 16:59 FirebaseHeartBeatW0RFRkFVTFRd+MTo0NjEwNTc3MzI0MTk6YW5kcm9pZDoyODUwNzJkYzYwYzFkN2ZiZjg4OWY2.xml
+-rw-rw---- 1 u0_a146 u0_a146  671 2026-07-07 06:34 INTERNAL_PREF.xml
+-rw-rw---- 1 u0_a146 u0_a146  109 2026-09-24 11:14 SEARCH_HISTORY.xml
+-rw-rw---- 1 u0_a146 u0_a146  319 2026-12-07 10:44 SYNC_RECORD_PREF.xml
+-rw-rw---- 1 u0_a146 u0_a146  127 2026-07-26 10:28 WebViewChromiumPrefs.xml
+-rw-rw---- 1 u0_a146 u0_a146 1317 2026-07-06 16:59 com.google.android.gms.measurement.prefs.xml
+-rw-rw---- 1 u0_a146 u0_a146 1643 2026-10-28 14:53 com.socialnmobile.dictapps.notepad.color.note_preferences.xml

@@ -1,0 +1,24 @@
+/data/data/tfilon.tfilon:
+total 56
+drwx------   5 u0_a145 u0_a145        4096 2026-07-23 01:41 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a145 u0_a145_cache  4096 2026-07-23 00:31 cache
+drwxrws--x   2 u0_a145 u0_a145_cache  4096 2026-07-23 00:31 code_cache
+drwxrwx--x   2 u0_a145 u0_a145        4096 2026-10-25 01:32 shared_prefs
+
+/data/data/tfilon.tfilon/cache:
+total 16
+drwxrws--x 2 u0_a145 u0_a145_cache 4096 2026-07-23 00:31 .
+drwx------ 5 u0_a145 u0_a145       4096 2026-07-23 01:41 ..
+
+/data/data/tfilon.tfilon/code_cache:
+total 16
+drwxrws--x 2 u0_a145 u0_a145_cache 4096 2026-07-23 00:31 .
+drwx------ 5 u0_a145 u0_a145       4096 2026-07-23 01:41 ..
+
+/data/data/tfilon.tfilon/shared_prefs:
+total 32
+drwxrwx--x 2 u0_a145 u0_a145 4096 2026-10-25 01:32 .
+drwx------ 5 u0_a145 u0_a145 4096 2026-07-23 01:41 ..
+-rw-rw---- 1 u0_a145 u0_a145  691 2026-10-25 01:32 Tfilon.xml
+-rw-rw---- 1 u0_a145 u0_a145  119 2026-07-23 01:41 perf_img_scale.xml

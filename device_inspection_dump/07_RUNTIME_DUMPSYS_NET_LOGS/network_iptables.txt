@@ -1,0 +1,264 @@
+=== iptables -S ===
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-N bw_FORWARD
+-N bw_INPUT
+-N bw_OUTPUT
+-N bw_costly_shared
+-N bw_data_saver
+-N bw_global_alert
+-N bw_happy_box
+-N bw_penalty_box
+-N fw_FORWARD
+-N fw_INPUT
+-N fw_OUTPUT
+-N oem_cta_all
+-N oem_cta_mobile
+-N oem_data
+-N oem_fwd
+-N oem_in
+-N oem_out
+-N oem_priot
+-N oem_priou
+-N st_OUTPUT
+-N st_clear_caught
+-N st_clear_detect
+-N st_penalty_log
+-N st_penalty_reject
+-N tetherctrl_FORWARD
+-N tetherctrl_counters
+-A INPUT -j bw_INPUT
+-A INPUT -j fw_INPUT
+-A INPUT -j oem_in
+-A FORWARD -j oem_fwd
+-A FORWARD -j fw_FORWARD
+-A FORWARD -j bw_FORWARD
+-A FORWARD -j tetherctrl_FORWARD
+-A OUTPUT -j oem_out
+-A OUTPUT -j fw_OUTPUT
+-A OUTPUT -j st_OUTPUT
+-A OUTPUT -j bw_OUTPUT
+-A bw_INPUT -j bw_global_alert
+-A bw_INPUT -p esp -j RETURN
+-A bw_INPUT -m mark --mark 0x100000/0x100000 -j RETURN
+-A bw_INPUT -j MARK --set-xmark 0x100000/0x100000
+-A bw_OUTPUT -j bw_global_alert
+-A bw_costly_shared -j bw_penalty_box
+-A bw_data_saver -j RETURN
+-A bw_global_alert -m quota2 ! --name globalAlert  --quota 2097152 
+-A bw_happy_box -m bpf --object-pinned /sys/fs/bpf/prog_netd_skfilter_whitelist_xtbpf -j RETURN
+-A bw_happy_box -j bw_data_saver
+-A bw_penalty_box -m bpf --object-pinned /sys/fs/bpf/prog_netd_skfilter_blacklist_xtbpf -j REJECT --reject-with icmp-port-unreachable
+-A bw_penalty_box -j bw_happy_box
+-A oem_data -j oem_priou
+-A oem_data -j oem_priot
+-A oem_out -o ppp+ -j oem_cta_mobile
+-A oem_out -o ccmni+ -j oem_cta_mobile
+-A oem_out -o ccemni+ -j oem_cta_mobile
+-A oem_out -o usb+ -j oem_cta_mobile
+-A oem_out -o cc2mni+ -j oem_cta_mobile
+-A oem_out -j oem_cta_all
+-A oem_out -j oem_data
+-A st_clear_detect -m connmark --mark 0x2000000/0x2000000 -j REJECT --reject-with icmp-port-unreachable
+-A st_clear_detect -m connmark --mark 0x1000000/0x1000000 -j RETURN
+-A st_clear_detect -p tcp -m u32 --u32 "0x0>>0x16&0x3c@0xc>>0x1a&0x3c@0x0&0xffff0000=0x16030000&&0x0>>0x16&0x3c@0xc>>0x1a&0x3c@0x4&0xff0000=0x10000" -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_clear_detect -p udp -m u32 --u32 "0x0>>0x16&0x3c@0x8&0xffff0000=0x16fe0000&&0x0>>0x16&0x3c@0x14&0xff0000=0x10000" -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_clear_detect -m connmark --mark 0x1000000/0x1000000 -j RETURN
+-A st_clear_detect -p tcp -m state --state ESTABLISHED -m u32 --u32 "0x0>>0x16&0x3c@0xc>>0x1a&0x3c@0x0&0x0=0x0" -j st_clear_caught
+-A st_clear_detect -p udp -j st_clear_caught
+-A st_penalty_log -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_penalty_log -j NFLOG
+-A st_penalty_reject -j CONNMARK --set-xmark 0x2000000/0x2000000
+-A st_penalty_reject -j NFLOG
+-A st_penalty_reject -j REJECT --reject-with icmp-port-unreachable
+-A tetherctrl_FORWARD -j DROP
+=== iptables nat ===
+-P PREROUTING ACCEPT
+-P INPUT ACCEPT
+-P OUTPUT ACCEPT
+-P POSTROUTING ACCEPT
+-N oem_epdg_nat_POSTROUTING
+-N oem_nat_pre
+-N tetherctrl_nat_POSTROUTING
+-A PREROUTING -j oem_nat_pre
+-A POSTROUTING -j oem_epdg_nat_POSTROUTING
+-A POSTROUTING -j tetherctrl_nat_POSTROUTING
+=== iptables mangle ===
+-P PREROUTING ACCEPT
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-P POSTROUTING ACCEPT
+-N bw_mangle_POSTROUTING
+-N idletimer_mangle_POSTROUTING
+-N oem_epdg_mangle_OUTPUT
+-N oem_mangle_post
+-N oem_mangle_pre
+-N routectrl_mangle_INPUT
+-N tetherctrl_mangle_FORWARD
+-N wakeupctrl_mangle_INPUT
+-A PREROUTING -j oem_mangle_pre
+-A INPUT -j wakeupctrl_mangle_INPUT
+-A INPUT -j routectrl_mangle_INPUT
+-A FORWARD -j tetherctrl_mangle_FORWARD
+-A OUTPUT -j oem_epdg_mangle_OUTPUT
+-A POSTROUTING -j oem_mangle_post
+-A POSTROUTING -j bw_mangle_POSTROUTING
+-A POSTROUTING -j idletimer_mangle_POSTROUTING
+-A bw_mangle_POSTROUTING -o ipsec+ -j RETURN
+-A bw_mangle_POSTROUTING -m policy --dir out --pol ipsec -j RETURN
+-A bw_mangle_POSTROUTING -j MARK --set-xmark 0x0/0x100000
+-A bw_mangle_POSTROUTING -m owner --uid-owner 1029 -j RETURN
+-A bw_mangle_POSTROUTING -m bpf --object-pinned /sys/fs/bpf/prog_netd_skfilter_egress_xtbpf
+-A tetherctrl_mangle_FORWARD -p tcp -m tcp --tcp-flags SYN SYN -j TCPMSS --clamp-mss-to-pmtu
+=== ip6tables -S ===
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-N bw_FORWARD
+-N bw_INPUT
+-N bw_OUTPUT
+-N bw_costly_shared
+-N bw_data_saver
+-N bw_global_alert
+-N bw_happy_box
+-N bw_penalty_box
+-N fw_FORWARD
+-N fw_INPUT
+-N fw_OUTPUT
+-N oem_cta_all
+-N oem_cta_mobile
+-N oem_data
+-N oem_fwd
+-N oem_in
+-N oem_out
+-N oem_priot
+-N oem_priou
+-N st_OUTPUT
+-N st_clear_caught
+-N st_clear_detect
+-N st_penalty_log
+-N st_penalty_reject
+-N tetherctrl_FORWARD
+-N tetherctrl_counters
+-A INPUT -j bw_INPUT
+-A INPUT -j fw_INPUT
+-A INPUT -j oem_in
+-A FORWARD -j oem_fwd
+-A FORWARD -j fw_FORWARD
+-A FORWARD -j bw_FORWARD
+-A FORWARD -j tetherctrl_FORWARD
+-A OUTPUT -j oem_out
+-A OUTPUT -j fw_OUTPUT
+-A OUTPUT -j st_OUTPUT
+-A OUTPUT -j bw_OUTPUT
+-A bw_INPUT -j bw_global_alert
+-A bw_INPUT -p esp -j RETURN
+-A bw_INPUT -m mark --mark 0x100000/0x100000 -j RETURN
+-A bw_INPUT -j MARK --set-xmark 0x100000/0x100000
+-A bw_OUTPUT -j bw_global_alert
+-A bw_costly_shared -j bw_penalty_box
+-A bw_data_saver -j RETURN
+-A bw_global_alert -m quota2 ! --name globalAlert  --quota 2097152 
+-A bw_happy_box -m bpf --object-pinned /sys/fs/bpf/prog_netd_skfilter_whitelist_xtbpf -j RETURN
+-A bw_happy_box -j bw_data_saver
+-A bw_penalty_box -m bpf --object-pinned /sys/fs/bpf/prog_netd_skfilter_blacklist_xtbpf -j REJECT --reject-with icmp6-port-unreachable
+-A bw_penalty_box -j bw_happy_box
+-A oem_data -j oem_priou
+-A oem_data -j oem_priot
+-A oem_out -o ppp+ -j oem_cta_mobile
+-A oem_out -o ccmni+ -j oem_cta_mobile
+-A oem_out -o ccemni+ -j oem_cta_mobile
+-A oem_out -o usb+ -j oem_cta_mobile
+-A oem_out -o cc2mni+ -j oem_cta_mobile
+-A oem_out -j oem_cta_all
+-A oem_out -j oem_data
+-A st_clear_detect -m connmark --mark 0x2000000/0x2000000 -j REJECT --reject-with icmp6-port-unreachable
+-A st_clear_detect -m connmark --mark 0x1000000/0x1000000 -j RETURN
+-A st_clear_detect -p tcp -m u32 --u32 "0x34>>0x1a&0x3c@0x28&0xffff0000=0x16030000&&0x34>>0x1a&0x3c@0x2c&0xff0000=0x10000" -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_clear_detect -p udp -m u32 --u32 "0x30&0xffff0000=0x16fe0000&&0x3c&0xff0000=0x10000" -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_clear_detect -m connmark --mark 0x1000000/0x1000000 -j RETURN
+-A st_clear_detect -p tcp -m state --state ESTABLISHED -m u32 --u32 "0x34>>0x1a&0x3c@0x28&0x0=0x0" -j st_clear_caught
+-A st_clear_detect -p udp -j st_clear_caught
+-A st_penalty_log -j CONNMARK --set-xmark 0x1000000/0x1000000
+-A st_penalty_log -j NFLOG
+-A st_penalty_reject -j CONNMARK --set-xmark 0x2000000/0x2000000
+-A st_penalty_reject -j NFLOG
+-A st_penalty_reject -j REJECT --reject-with icmp6-port-unreachable
+=== ip addr ===
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: dummy0: <BROADCAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/ether 4a:14:c0:82:13:60 brd ff:ff:ff:ff:ff:ff
+    inet6 fe80::4814:c0ff:fe82:1360/64 scope link 
+       valid_lft forever preferred_lft forever
+3: tunl0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN group default qlen 1000
+    link/ipip 0.0.0.0 brd 0.0.0.0
+4: ip_vti0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN group default qlen 1000
+    link/ipip 0.0.0.0 brd 0.0.0.0
+5: ip6_vti0@NONE: <NOARP> mtu 1364 qdisc noop state DOWN group default qlen 1000
+    link/tunnel6 :: brd ::
+6: sit0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN group default qlen 1000
+    link/sit 0.0.0.0 brd 0.0.0.0
+7: ip6tnl0@NONE: <NOARP> mtu 1452 qdisc noop state DOWN group default qlen 1000
+    link/tunnel6 :: brd ::
+8: ccmni0: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 46:be:dc:63:70:bf brd ff:ff:ff:ff:ff:ff
+9: ccmni1: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 5a:18:2f:04:1e:b4 brd ff:ff:ff:ff:ff:ff
+10: ccmni2: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 72:90:a2:66:1e:b6 brd ff:ff:ff:ff:ff:ff
+11: ccmni3: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 3e:de:f4:4d:64:38 brd ff:ff:ff:ff:ff:ff
+12: ccmni4: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 52:3b:b8:b5:3d:d2 brd ff:ff:ff:ff:ff:ff
+13: ccmni5: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 8a:47:85:94:4a:2c brd ff:ff:ff:ff:ff:ff
+14: ccmni6: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 2e:94:34:31:5e:2a brd ff:ff:ff:ff:ff:ff
+15: ccmni7: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] f6:72:44:10:25:ac brd ff:ff:ff:ff:ff:ff
+16: ccmni8: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 0a:9c:f9:98:18:4b brd ff:ff:ff:ff:ff:ff
+17: ccmni9: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 1a:15:34:c2:56:2b brd ff:ff:ff:ff:ff:ff
+18: ccmni10: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] fa:5f:1a:1c:0b:81 brd ff:ff:ff:ff:ff:ff
+19: ccmni11: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 2a:7b:84:96:ee:39 brd ff:ff:ff:ff:ff:ff
+20: ccmni12: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 12:eb:c3:76:29:68 brd ff:ff:ff:ff:ff:ff
+21: ccmni13: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] b2:c5:05:be:c4:bc brd ff:ff:ff:ff:ff:ff
+22: ccmni14: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 6e:1b:d4:a6:ed:97 brd ff:ff:ff:ff:ff:ff
+23: ccmni15: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] e6:96:7b:e9:d2:11 brd ff:ff:ff:ff:ff:ff
+24: ccmni16: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 26:00:89:ca:c2:67 brd ff:ff:ff:ff:ff:ff
+25: ccmni17: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 62:24:c4:fa:91:6f brd ff:ff:ff:ff:ff:ff
+26: ccmni18: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] da:a9:58:34:ff:b1 brd ff:ff:ff:ff:ff:ff
+27: ccmni19: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] 42:bd:13:c7:c2:0e brd ff:ff:ff:ff:ff:ff
+28: ccmni20: <NOARP> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/[519] d2:c9:51:cd:ed:e8 brd ff:ff:ff:ff:ff:ff
+29: ccmni-lan: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether ba:eb:72:06:20:ba brd ff:ff:ff:ff:ff:ff
+=== ip route ===
+=== ip rule ===
+0:	from all lookup local 
+10000:	from all fwmark 0xc0000/0xd0000 lookup legacy_system 
+10500:	from all iif lo oif dummy0 uidrange 0-0 lookup dummy0 
+13000:	from all fwmark 0x10063/0x1ffff iif lo lookup local_network 
+14000:	from all iif lo oif dummy0 lookup dummy0 
+15000:	from all fwmark 0x0/0x10000 lookup legacy_system 
+16000:	from all fwmark 0x0/0x10000 lookup legacy_network 
+17000:	from all fwmark 0x0/0x10000 lookup local_network 
+32000:	from all unreachable

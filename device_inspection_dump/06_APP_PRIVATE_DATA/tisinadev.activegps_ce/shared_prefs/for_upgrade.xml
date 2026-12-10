@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="last_upgrade_jedai_counter" value="19" />
+    <int name="last_version" value="4052001" />
+    <string name="last_version_name">4.52.1-canary-4</string>
+</map>

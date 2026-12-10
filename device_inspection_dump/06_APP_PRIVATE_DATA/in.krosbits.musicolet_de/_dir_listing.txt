@@ -1,0 +1,18 @@
+/data/user_de/0/in.krosbits.musicolet:
+total 44
+drwx------   4 u0_a136 u0_a136        4096 2026-07-22 23:54 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a136 u0_a136_cache  4096 2026-07-22 23:54 cache
+drwxrws--x   2 u0_a136 u0_a136_cache  4096 2026-11-20 14:26 code_cache
+
+/data/user_de/0/in.krosbits.musicolet/cache:
+total 16
+drwxrws--x 2 u0_a136 u0_a136_cache 4096 2026-07-22 23:54 .
+drwx------ 4 u0_a136 u0_a136       4096 2026-07-22 23:54 ..
+
+/data/user_de/0/in.krosbits.musicolet/code_cache:
+total 780
+drwxrws--x 2 u0_a136 u0_a136_cache   4096 2026-11-20 14:26 .
+drwx------ 4 u0_a136 u0_a136         4096 2026-07-22 23:54 ..
+-r-------- 1 u0_a136 u0_a136_cache 139392 2026-11-20 14:26 com.android.opengl.shaders_cache
+-r-------- 1 u0_a136 u0_a136_cache 629108 2026-11-20 14:26 com.android.skia.shaders_cache

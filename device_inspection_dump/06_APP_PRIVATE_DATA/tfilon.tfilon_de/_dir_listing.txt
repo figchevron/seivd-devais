@@ -1,0 +1,18 @@
+/data/user_de/0/tfilon.tfilon:
+total 44
+drwx------   4 u0_a145 u0_a145        4096 2026-07-23 00:31 .
+drwxrwx--x 196 system  system        16384 2026-07-06 17:04 ..
+drwxrws--x   2 u0_a145 u0_a145_cache  4096 2026-07-23 00:31 cache
+drwxrws--x   2 u0_a145 u0_a145_cache  4096 2026-10-21 15:15 code_cache
+
+/data/user_de/0/tfilon.tfilon/cache:
+total 16
+drwxrws--x 2 u0_a145 u0_a145_cache 4096 2026-07-23 00:31 .
+drwx------ 4 u0_a145 u0_a145       4096 2026-07-23 00:31 ..
+
+/data/user_de/0/tfilon.tfilon/code_cache:
+total 204
+drwxrws--x 2 u0_a145 u0_a145_cache   4096 2026-10-21 15:15 .
+drwx------ 4 u0_a145 u0_a145         4096 2026-07-23 00:31 ..
+-r-------- 1 u0_a145 u0_a145_cache  39392 2026-10-21 15:15 com.android.opengl.shaders_cache
+-r-------- 1 u0_a145 u0_a145_cache 139924 2026-10-21 15:15 com.android.skia.shaders_cache

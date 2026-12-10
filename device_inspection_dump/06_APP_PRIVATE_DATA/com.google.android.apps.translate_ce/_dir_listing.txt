@@ -1,0 +1,477 @@
+/data/data/com.google.android.apps.translate:
+total 104
+drwx------  11 u0_a137 u0_a137        4096 2026-09-16 03:19 .
+drwxrwx--x 196 system  system        20480 2026-07-06 17:04 ..
+drwxrwx--x  12 u0_a137 u0_a137        4096 2026-08-25 16:29 app_opmv4
+drwxrwx--x   2 u0_a137 u0_a137        4096 2026-09-16 03:19 app_textures
+drwx------   3 u0_a137 u0_a137        4096 2026-10-13 22:33 app_webview
+drwxrws--x   5 u0_a137 u0_a137_cache  4096 2026-10-13 02:02 cache
+drwxrws--x   2 u0_a137 u0_a137_cache  4096 2026-07-22 23:54 code_cache
+drwxrwx--x   2 u0_a137 u0_a137        4096 2026-10-13 02:02 databases
+drwxrwx--x  11 u0_a137 u0_a137        4096 2026-12-06 21:58 files
+drwxrwx--x   2 u0_a137 u0_a137        4096 2026-07-22 23:55 no_backup
+drwxrwx--x   2 u0_a137 u0_a137        4096 2026-12-07 11:42 shared_prefs
+
+/data/data/com.google.android.apps.translate/app_opmv4:
+total 96
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwx------ 11 u0_a137 u0_a137 4096 2026-09-16 03:19 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:57 translate_ar_en:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:28 translate_de_en:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_es:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_fr:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_hu:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:58 translate_en_iw:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_la:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_pl:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 translate_en_ru:8_3_0
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:57 translate_en_yi:8_3_0
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_ar_en:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:57 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_de_en:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:28 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_es:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_fr:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_hu:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_iw:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:58 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_la:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_pl:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_ru:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_opmv4/translate_en_yi:8_3_0:
+total 16
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:57 .
+drwxrwx--x 12 u0_a137 u0_a137 4096 2026-08-25 16:29 ..
+
+/data/data/com.google.android.apps.translate/app_textures:
+total 16
+drwxrwx--x  2 u0_a137 u0_a137 4096 2026-09-16 03:19 .
+drwx------ 11 u0_a137 u0_a137 4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/app_webview:
+total 48
+drwx------  3 u0_a137 u0_a137 4096 2026-10-13 22:33 .
+drwx------ 11 u0_a137 u0_a137 4096 2026-09-16 03:19 ..
+drwx------  5 u0_a137 u0_a137 4096 2026-10-13 22:33 Default
+-rw-------  1 u0_a137 u0_a137  152 2026-10-13 22:33 pref_store
+-rw-------  1 u0_a137 u0_a137    0 2026-09-16 03:19 variations_seed_new
+-rw-------  1 u0_a137 u0_a137    0 2026-10-13 22:33 variations_stamp
+-rw-------  1 u0_a137 u0_a137   39 2026-10-13 22:33 webview_data.lock
+
+/data/data/com.google.android.apps.translate/app_webview/Default:
+total 108
+drwx------ 5 u0_a137 u0_a137  4096 2026-10-13 22:33 .
+drwx------ 3 u0_a137 u0_a137  4096 2026-10-13 22:33 ..
+drwx------ 3 u0_a137 u0_a137  4096 2026-09-16 03:19 GPUCache
+drwx------ 2 u0_a137 u0_a137  4096 2026-10-13 22:33 Session Storage
+-rw------- 1 u0_a137 u0_a137 61440 2026-09-16 03:19 Web Data
+-rw------- 1 u0_a137 u0_a137     0 2026-09-16 03:19 Web Data-journal
+drwx------ 3 u0_a137 u0_a137  4096 2026-10-13 22:33 blob_storage
+
+/data/data/com.google.android.apps.translate/app_webview/Default/GPUCache:
+total 32
+drwx------ 3 u0_a137 u0_a137 4096 2026-09-16 03:19 .
+drwx------ 5 u0_a137 u0_a137 4096 2026-10-13 22:33 ..
+-rw------- 1 u0_a137 u0_a137   24 2026-09-16 03:19 index
+drwx------ 2 u0_a137 u0_a137 4096 2026-09-16 03:19 index-dir
+
+/data/data/com.google.android.apps.translate/app_webview/Default/GPUCache/index-dir:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-09-16 03:19 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-09-16 03:19 ..
+-rw------- 1 u0_a137 u0_a137   48 2026-09-16 03:19 the-real-index
+
+/data/data/com.google.android.apps.translate/app_webview/Default/Session Storage:
+total 52
+drwx------ 2 u0_a137 u0_a137 4096 2026-10-13 22:33 .
+drwx------ 5 u0_a137 u0_a137 4096 2026-10-13 22:33 ..
+-rw------- 1 u0_a137 u0_a137   61 2026-10-13 22:33 000003.log
+-rw------- 1 u0_a137 u0_a137   16 2026-10-13 22:33 CURRENT
+-rw------- 1 u0_a137 u0_a137    0 2026-10-13 22:33 LOCK
+-rw------- 1 u0_a137 u0_a137  145 2026-10-13 22:33 LOG
+-rw------- 1 u0_a137 u0_a137   41 2026-10-13 22:33 MANIFEST-000001
+
+/data/data/com.google.android.apps.translate/app_webview/Default/blob_storage:
+total 24
+drwx------ 3 u0_a137 u0_a137 4096 2026-10-13 22:33 .
+drwx------ 5 u0_a137 u0_a137 4096 2026-10-13 22:33 ..
+drwx------ 2 u0_a137 u0_a137 4096 2026-10-13 22:33 2aa46767-cc07-4ffa-a8fc-b1b93aa8f72e
+
+/data/data/com.google.android.apps.translate/app_webview/Default/blob_storage/2aa46767-cc07-4ffa-a8fc-b1b93aa8f72e:
+total 16
+drwx------ 2 u0_a137 u0_a137 4096 2026-10-13 22:33 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-10-13 22:33 ..
+
+/data/data/com.google.android.apps.translate/cache:
+total 48
+drwxrws--x  5 u0_a137 u0_a137_cache 4096 2026-10-13 02:02 .
+drwx------ 11 u0_a137 u0_a137       4096 2026-09-16 03:19 ..
+drwx--S---  6 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 WebView
+drwx--S---  3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 data
+-rw-------  1 u0_a137 u0_a137_cache    0 2026-12-07 11:42 og_education.db.lck
+-rw-------  1 u0_a137 u0_a137_cache    0 2026-10-13 02:02 transcribe.db.lck
+drwx--S---  2 u0_a137 u0_a137_cache 4096 2026-08-11 12:54 ttsCache
+
+/data/data/com.google.android.apps.translate/cache/WebView:
+total 84
+drwx--S--- 6 u0_a137 u0_a137_cache  4096 2026-09-16 03:20 .
+drwxrws--x 5 u0_a137 u0_a137_cache  4096 2026-10-13 02:02 ..
+drwx--S--- 2 u0_a137 u0_a137_cache  4096 2026-09-16 03:19 Crash Reports
+drwx--S--- 6 u0_a137 u0_a137_cache  4096 2026-09-16 03:19 Crashpad
+drwx--S--- 3 u0_a137 u0_a137_cache  4096 2026-09-16 03:19 Default
+drwx--S--- 2 u0_a137 u0_a137_cache  4096 2026-09-16 03:19 SafeBrowsing
+-rw------- 1 u0_a137 u0_a137_cache 29628 2026-09-16 03:20 font_unique_name_table.pb
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crash Reports:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crashpad:
+total 56
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 attachments
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 completed
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 new
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 pending
+-rw------- 1 u0_a137 u0_a137_cache   40 2026-10-13 22:33 settings.dat
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crashpad/attachments:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crashpad/completed:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crashpad/new:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/cache/WebView/Crashpad/pending:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 HTTP Cache
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+drwx--S--- 4 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 Code Cache
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache/Code Cache:
+total 32
+drwx--S--- 4 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 js
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 wasm
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache/Code Cache/js:
+total 32
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 .
+drwx--S--- 4 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+-rw------- 1 u0_a137 u0_a137_cache   24 2026-09-16 03:19 index
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 index-dir
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache/Code Cache/js/index-dir:
+total 24
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+-rw------- 1 u0_a137 u0_a137_cache   48 2026-09-16 03:20 the-real-index
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache/Code Cache/wasm:
+total 32
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 .
+drwx--S--- 4 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 ..
+-rw------- 1 u0_a137 u0_a137_cache   24 2026-09-16 03:19 index
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 index-dir
+
+/data/data/com.google.android.apps.translate/cache/WebView/Default/HTTP Cache/Code Cache/wasm/index-dir:
+total 24
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+-rw------- 1 u0_a137 u0_a137_cache   48 2026-09-16 03:20 the-real-index
+
+/data/data/com.google.android.apps.translate/cache/WebView/SafeBrowsing:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-09-16 03:19 .
+drwx--S--- 6 u0_a137 u0_a137_cache 4096 2026-09-16 03:20 ..
+
+/data/data/com.google.android.apps.translate/cache/data:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 .
+drwxrws--x 5 u0_a137 u0_a137_cache 4096 2026-10-13 02:02 ..
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 user
+
+/data/data/com.google.android.apps.translate/cache/data/user:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 ..
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 0
+
+/data/data/com.google.android.apps.translate/cache/data/user/0:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 ..
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 com.google.android.apps.translate
+
+/data/data/com.google.android.apps.translate/cache/data/user/0/com.google.android.apps.translate:
+total 24
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 ..
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 no_backup
+
+/data/data/com.google.android.apps.translate/cache/data/user/0/com.google.android.apps.translate/no_backup:
+total 20
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 .
+drwx--S--- 3 u0_a137 u0_a137_cache 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137_cache    0 2026-07-06 17:00 androidx.work.workdb.lck
+
+/data/data/com.google.android.apps.translate/cache/ttsCache:
+total 16
+drwx--S--- 2 u0_a137 u0_a137_cache 4096 2026-08-11 12:54 .
+drwxrws--x 5 u0_a137 u0_a137_cache 4096 2026-10-13 02:02 ..
+
+/data/data/com.google.android.apps.translate/code_cache:
+total 16
+drwxrws--x  2 u0_a137 u0_a137_cache 4096 2026-07-22 23:54 .
+drwx------ 11 u0_a137 u0_a137       4096 2026-09-16 03:19 ..
+
+/data/data/com.google.android.apps.translate/databases:
+total 328
+drwxrwx--x  2 u0_a137 u0_a137  4096 2026-10-13 02:02 .
+drwx------ 11 u0_a137 u0_a137  4096 2026-09-16 03:19 ..
+-rw-rw----  1 u0_a137 u0_a137 16384 2026-11-23 00:30 favoritedb_sql
+-rw-rw----  1 u0_a137 u0_a137     0 2026-11-23 00:30 favoritedb_sql-journal
+-rw-rw----  1 u0_a137 u0_a137 40960 2026-12-06 08:30 historydb_sql
+-rw-rw----  1 u0_a137 u0_a137     0 2026-12-06 08:30 historydb_sql-journal
+-rw-rw----  1 u0_a137 u0_a137  4096 2026-07-22 23:55 og_education.db
+-rw-------  1 u0_a137 u0_a137 32768 2026-12-07 11:42 og_education.db-shm
+-rw-------  1 u0_a137 u0_a137 65952 2026-07-22 23:55 og_education.db-wal
+-rw-rw----  1 u0_a137 u0_a137 16384 2026-07-22 23:55 phrasebookdb
+-rw-rw----  1 u0_a137 u0_a137     0 2026-07-22 23:55 phrasebookdb-journal
+-rw-rw----  1 u0_a137 u0_a137  4096 2026-10-13 02:02 transcribe.db
+-rw-------  1 u0_a137 u0_a137 32768 2026-10-13 02:02 transcribe.db-shm
+-rw-------  1 u0_a137 u0_a137 45352 2026-10-13 02:02 transcribe.db-wal
+
+/data/data/com.google.android.apps.translate/files:
+total 92
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 .
+drwx------ 11 u0_a137 u0_a137 4096 2026-09-16 03:19 ..
+drwx------  3 u0_a137 u0_a137 4096 2026-08-25 12:58 androidatgoogle_widgets
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 appwidget
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 datadownloadmanifest
+drwx------  2 u0_a137 u0_a137 4096 2026-12-06 08:29 datastore
+-rw-------  1 u0_a137 u0_a137    0 2026-12-06 21:58 gms_icing_mdd_garbage_filetranslate_android
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 mdd_pds_config
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 opm_vfour_copy_bundled_profiles
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 opm_vfour_manifest
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:57 opm_vfour_package_group
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 translate_android
+
+/data/data/com.google.android.apps.translate/files/androidatgoogle_widgets:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-08-25 12:58 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-09-16 03:21 shared
+
+/data/data/com.google.android.apps.translate/files/androidatgoogle_widgets/shared:
+total 20
+drwx------ 2 u0_a137 u0_a137 4096 2026-09-16 03:21 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-08-25 12:58 ..
+-rw------- 1 u0_a137 u0_a137    0 2026-09-16 03:21 WidgetInstallations.pb
+
+/data/data/com.google.android.apps.translate/files/appwidget:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-10-19 13:18 shared
+
+/data/data/com.google.android.apps.translate/files/appwidget/shared:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-10-19 13:18 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137   27 2026-10-19 13:18 AppWidgetConfig.pb
+
+/data/data/com.google.android.apps.translate/files/datadownloadmanifest:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 shared
+
+/data/data/com.google.android.apps.translate/files/datadownloadmanifest/shared:
+total 24
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+drwx------ 2 u0_a137 u0_a137 4096 2026-07-22 23:55 gtr-opmv4
+
+/data/data/com.google.android.apps.translate/files/datadownloadmanifest/shared/gtr-opmv4:
+total 32
+drwx------ 2 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137 2501 2026-07-22 23:55 gtr-translate-manifest
+-rw------- 1 u0_a137 u0_a137  121 2026-07-22 23:55 manifest_metadata.pb
+
+/data/data/com.google.android.apps.translate/files/datastore:
+total 32
+drwx------  2 u0_a137 u0_a137 4096 2026-12-06 08:29 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+-rw-------  1 u0_a137 u0_a137    3 2026-12-06 08:29 home_screen_survey.pb
+-rw-------  1 u0_a137 u0_a137    7 2026-12-03 03:38 tap_to_translate.pb
+
+/data/data/com.google.android.apps.translate/files/mdd_pds_config:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-12-06 21:58 shared
+
+/data/data/com.google.android.apps.translate/files/mdd_pds_config/shared:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-12-06 21:58 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137  171 2026-12-06 21:58 LoggingStatetranslate_android.pb
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_copy_bundled_profiles:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:55 shared
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_copy_bundled_profiles/shared:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137   85 2026-07-22 23:55 opm_vfour_copy_bundled_profiles_config.pb
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_manifest:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-07-22 23:55 shared
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_manifest/shared:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137 2504 2026-07-22 23:55 opm_vfour_local_manifest.pb
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_package_group:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:57 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  2 u0_a137 u0_a137 4096 2026-08-25 16:29 shared
+
+/data/data/com.google.android.apps.translate/files/opm_vfour_package_group/shared:
+total 24
+drwx------ 2 u0_a137 u0_a137 4096 2026-08-25 16:29 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:57 ..
+-rw------- 1 u0_a137 u0_a137 1434 2026-08-25 16:29 opm_vfour_package_group.pb
+
+/data/data/com.google.android.apps.translate/files/translate_android:
+total 24
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwxrwx--x 11 u0_a137 u0_a137 4096 2026-12-06 21:58 ..
+drwx------  3 u0_a137 u0_a137 4096 2026-07-22 23:55 shared
+
+/data/data/com.google.android.apps.translate/files/translate_android/shared:
+total 24
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 ..
+drwx------ 3 u0_a137 u0_a137 4096 2026-07-22 23:55 datadownload
+
+/data/data/com.google.android.apps.translate/files/translate_android/shared/datadownload:
+total 32
+drwx------ 3 u0_a137 u0_a137  4096 2026-07-22 23:55 .
+drwx------ 3 u0_a137 u0_a137  4096 2026-07-22 23:55 ..
+drwx------ 2 u0_a137 u0_a137 12288 2026-08-30 02:43 public
+
+/data/data/com.google.android.apps.translate/files/translate_android/shared/datadownload/public:
+total 224348
+drwx------ 2 u0_a137 u0_a137    12288 2026-08-30 02:43 .
+drwx------ 3 u0_a137 u0_a137     4096 2026-07-22 23:55 ..
+-rw------- 1 u0_a137 u0_a137   791917 2026-07-22 23:55 datadownloadfile_1784753749564
+-rw------- 1 u0_a137 u0_a137   812758 2026-07-22 23:55 datadownloadfile_1784753749565
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749655
+-rw------- 1 u0_a137 u0_a137 14574968 2026-08-25 16:28 datadownloadfile_1784753749683
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749684
+-rw------- 1 u0_a137 u0_a137 14574968 2026-08-25 16:28 datadownloadfile_1784753749692
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749693
+-rw------- 1 u0_a137 u0_a137  6755040 2026-08-25 16:28 datadownloadfile_1784753749719
+-rw------- 1 u0_a137 u0_a137 14574968 2026-08-25 16:28 datadownloadfile_1784753749721
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749722
+-rw------- 1 u0_a137 u0_a137 14574968 2026-08-25 16:28 datadownloadfile_1784753749730
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:29 datadownloadfile_1784753749731
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749741
+-rw------- 1 u0_a137 u0_a137 23278704 2026-08-25 16:28 datadownloadfile_1784753749750
+
+/data/data/com.google.android.apps.translate/no_backup:
+total 592
+drwxrwx--x  2 u0_a137 u0_a137   4096 2026-07-22 23:55 .
+drwx------ 11 u0_a137 u0_a137   4096 2026-09-16 03:19 ..
+-rw-rw----  1 u0_a137 u0_a137 106496 2026-07-06 16:50 androidx.work.workdb
+-rw-------  1 u0_a137 u0_a137  32768 2026-07-06 17:00 androidx.work.workdb-shm
+-rw-------  1 u0_a137 u0_a137 436752 2026-07-06 17:00 androidx.work.workdb-wal
+
+/data/data/com.google.android.apps.translate/shared_prefs:
+total 264
+drwxrwx--x  2 u0_a137 u0_a137  4096 2026-12-07 11:42 .
+drwx------ 11 u0_a137 u0_a137  4096 2026-09-16 03:19 ..
+-rw-rw----  1 u0_a137 u0_a137    65 2026-10-13 22:33 FeedbackContextHolder.xml
+-rw-rw----  1 u0_a137 u0_a137   262 2026-11-30 14:58 HistoryDiscoverabilityOnboarding_v2.xml
+-rw-rw----  1 u0_a137 u0_a137   217 2026-11-08 19:51 LanguagePickerSettings.xml
+-rw-rw----  1 u0_a137 u0_a137   309 2026-09-08 09:56 OpenMicSettings.xml
+-rw-rw----  1 u0_a137 u0_a137   127 2026-09-16 03:19 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a137 u0_a137  1616 2026-12-06 08:29 com.google.android.apps.translate_preferences.xml
+-rw-rw----  1 u0_a137 u0_a137   160 2026-08-25 16:27 dns_patcher.xml
+-rw-rw----  1 u0_a137 u0_a137    65 2026-07-22 23:55 gms_icing_mdd_group_key_propertiestranslate_android.xml
+-rw-rw----  1 u0_a137 u0_a137 84851 2026-08-30 02:43 gms_icing_mdd_groupstranslate_android.xml
+-rw-rw----  1 u0_a137 u0_a137   187 2026-07-24 15:17 gms_icing_mdd_manager_metadatatranslate_android.xml
+-rw-rw----  1 u0_a137 u0_a137   181 2026-07-22 23:55 gms_icing_mdd_migrations.xml
+-rw-rw----  1 u0_a137 u0_a137   130 2026-08-19 01:14 gms_icing_mdd_shared_file_manager_metadatatranslate_android.xml
+-rw-rw----  1 u0_a137 u0_a137 51126 2026-08-25 16:29 gms_icing_mdd_shared_filestranslate_android.xml
+-rw-rw----  1 u0_a137 u0_a137   562 2026-12-07 11:42 primes.xml
+-rw-rw----  1 u0_a137 u0_a137   228 2026-11-23 10:27 tts_cache_files.xml

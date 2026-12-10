@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="pref_gpu_rendering" value="true" />
+    <int name="LIST_VIEW_TYPE" value="1" />
+    <boolean name="pref_use_colordict_in_editor" value="false" />
+    <boolean name="pref_widget_compat_mode" value="false" />
+    <string name="pref_first_day_of_week">0</string>
+    <boolean name="pref_show_item_count_on_widget" value="true" />
+    <boolean name="pref_autolink_wiki_word" value="false" />
+    <string name="pref_default_sort_option">0</string>
+    <boolean name="pref_use_autolink" value="true" />
+    <boolean name="pref_edit_title" value="true" />
+    <string name="pref_autolink_phone_type">7</string>
+    <boolean name="pref_sync_on_launch" value="false" />
+    <boolean name="pref_auto_sort_by_status" value="false" />
+    <int name="pref_default_color" value="3" />
+    <boolean name="pref_secured_auto_backup" value="false" />
+    <boolean name="pref_use_note_link" value="true" />
+    <string name="pref_default_font_size">22</string>
+    <string name="pref_default_screen">0</string>
+    <boolean name="pref_enable_auto_backup" value="true" />
+    <string name="pref_widget_transparency">FF</string>
+    <long name="RATING_TIME" value="1" />
+    <string name="PREF_THEME">COLORTABLE/DEFAULT</string>
+    <boolean name="pref_usage_diagnostics" value="true" />
+    <boolean name="pref_show_all_day_reminder" value="true" />
+    <boolean name="pref_list_item_drag" value="true" />
+    <boolean name="pref_show_ime_suggestion" value="true" />
+    <string name="pref_sort_order_in_color">1</string>
+    <string name="pref_list_item_height">4</string>
+</map>

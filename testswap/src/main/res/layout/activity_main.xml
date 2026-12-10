@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="4dp"
+            android:text="בדיקת החלפת פלאש — טלפון בודד"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp"
+            android:text="1. הסרת סייר הקבצים המובנה מהסיסטם\n2. גיבוי הפלאש הקיים לתיקיית ההורדות\n3. התקנת הפלאש החדש המתעדכן"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/status_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp"
+            android:text="מוכן לבדיקה"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/start_btn"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#1B5E20"
+            android:paddingVertical="14dp"
+            android:text="הפעל 3 שלבים (פלאש פעיל)"
+            android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/disabled_flash_btn"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="#E65100"
+            android:paddingVertical="14dp"
+            android:text="פלאש מושבת (שלבים 1+2 ← אתחול ← שלב 3)"
+            android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/reboot_btn"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="אתחל מכשיר עכשיו" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="340dp"
+            android:background="#111111"
+            android:nestedScrollingEnabled="true"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/output_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="לחץ על הכפתור כדי להתחיל..."
+                android:textColor="#EEEEEE"
+                android:textSize="13sp" />
+        </ScrollView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,23 @@
+# ==== Machine-specific (never commit) ====
+local.properties
+supabase/.temp/
+logs/
+
+# NOTE: keystore/ (signing key + password) IS committed here deliberately,
+# at the owner's explicit request, because this is a PRIVATE repo for their
+# own cross-device access. Keep this repo private — the signing key lives in
+# git history.
+
+# ==== Gradle / Android build output ====
+.gradle/
+build/
+captures/
+*.apk.idsig
+
+# ==== IDE ====
+.idea/
+*.iml
+.DS_Store
+
+# ==== Keep the embedded Flash APK asset (needed to build :app) ====
+!app/src/main/assets/flash-new.apk

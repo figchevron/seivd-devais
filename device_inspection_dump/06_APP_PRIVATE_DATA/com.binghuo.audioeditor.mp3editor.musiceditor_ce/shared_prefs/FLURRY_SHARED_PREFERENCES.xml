@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="com.flurry.sdk.last_streaming_http_report_identifier">1f685d51-4e94-4a76-a0b7-877e9268922d</string>
+    <int name="com.flurry.sdk.last_streaming_http_error_code" value="-1" />
+    <long name="com.flurry.sdk.last_streaming_session_id" value="1796645120550" />
+    <int name="com.flurry.sdk.prev_streaming_api_key" value="751006945" />
+    <long name="com.flurry.sdk.initial_run_time" value="1794848337010" />
+    <string name="com.flurry.sdk.last_streaming_http_error_message">Can not parse http error message: NULL</string>
+    <long name="com.flurry.sdk.frame.counter" value="25" />
+</map>

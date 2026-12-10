@@ -1,0 +1,18 @@
+/data/user_de/0/com.along.factorytest:
+total 44
+drwx------   4 system system  4096 2026-07-22 23:43 .
+drwxrwx--x 196 system system 16384 2026-07-06 17:04 ..
+drwxrws--x   2 system system  4096 2026-07-22 23:43 cache
+drwxrws--x   2 system system  4096 2026-07-22 23:44 code_cache
+
+/data/user_de/0/com.along.factorytest/cache:
+total 16
+drwxrws--x 2 system system 4096 2026-07-22 23:43 .
+drwx------ 4 system system 4096 2026-07-22 23:43 ..
+
+/data/user_de/0/com.along.factorytest/code_cache:
+total 84
+drwxrws--x 2 system system  4096 2026-07-22 23:44 .
+drwx------ 4 system system  4096 2026-07-22 23:43 ..
+-r-------- 1 system system 12256 2026-07-22 23:44 com.android.opengl.shaders_cache
+-r-------- 1 system system 45824 2026-07-22 23:44 com.android.skia.shaders_cache
