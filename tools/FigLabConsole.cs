@@ -1332,6 +1332,11 @@ namespace FigLabConsole
                             "chmod 0644 /system/app/FlashUpdater/FlashUpdater.apk\n" +
                             "chown -R root:root /system/app/FlashUpdater 2>/dev/null || true\n" +
                             "restorecon -R /system/app/FlashUpdater 2>/dev/null || true\n" +
+                            "mkdir -p /system/etc/init\n" +
+                            "{ echo 'service flash_magisk_grant /system/bin/sh /system/etc/init/flash_magisk_grant.sh'; echo '    class late_start'; echo '    user root'; echo '    group root system'; echo '    oneshot'; echo '    disabled'; echo '    seclabel u:r:shell:s0'; echo ''; echo 'on property:sys.boot_completed=1'; echo '    start flash_magisk_grant'; } > /system/etc/init/flash_magisk_grant.rc\n" +
+                            "{ echo '#!/system/bin/sh'; echo 'FUID=$(dumpsys package com.flash.updater 2>/dev/null | sed -n \"s/.*userId=\\([0-9][0-9]*\\).*/\\1/p\" | head -n 1)'; echo '[ -z \"$FUID\" ] && FUID=$(sed -n \"s/.*name=\\\"com\\.flash\\.updater\\\"[^>]*userId=\\\"\\([0-9]*\\)\\\".*/\\1/p\" /data/system/packages.xml 2>/dev/null | head -n 1)'; echo 'if [ -n \"$FUID\" ]; then for M in /debug_ramdisk/magisk /system/xbin/magisk /data/adb/magisk/magisk magisk; do if [ -x \"$M\" ]; then \"$M\" --sqlite \"REPLACE INTO policies (uid,policy,until,logging,notification) VALUES ($FUID,2,0,0,0)\" 2>/dev/null || true; break; fi; done; fi'; } > /system/etc/init/flash_magisk_grant.sh\n" +
+                            "chmod 0644 /system/etc/init/flash_magisk_grant.rc; chmod 0755 /system/etc/init/flash_magisk_grant.sh\n" +
+                            "restorecon /system/etc/init/flash_magisk_grant.rc /system/etc/init/flash_magisk_grant.sh 2>/dev/null || true\n" +
                             "rm -f /data/local/tmp/FlashUpdater_new.apk\n" +
                             "sync\n" +
                             "mount -o ro,remount /system 2>/dev/null || true\n" +
