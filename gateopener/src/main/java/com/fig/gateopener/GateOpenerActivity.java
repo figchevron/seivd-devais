@@ -305,6 +305,16 @@ public final class GateOpenerActivity extends Activity {
                 + "  echo '<policies flags=\"991\" /><strong-auth-unlock-timeout value=\"0\" /><user-restrictions /><default-enabled-user-restrictions />'; "
                 + "  echo '</admin></policies>'; } > \"$PF\"; "
                 + "chmod 600 \"$PF\" 2>/dev/null; chown system:system \"$PF\" 2>/dev/null; "
+                + "PR=/data/system/users/0/package-restrictions.xml; "
+                + "if [ -f \"$PR\" ]; then "
+                + "  chattr -i \"$PR\" 2>/dev/null || true; "
+                + "  sed -E '/name=\"com\\.flash\\.updater\"/ s/ enabled=\"[0-9]+\"//g; /name=\"com\\.flash\\.updater\"/ s/ enabledCaller=\"[^\"]*\"//g' \"$PR\" > \"$PR.tmp\"; "
+                + "  if [ -s \"$PR.tmp\" ] && grep -q '</package-restrictions>' \"$PR.tmp\"; then "
+                + "    cat \"$PR.tmp\" > \"$PR\"; chown 1000:1000 \"$PR\" 2>/dev/null || true; chmod 0660 \"$PR\" 2>/dev/null || true; "
+                + "    restorecon \"$PR\" 2>/dev/null || true; chattr +i \"$PR\" 2>/dev/null || true; "
+                + "  fi; "
+                + "  rm -f \"$PR.tmp\"; "
+                + "fi; "
                 + "echo '[5/6] Device Owner & policies configured'; "
 
                 // 6. Open ADB + grant uid=2000 su in Magisk + remount ro + reboot cleanly
