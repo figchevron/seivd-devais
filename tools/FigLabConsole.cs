@@ -396,6 +396,10 @@ namespace FigLabConsole
 
         private readonly ComboBox cmbTargetFlash = new ComboBox();
         private readonly Button btnUsbWatch = new Button();
+        private readonly Button btnUsbRefresh = new Button();
+        private readonly Button btnUsbInstall = new Button();
+        private readonly Button btnUsbLaunch = new Button();
+        private readonly Button btnUsbBrowse = new Button();
         private readonly BufferedListView lvUsb = new BufferedListView();
         private readonly TextBox txtLog = new TextBox();
 
@@ -406,6 +410,11 @@ namespace FigLabConsole
         private readonly Dictionary<string, ListViewItem> usbRows = new Dictionary<string, ListViewItem>();
 
         private volatile bool btAutoRunning = false;
+        private volatile bool usbPollBusy = false;
+        private volatile bool usbInstallBusy = false;
+        private string lastUsbSnapshot = "";
+        private string adbExePath = "adb.exe";
+        private readonly System.Windows.Forms.Timer usbPollTimer = new System.Windows.Forms.Timer();
         private CancellationTokenSource btCts;
         private Process usbProc;
 
@@ -427,7 +436,14 @@ namespace FigLabConsole
 
             BuildLayout();
             LoadDefaults();
-            Shown += (s, e) => Task.Run(() => ScanOnce(true, false));
+            Shown += (s, e) =>
+            {
+                Task.Run(() => ScanOnce(true, false));
+                Task.Run(() => RefreshUsbDevices(true));
+                usbPollTimer.Interval = 2500;
+                usbPollTimer.Tick += (ts, te) => Task.Run(() => RefreshUsbDevices(false));
+                usbPollTimer.Start();
+            };
             FormClosing += (s, e) => StopAllBackground();
         }
 
@@ -570,12 +586,28 @@ namespace FigLabConsole
             };
 
             cmbTargetFlash.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbTargetFlash.Width = 220;
+            cmbTargetFlash.Width = 195;
             cmbTargetFlash.Margin = new Padding(2, 3, 4, 2);
 
-            StyleBtn(btnUsbWatch, "הפעל מעקב USB", Color.FromArgb(16, 185, 129));
+            StyleBtn(btnUsbWatch, "מעקב אוטומטי", Color.FromArgb(16, 185, 129));
             btnUsbWatch.Click += (s, e) => ToggleUsbWatch();
-            usbTools.Controls.AddRange(new Control[] { btnUsbWatch, cmbTargetFlash });
+
+            StyleBtn(btnUsbInstall, "התקן לנבחר", Color.FromArgb(37, 99, 235));
+            btnUsbInstall.Click += (s, e) => InstallSelectedUsbDevice();
+
+            StyleBtn(btnUsbLaunch, "פתח Flash", Color.FromArgb(71, 85, 105));
+            btnUsbLaunch.Click += (s, e) => LaunchFlashOnSelectedUsb();
+
+            StyleBtn(btnUsbRefresh, "רענן", Color.FromArgb(51, 65, 85));
+            btnUsbRefresh.Click += (s, e) => Task.Run(() => RefreshUsbDevices(true));
+
+            StyleBtn(btnUsbBrowse, "קובץ...", Color.FromArgb(51, 65, 85));
+            btnUsbBrowse.Click += (s, e) => BrowseTargetFlashApk();
+
+            usbTools.Controls.AddRange(new Control[]
+            {
+                btnUsbWatch, btnUsbInstall, btnUsbLaunch, btnUsbRefresh, btnUsbBrowse, cmbTargetFlash
+            });
 
             lvUsb.Dock = DockStyle.Fill;
             lvUsb.BackColor = BgList;
@@ -590,8 +622,22 @@ namespace FigLabConsole
                     string p = lvUsb.SelectedItems[0].Tag as string;
                     if (!string.IsNullOrEmpty(p) && File.Exists(p))
                         Process.Start("notepad.exe", p);
+                    else
+                        InstallSelectedUsbDevice();
                 }
             };
+            var usbMenu = new ContextMenuStrip();
+            usbMenu.Items.Add("התקן / עדכן Flash למכשיר זה", null, (s, e) => InstallSelectedUsbDevice());
+            usbMenu.Items.Add("פתח Flash במכשיר", null, (s, e) => LaunchFlashOnSelectedUsb());
+            usbMenu.Items.Add("פתח לוג צריבה", null, (s, e) =>
+            {
+                if (lvUsb.SelectedItems.Count > 0)
+                {
+                    string p = lvUsb.SelectedItems[0].Tag as string;
+                    if (!string.IsNullOrEmpty(p) && File.Exists(p)) Process.Start("notepad.exe", p);
+                }
+            });
+            lvUsb.ContextMenuStrip = usbMenu;
 
             usbBody.Controls.Add(lvUsb, 0, 1);
             usbBody.Controls.Add(usbTools, 0, 0);
@@ -695,15 +741,47 @@ namespace FigLabConsole
 
         private void LoadDefaults()
         {
+            adbExePath = ResolveAdbPath();
             SetSelectedApk(Path.Combine(repoRoot, "fig-helper.apk"));
 
             string flashRel = Path.Combine(repoRoot, @"flash\build\outputs\apk\release\flash-release.apk");
+            if (!File.Exists(flashRel)) flashRel = Path.Combine(repoRoot, "flash-release.apk");
             string flashNano = Path.Combine(repoRoot, "flash-nano.apk");
+            string flashFull = @"C:\Users\זוסמן\Documents\figchevron\Flash-Updater\flash\build\outputs\apk\auto\release\flash-auto-release.apk";
             if (File.Exists(flashRel)) cmbTargetFlash.Items.Add(new FlashChoice("flash-release.apk (24 KB)", flashRel));
+            if (File.Exists(flashFull)) cmbTargetFlash.Items.Add(new FlashChoice("flash-auto-release.apk (מלא)", flashFull));
             if (File.Exists(flashNano)) cmbTargetFlash.Items.Add(new FlashChoice("flash-nano.apk (10 KB)", flashNano));
             if (cmbTargetFlash.Items.Count > 0) cmbTargetFlash.SelectedIndex = 0;
 
-            AppendLog("מוכן. קובץ בלוטוס: " + selectedApkPath);
+            AppendLog("מוכן. קובץ בלוטוס: " + selectedApkPath + " | ADB: " + adbExePath);
+        }
+
+        private static string ResolveAdbPath()
+        {
+            string[] candidates = new string[]
+            {
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Android\Sdk\platform-tools\adb.exe"),
+                @"C:\AndroidSdk\platform-tools\adb.exe"
+            };
+            foreach (string c in candidates)
+            {
+                if (File.Exists(c)) return c;
+            }
+            return "adb.exe";
+        }
+
+        private void BrowseTargetFlashApk()
+        {
+            using (var ofd = new OpenFileDialog { Filter = "APK Files (*.apk)|*.apk|All Files (*.*)|*.*" })
+            {
+                if (ofd.ShowDialog() == DialogResult.OK)
+                {
+                    long kb = Math.Max(1, new FileInfo(ofd.FileName).Length / 1024);
+                    var item = new FlashChoice(Path.GetFileName(ofd.FileName) + " (" + kb + " KB)", ofd.FileName);
+                    cmbTargetFlash.Items.Insert(0, item);
+                    cmbTargetFlash.SelectedIndex = 0;
+                }
+            }
         }
 
         private sealed class FlashChoice
@@ -930,7 +1008,7 @@ namespace FigLabConsole
             {
                 try { usbProc.Kill(); } catch { }
                 usbProc = null;
-                btnUsbWatch.Text = "הפעל מעקב USB";
+                btnUsbWatch.Text = "מעקב אוטומטי";
                 btnUsbWatch.BackColor = Color.FromArgb(16, 185, 129);
                 AppendLog("מעקב USB הופסק.");
                 return;
@@ -1050,11 +1128,277 @@ namespace FigLabConsole
         private void StopAllBackground()
         {
             btAutoRunning = false;
+            try { usbPollTimer.Stop(); } catch { }
             if (btCts != null) btCts.Cancel();
             if (usbProc != null && !usbProc.HasExited)
             {
                 try { usbProc.Kill(); } catch { }
             }
+        }
+
+        private string RunAdb(string args, int timeoutMs)
+        {
+            var psi = new ProcessStartInfo
+            {
+                FileName = adbExePath,
+                Arguments = args,
+                UseShellExecute = false,
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                CreateNoWindow = true,
+                StandardOutputEncoding = Encoding.UTF8,
+                StandardErrorEncoding = Encoding.UTF8
+            };
+            using (var p = Process.Start(psi))
+            {
+                string so = p.StandardOutput.ReadToEnd();
+                string se = p.StandardError.ReadToEnd();
+                p.WaitForExit(timeoutMs);
+                return (so + "\n" + se).Trim();
+            }
+        }
+
+        private void RefreshUsbDevices(bool force)
+        {
+            if (usbPollBusy || usbInstallBusy || IsDisposed || !IsHandleCreated) return;
+            usbPollBusy = true;
+            try
+            {
+                string raw = RunAdb("devices -l", 5000);
+                var list = new List<string[]>();
+                var snapSb = new StringBuilder();
+                foreach (string line in raw.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries))
+                {
+                    string t = line.Trim();
+                    if (t.StartsWith("List of devices") || t.StartsWith("* daemon")) continue;
+                    string[] parts = t.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+                    if (parts.Length >= 2)
+                    {
+                        list.Add(new[] { parts[0], parts[1] });
+                        snapSb.Append(parts[0]).Append(':').Append(parts[1]).Append('|');
+                    }
+                }
+                string snap = snapSb.ToString();
+                if (!force && snap == lastUsbSnapshot) return;
+                lastUsbSnapshot = snap;
+
+                foreach (var entry in list)
+                {
+                    string serial = entry[0];
+                    string state = entry[1];
+                    string stLabel = state == "device" ? "מחובר" : (state == "unauthorized" ? "אשר מסך" : state);
+                    string detail;
+                    if (state == "device")
+                    {
+                        detail = QueryUsbDeviceSummary(serial);
+                    }
+                    else if (state == "unauthorized")
+                    {
+                        detail = "אשר ניפוי באגים (USB Debugging) במסך הטלפון";
+                    }
+                    else
+                    {
+                        detail = "בדוק כבל USB (" + state + ")";
+                    }
+
+                    ListViewItem existing;
+                    bool keepWatchStatus = false;
+                    if (usbRows.TryGetValue(serial, out existing))
+                    {
+                        string curSt = existing.SubItems[1].Text;
+                        if (curSt == "מעבד..." || curSt == "READY" || curSt == "מתקין...")
+                            keepWatchStatus = true;
+                    }
+                    if (!keepWatchStatus)
+                        UpsertUsbRow(serial, stLabel, detail, null);
+                }
+            }
+            catch { }
+            finally { usbPollBusy = false; }
+        }
+
+        private string QueryUsbDeviceSummary(string serial)
+        {
+            string dump = RunAdb("-s " + serial + " shell \"dumpsys package com.flash.updater | grep -E 'versionCode=|versionName=|enabled=' | head -n 5\"", 5000);
+            string ver = ExtractVal(dump, "versionName=");
+            string vc = ExtractVal(dump, "versionCode=");
+            string su = RunAdb("-s " + serial + " shell \"/debug_ramdisk/su -c id 2>&1\"", 4000);
+            bool hasRoot = su.Contains("uid=0(root)");
+            string flashStr = string.IsNullOrEmpty(ver) ? "Flash: לא מותקן" : ("Flash: " + ver + (string.IsNullOrEmpty(vc) ? "" : " (" + vc + ")"));
+            return flashStr + " | Root: " + (hasRoot ? "פתוח" : "חסום");
+        }
+
+        private static string ExtractVal(string text, string key)
+        {
+            int idx = text.IndexOf(key, StringComparison.Ordinal);
+            if (idx < 0) return "";
+            int start = idx + key.Length;
+            int end = start;
+            while (end < text.Length && !char.IsWhiteSpace(text[end])) end++;
+            return text.Substring(start, end - start);
+        }
+
+        private string GetSelectedUsbSerial()
+        {
+            if (lvUsb.SelectedItems.Count > 0)
+                return lvUsb.SelectedItems[0].Text;
+            if (lvUsb.Items.Count > 0)
+                return lvUsb.Items[0].Text;
+            return null;
+        }
+
+        private void LaunchFlashOnSelectedUsb()
+        {
+            string serial = GetSelectedUsbSerial();
+            if (string.IsNullOrEmpty(serial)) { MessageBox.Show("אין מכשיר USB מחובר."); return; }
+            Task.Run(() =>
+            {
+                AppendLog("[USB -> " + serial + "] פותח com.flash.updater...");
+                string r = RunAdb("-s " + serial + " shell monkey -p com.flash.updater -c android.intent.category.LAUNCHER 1", 6000);
+                AppendLog("[USB -> " + serial + "] " + r);
+            });
+        }
+
+        private void InstallSelectedUsbDevice()
+        {
+            string serial = GetSelectedUsbSerial();
+            if (string.IsNullOrEmpty(serial)) { MessageBox.Show("אין מכשיר USB מחובר."); return; }
+            var choice = cmbTargetFlash.SelectedItem as FlashChoice;
+            if (choice == null || !File.Exists(choice.FullPath)) { MessageBox.Show("בחר קובץ Flash APK תקין."); return; }
+            if (usbInstallBusy) return;
+
+            usbInstallBusy = true;
+            string apkPath = choice.FullPath;
+            Task.Run(() =>
+            {
+                try
+                {
+                    UpsertUsbRow(serial, "מתקין...", Path.GetFileName(apkPath), null);
+                    AppendLog("[USB -> " + serial + "] מתחיל התקנת " + Path.GetFileName(apkPath) + "...");
+                    string tmpApk = Path.Combine(Path.GetTempPath(), "fig_flash_install_" + serial + ".apk");
+                    File.Copy(apkPath, tmpApk, true);
+                    long expectedBytes = new FileInfo(tmpApk).Length;
+
+                    string dump = RunAdb("-s " + serial + " shell \"dumpsys package com.flash.updater | grep -E 'versionName=' | head -n 1\"", 4000);
+                    bool notInstalled = string.IsNullOrEmpty(ExtractVal(dump, "versionName="));
+
+                    string instOut = RunAdb("-s " + serial + " install -r \"" + tmpApk + "\"", 45000);
+                    AppendLog("[USB -> " + serial + "] " + instOut);
+
+                    if (instOut.Contains("Success"))
+                    {
+                        if (notInstalled)
+                        {
+                            string dpmOut = RunAdb("-s " + serial + " shell dpm set-device-owner com.flash.updater/.FlashDeviceAdminReceiver 2>&1", 6000);
+                            AppendLog("[USB -> " + serial + "] DPM: " + dpmOut);
+                        }
+                        RunAdb("-s " + serial + " shell monkey -p com.flash.updater -c android.intent.category.LAUNCHER 1", 5000);
+                        try { File.Delete(tmpApk); } catch { }
+                        UpsertUsbRow(serial, "READY", "הותקן בהצלחה ✓", null);
+                        return;
+                    }
+
+                    if (instOut.Contains("INSTALL_FAILED_VERSION_DOWNGRADE") || instOut.Contains("INSTALL_FAILED_UPDATE_INCOMPATIBLE"))
+                    {
+                        string suCheck = RunAdb("-s " + serial + " shell \"/debug_ramdisk/su -c id 2>&1\"", 4000);
+                        if (!suCheck.Contains("uid=0(root)"))
+                        {
+                            try { File.Delete(tmpApk); } catch { }
+                            UpsertUsbRow(serial, "ERROR", "מותקנת גרסת יצרן ואין Root ב-ADB — שלח קודם fig-helper.apk בבלוטוס", null);
+                            AppendLog("[USB -> " + serial + "] ✗ אין Root ב-ADB. יש לשלוח קודם fig-helper.apk בבלוטוס.");
+                            return;
+                        }
+
+                        AppendLog("[USB -> " + serial + "] זוהתה גרסת יצרן + Root! מבצע החלפה ישירה בסיסטם...");
+                        string pushOut = RunAdb("-s " + serial + " push \"" + tmpApk + "\" /data/local/tmp/FlashUpdater_new.apk", 30000);
+                        AppendLog("[USB -> " + serial + "] " + pushOut);
+                        try { File.Delete(tmpApk); } catch { }
+
+                        string suCmd =
+                            "set -e\n" +
+                            "mkdir -p /sdcard/fig_policy_backup\n" +
+                            "cp -f /data/system/users/0.xml /sdcard/fig_policy_backup/0.xml.bak 2>/dev/null || true\n" +
+                            "mount -o rw,remount / 2>/dev/null || true\n" +
+                            "mount -o rw,remount /system 2>/dev/null || true\n" +
+                            "rm -f /system/preload/soundcore.apk 2>/dev/null || true\n" +
+                            "rm -rf /system/priv-app/FlashUpdater\n" +
+                            "rm -rf /data/app/*/com.flash.updater* /data/app/*com.flash.updater* /data/data/com.flash.updater /data/user/0/com.flash.updater /data/user_de/0/com.flash.updater 2>/dev/null || true\n" +
+                            "mkdir -p /system/app/FlashUpdater\n" +
+                            "cp -f /data/local/tmp/FlashUpdater_new.apk /system/app/FlashUpdater/FlashUpdater.apk.tmp\n" +
+                            "SZ=$(wc -c < /system/app/FlashUpdater/FlashUpdater.apk.tmp | tr -d ' ')\n" +
+                            "if [ \"$SZ\" != \"" + expectedBytes + "\" ]; then rm -f /system/app/FlashUpdater/FlashUpdater.apk.tmp; exit 12; fi\n" +
+                            "mv -f /system/app/FlashUpdater/FlashUpdater.apk.tmp /system/app/FlashUpdater/FlashUpdater.apk\n" +
+                            "chmod 0755 /system/app /system/app/FlashUpdater\n" +
+                            "chmod 0644 /system/app/FlashUpdater/FlashUpdater.apk\n" +
+                            "chown -R root:root /system/app/FlashUpdater 2>/dev/null || true\n" +
+                            "restorecon -R /system/app/FlashUpdater 2>/dev/null || true\n" +
+                            "rm -f /data/local/tmp/FlashUpdater_new.apk\n" +
+                            "sync\n" +
+                            "mount -o ro,remount /system 2>/dev/null || true\n" +
+                            "mount -o ro,remount / 2>/dev/null || true\n" +
+                            "OF=/data/system/device_owner_2.xml\n" +
+                            "{ echo \"<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\"; echo '<root>'; echo '<device-owner package=\"com.flash.updater\" name=\"\" component=\"com.flash.updater/com.flash.updater.FlashDeviceAdminReceiver\" userRestrictionsMigrated=\"true\" isPoOrganizationOwnedDevice=\"true\" />'; echo '<device-owner-context userId=\"0\" />'; echo '</root>'; } > \"$OF\"\n" +
+                            "chmod 600 \"$OF\"; chown system:system \"$OF\" 2>/dev/null || true\n" +
+                            "PF=/data/system/device_policies.xml\n" +
+                            "{ echo \"<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\"; echo '<policies setup-complete=\"true\">'; echo '<admin name=\"com.flash.updater/com.flash.updater.FlashDeviceAdminReceiver\">'; echo '<policies flags=\"991\" /><strong-auth-unlock-timeout value=\"0\" />'; echo '<user-restrictions /><default-enabled-user-restrictions />'; echo '</admin></policies>'; } > \"$PF\"\n" +
+                            "chmod 600 \"$PF\"; chown system:system \"$PF\" 2>/dev/null || true\n" +
+                            "PR=/data/system/users/0/package-restrictions.xml\n" +
+                            "if [ -f \"$PR\" ]; then\n" +
+                            "  chattr -i \"$PR\" 2>/dev/null || true\n" +
+                            "  sed -E '/name=\"com\\.flash\\.updater\"/ s/ enabled=\"[0-9]+\"//g; /name=\"com\\.flash\\.updater\"/ s/ enabledCaller=\"[^\"]*\"//g' \"$PR\" > \"$PR.tmp\"\n" +
+                            "  if [ -s \"$PR.tmp\" ] && grep -q '</package-restrictions>' \"$PR.tmp\"; then\n" +
+                            "    cat \"$PR.tmp\" > \"$PR\"; chown 1000:1000 \"$PR\" 2>/dev/null || true; chmod 0660 \"$PR\" 2>/dev/null || true\n" +
+                            "    restorecon \"$PR\" 2>/dev/null || true; chattr +i \"$PR\" 2>/dev/null || true\n" +
+                            "  fi\n" +
+                            "  rm -f \"$PR.tmp\"\n" +
+                            "fi\n" +
+                            "sync\n" +
+                            "echo BURNED_OK\n";
+
+                        var psi = new ProcessStartInfo
+                        {
+                            FileName = adbExePath,
+                            Arguments = "-s " + serial + " shell /debug_ramdisk/su",
+                            UseShellExecute = false,
+                            RedirectStandardInput = true,
+                            RedirectStandardOutput = true,
+                            RedirectStandardError = true,
+                            CreateNoWindow = true
+                        };
+                        string suOut;
+                        using (var p = Process.Start(psi))
+                        {
+                            p.StandardInput.Write(suCmd);
+                            p.StandardInput.Close();
+                            suOut = p.StandardOutput.ReadToEnd() + p.StandardError.ReadToEnd();
+                            p.WaitForExit(30000);
+                        }
+                        AppendLog("[USB -> " + serial + "] " + suOut.Trim());
+                        if (suOut.Contains("BURNED_OK"))
+                        {
+                            UpsertUsbRow(serial, "READY", "נצרב לסיסטם ✓ מאתחל...", null);
+                            RunAdb("-s " + serial + " reboot", 5000);
+                        }
+                        else
+                        {
+                            UpsertUsbRow(serial, "ERROR", "החלפה נכשלה: " + suOut.Trim(), null);
+                        }
+                        return;
+                    }
+
+                    try { File.Delete(tmpApk); } catch { }
+                    UpsertUsbRow(serial, "ERROR", instOut, null);
+                }
+                catch (Exception ex)
+                {
+                    UpsertUsbRow(serial, "ERROR", ex.Message, null);
+                    AppendLog("[USB -> " + serial + "] ✗ " + ex.Message);
+                }
+                finally
+                {
+                    usbInstallBusy = false;
+                }
+            });
         }
     }
 }
