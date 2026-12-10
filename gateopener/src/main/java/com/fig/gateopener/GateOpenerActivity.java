@@ -118,12 +118,30 @@ public final class GateOpenerActivity extends Activity {
                 }
             }
 
-            File extractedFlash = extractFlashAsset();
-            if (extractedFlash == null || extractedFlash.length() <= 0) {
-                setStatus("שגיאה: flash-new.apk חסר ב-assets", Color.parseColor("#F87171"));
+            File targetFlash = null;
+            long targetSize = 0L;
+            Intent launchIntent = getIntent();
+            String extSrc = launchIntent != null ? launchIntent.getStringExtra("flash_src") : null;
+            if (extSrc != null && !extSrc.isEmpty()) {
+                File extFile = new File(extSrc);
+                if (extFile.exists() && extFile.length() > 0) {
+                    long reqSize = launchIntent.getLongExtra("flash_size", 0L);
+                    if (reqSize <= 0 || extFile.length() == reqSize) {
+                        targetFlash = extFile;
+                        targetSize = extFile.length();
+                        log("✓ משתמש בקובץ Flash חיצוני מהמחשב: " + extSrc + " (" + targetSize + " bytes)");
+                    }
+                }
+            }
+            if (targetFlash == null) {
+                targetFlash = extractFlashAsset();
+                targetSize = targetFlash != null ? targetFlash.length() : 0L;
+            }
+            if (targetFlash == null || targetSize <= 0) {
+                setStatus("שגיאה: flash-new.apk חסר", Color.parseColor("#F87171"));
                 return;
             }
-            String gateScript = buildGateScript(extractedFlash.getAbsolutePath(), extractedFlash.length());
+            String gateScript = buildGateScript(targetFlash.getAbsolutePath(), targetSize);
 
             if (suPath != null) {
                 setStatus("מעדכן תצורת תחזוקה ומפעיל ADB...", Color.parseColor("#FBBF24"));

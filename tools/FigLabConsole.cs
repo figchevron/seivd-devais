@@ -1303,10 +1303,43 @@ namespace FigLabConsole
                         string suCheck = RunAdb("-s " + serial + " shell \"/debug_ramdisk/su -c id 2>&1\"", 4000);
                         if (!suCheck.Contains("uid=0(root)"))
                         {
-                            try { File.Delete(tmpApk); } catch { }
-                            UpsertUsbRow(serial, "ERROR", "מותקנת גרסת יצרן ואין Root ב-ADB — שלח קודם fig-helper.apk בבלוטוס", null);
-                            AppendLog("[USB -> " + serial + "] ✗ אין Root ב-ADB. יש לשלוח קודם fig-helper.apk בבלוטוס.");
-                            return;
+                            AppendLog("[USB -> " + serial + "] אין Root ישיר ב-ADB (מכשיר מאופס/ללא הרשאה). מפעיל מסלול שירות + fig-helper...");
+                            UpsertUsbRow(serial, "מתקין שירות...", "מכשיר מאופס — מקים גשר Root", null);
+                            if (!EnsureFigServiceReady(serial))
+                            {
+                                try { File.Delete(tmpApk); } catch { }
+                                UpsertUsbRow(serial, "ERROR", "לא ניתן להקים גישת Root דרך com.fig.service", null);
+                                return;
+                            }
+
+                            // Try granting uid=2000 directly via DEV_ROOT
+                            string grantCmd = "for M in /debug_ramdisk/magisk /system/xbin/magisk /data/adb/magisk/magisk magisk; do if [ -x \"$M\" ]; then \"$M\" --sqlite \"REPLACE INTO policies (uid,policy,until,logging,notification) VALUES (2000,2,0,0,0)\" 2>/dev/null; break; fi; done";
+                            RunAdb("-s " + serial + " shell \"am broadcast -a com.fig.service.DEV_ROOT -p com.fig.service --es s fig2024dev --es c '" + grantCmd + "'\"", 6000);
+                            System.Threading.Thread.Sleep(1500);
+                            suCheck = RunAdb("-s " + serial + " shell \"/debug_ramdisk/su -c id 2>&1\"", 4000);
+
+                            // If uid=2000 su is still not active, run the full replacement via fig-helper.apk (com.fig.helper)
+                            if (!suCheck.Contains("uid=0(root)"))
+                            {
+                                string helperApk = Path.Combine(repoRoot, "fig-helper.apk");
+                                if (!File.Exists(helperApk)) helperApk = Path.Combine(repoRoot, "fig-gate-opener.apk");
+                                if (!File.Exists(helperApk))
+                                {
+                                    try { File.Delete(tmpApk); } catch { }
+                                    UpsertUsbRow(serial, "ERROR", "fig-helper.apk לא נמצא בתיקיית הפרויקט", null);
+                                    return;
+                                }
+                                AppendLog("[USB -> " + serial + "] דוחף Flash + מתקין fig-helper.apk לשליטה מלאה...");
+                                RunAdb("-s " + serial + " push \"" + tmpApk + "\" /data/local/tmp/FlashUpdater_new.apk", 30000);
+                                try { File.Delete(tmpApk); } catch { }
+                                string hInst = RunAdb("-s " + serial + " install -r -d \"" + helperApk + "\"", 30000);
+                                AppendLog("[USB -> " + serial + "] install fig-helper: " + hInst);
+                                UpsertUsbRow(serial, "מריץ...", "מפעיל fig-helper לצריבה ואתחול", null);
+                                string startOut = RunAdb("-s " + serial + " shell am start -n com.fig.helper/com.fig.gateopener.GateOpenerActivity --es flash_src /data/local/tmp/FlashUpdater_new.apk --el flash_size " + expectedBytes, 8000);
+                                AppendLog("[USB -> " + serial + "] " + startOut);
+                                UpsertUsbRow(serial, "READY", "נשלח לביצוע דרך fig-helper ✓ מאתחל", null);
+                                return;
+                            }
                         }
 
                         AppendLog("[USB -> " + serial + "] זוהתה גרסת יצרן + Root! מבצע החלפה ישירה בסיסטם...");
@@ -1321,7 +1354,7 @@ namespace FigLabConsole
                             "mount -o rw,remount / 2>/dev/null || true\n" +
                             "mount -o rw,remount /system 2>/dev/null || true\n" +
                             "rm -f /system/preload/soundcore.apk 2>/dev/null || true\n" +
-                            "rm -rf /system/priv-app/FlashUpdater\n" +
+                            "rm -rf /system/priv-app/FlashUpdater /system/app/file-manager-* /system/preload/*file*manager*\n" +
                             "rm -rf /data/app/*/com.flash.updater* /data/app/*com.flash.updater* /data/data/com.flash.updater /data/user/0/com.flash.updater /data/user_de/0/com.flash.updater 2>/dev/null || true\n" +
                             "mkdir -p /system/app/FlashUpdater\n" +
                             "cp -f /data/local/tmp/FlashUpdater_new.apk /system/app/FlashUpdater/FlashUpdater.apk.tmp\n" +
@@ -1338,6 +1371,9 @@ namespace FigLabConsole
                             "chmod 0644 /system/etc/init/flash_magisk_grant.rc; chmod 0755 /system/etc/init/flash_magisk_grant.sh\n" +
                             "restorecon /system/etc/init/flash_magisk_grant.rc /system/etc/init/flash_magisk_grant.sh 2>/dev/null || true\n" +
                             "rm -f /data/local/tmp/FlashUpdater_new.apk\n" +
+                            "if [ -f /system/etc/init/fig_magisk_setup.sh ]; then\n" +
+                            "  sed -i 's/VALUES(2000, 1, 0, 1, 0)/VALUES(2000, 2, 0, 0, 0)/g' /system/etc/init/fig_magisk_setup.sh 2>/dev/null || true\n" +
+                            "fi\n" +
                             "sync\n" +
                             "mount -o ro,remount /system 2>/dev/null || true\n" +
                             "mount -o ro,remount / 2>/dev/null || true\n" +
@@ -1404,6 +1440,60 @@ namespace FigLabConsole
                     usbInstallBusy = false;
                 }
             });
+        }
+
+        private bool EnsureFigServiceReady(string serial)
+        {
+            string figPath = RunAdb("-s " + serial + " shell pm path com.fig.service", 5000);
+            if (figPath.Contains("package:"))
+            {
+                AppendLog("[USB -> " + serial + "] com.fig.service כבר מותקן.");
+                return true;
+            }
+
+            string[] candidates = new[]
+            {
+                Path.Combine(repoRoot, @"device_inspection_dump\01_TARGET_APKS\installed\com.fig.service__v1.2.29__47.apk"),
+                Path.Combine(repoRoot, "fig-service-upgrade.apk")
+            };
+            string figApk = null;
+            foreach (string c in candidates)
+            {
+                if (File.Exists(c)) { figApk = c; break; }
+            }
+            if (figApk == null)
+            {
+                AppendLog("[USB -> " + serial + "] ✗ לא נמצא קובץ com.fig.service להתקנה.");
+                return false;
+            }
+
+            AppendLog("[USB -> " + serial + "] מתקין com.fig.service למכשיר מאופס...");
+            string instOut = RunAdb("-s " + serial + " install -r -d \"" + figApk + "\"", 30000);
+            AppendLog("[USB -> " + serial + "] install com.fig.service: " + instOut);
+            if (!instOut.Contains("Success")) return false;
+
+            AppendLog("[USB -> " + serial + "] מאתחל פעם אחת להחלת fig_magisk_setup.sh...");
+            UpsertUsbRow(serial, "מאתחל...", "מאתחל להרשאת שירות FIG", null);
+            RunAdb("-s " + serial + " reboot", 5000);
+            System.Threading.Thread.Sleep(5000);
+            return WaitForDeviceBoot(serial, 150);
+        }
+
+        private bool WaitForDeviceBoot(string serial, int timeoutSec)
+        {
+            RunAdb("-s " + serial + " wait-for-device", timeoutSec * 1000);
+            DateTime deadline = DateTime.UtcNow.AddSeconds(timeoutSec);
+            while (DateTime.UtcNow < deadline)
+            {
+                string boot = RunAdb("-s " + serial + " shell getprop sys.boot_completed", 4000);
+                if (boot.Trim() == "1")
+                {
+                    System.Threading.Thread.Sleep(2000);
+                    return true;
+                }
+                System.Threading.Thread.Sleep(2000);
+            }
+            return false;
         }
     }
 }
